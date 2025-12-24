@@ -1,0 +1,287 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: b03_dawl_rosinterface.h 源文件</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div class="header">
+  <div class="headertitle">
+<div class="title">b03_dawl_rosinterface.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="../../d7/da5/b03__dawl__rosinterface_8h.html">浏览该文件的文档.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160;<span class="comment">/* ****************************************************</span></div>
+<div class="line"><a name="l00002"></a><span class="lineno">    2</span>&#160;<span class="comment"> * \copyright (C)2023,CETC。</span></div>
+<div class="line"><a name="l00003"></a><span class="lineno">    3</span>&#160;<span class="comment"> * \file b03rosinterface.h</span></div>
+<div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="comment"> * \brief 运动控制软件配置项</span></div>
+<div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160;<span class="comment"> * \see R/RH170G001B03.SSD  软件概要设计说明 V0.0.0</span></div>
+<div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;<span class="comment"> * \author Huanghao</span></div>
+<div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160;<span class="comment"> * \date 2023/12/16</span></div>
+<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="comment"> * \version 0.0.0 尚未正式提交</span></div>
+<div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160;<span class="comment"> * \history1</span></div>
+<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160;<span class="comment"> * ***************************************************/</span></div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160; </div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="preprocessor">#ifndef B03ROSINTERFACE_H</span></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor">#define B03ROSINTERFACE_H</span></div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160; </div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;<span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;<span class="preprocessor">#include &lt;QFile&gt;</span></div>
+<div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160; </div>
+<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;<span class="preprocessor">#include &quot;ros/publisher.h&quot;</span></div>
+<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;<span class="preprocessor">#include &quot;ros/subscriber.h&quot;</span></div>
+<div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160;<span class="preprocessor">#include &quot;ros/ros.h&quot;</span></div>
+<div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;<span class="preprocessor">#include &lt;ros/message.h&gt;</span></div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160; </div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;<span class="preprocessor">#include &quot;R_RH170G001/DualArmWheelLiftSta.h&quot;</span></div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;<span class="preprocessor">#include &quot;R_RH170G001/DualArmWheelLiftTgt.h&quot;</span></div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160; </div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;<span class="preprocessor">#include &quot;platformDefine.h&quot;</span></div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160; </div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160; </div>
+<div class="line"><a name="l00032"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html">   32</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d8/d7d/classB03RosInterFace.html">B03RosInterFace</a> : <span class="keyword">public</span> QObject</div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;{</div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;    Q_OBJECT</div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160; </div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a9530afc5a2eff0862a5f9f65e1ff94e5">B03RosInterFace</a>(QObject *parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;    <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a8bf964dbb2d603f30134351a7350eb7c">~B03RosInterFace</a>();</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160; </div>
+<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a1639263c42ae5aabab54e794f92310a7">init</a>();</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#add2c3a580800c5d745a0f9ee777f7fcb">loop</a>();</div>
+<div class="line"><a name="l00051"></a><span class="lineno"><a class="line" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html">   51</a></span>&#160;    <span class="keyword">struct </span><a class="code" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html">JointDat</a>{</div>
+<div class="line"><a name="l00052"></a><span class="lineno"><a class="line" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#a6382c038bee14e03d8d1f960763f8ff1">   52</a></span>&#160;        <span class="keywordtype">float</span> <a class="code" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#a6382c038bee14e03d8d1f960763f8ff1">pos</a>; </div>
+<div class="line"><a name="l00053"></a><span class="lineno"><a class="line" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#aeb78394bcb983d000772e752ea055a3a">   53</a></span>&#160;        <span class="keywordtype">float</span> <a class="code" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#aeb78394bcb983d000772e752ea055a3a">vel</a>; </div>
+<div class="line"><a name="l00054"></a><span class="lineno"><a class="line" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#adc7958454bf30bddee2c259bcf12d3aa">   54</a></span>&#160;        <span class="keywordtype">float</span> <a class="code" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#adc7958454bf30bddee2c259bcf12d3aa">torq</a>;</div>
+<div class="line"><a name="l00055"></a><span class="lineno"><a class="line" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#a33ba2d778d810ec1f5746293f5f15248">   55</a></span>&#160;        <span class="keywordtype">float</span> <a class="code" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#a33ba2d778d810ec1f5746293f5f15248">kp</a>;  </div>
+<div class="line"><a name="l00056"></a><span class="lineno"><a class="line" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#af85a5efae9d00cbebd0aca2c2a0386a9">   56</a></span>&#160;        <span class="keywordtype">float</span> <a class="code" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#af85a5efae9d00cbebd0aca2c2a0386a9">kd</a>;  </div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;    };</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160; </div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="comment">/* B03RosInterFace 的外部数据接口 begin*/</span></div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;<span class="comment">//    int8_t   i_motor_mode[TOTAL_JOINTCNT];///&lt; \brief i_motor_mode 输入，关节目标模式</span></div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;<span class="comment">//    uint16_t i_motor_sta[TOTAL_JOINTCNT];///&lt; \brief i_motor_sta 输入，关节状态字</span></div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;<span class="comment">//    JointDat i_joint[TOTAL_JOINTCNT];///&lt; \brief i_joint 输入，关节当前位置速度力矩</span></div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;<span class="comment">//    int8_t i_dev_online;///&lt; \brief i_dev_online 输入，设备在线标记</span></div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;<span class="comment">//    float i_bodyImuQ4[4];///&lt; \brief i_bodyImuQ4 输入，躯干IMU四元数</span></div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;<span class="comment">//    float i_bodyImuAcc[3];///&lt; \brief i_bodyImuAcc 输入，躯干IMU加速度计值</span></div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;<span class="comment">//    float i_bodyImuDv[3];///&lt; \brief i_bodyImuDv 输入，躯干IMU速度值</span></div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;<span class="comment">//    float i_bodyImuDq[3];///&lt; \brief i_bodyImuDq 输入，躯干IMU角速度值</span></div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;<span class="comment">//    float i_bodyImuROT[3];///&lt; \brief i_bodyImuROT 输入，躯干IMU转角速度</span></div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;<span class="comment">//    float i_legAcc[6][3];///&lt; \brief i_legAcc 输入，腿部加速度计值</span></div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;<span class="comment">//    bool i_isMotionPwrOn;///&lt; \brief i_isMotionPwrOn 输入，电源板已打开动力电源</span></div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;<span class="comment">//    bool i_isCtrlPwrOn;///&lt; \brief i_isCtrlPwrOn 输入，电源板已打开控制电源</span></div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;<span class="comment">//    bool i_isPwrErr;///&lt; \brief i_isPwrErr 输入，电源板报错标记</span></div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;<span class="comment">//    bool i_isPwrCharging;///&lt; \brief i_isPwrCharging 输入，电源板充电标记</span></div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;<span class="comment">//    float i_pwrCurrent;///&lt; \brief i_pwrCurrent 输入，电源板电流（A）</span></div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;<span class="comment">//    float i_pwrVoltage;///&lt; \brief i_pwrVoltage 输入，电源板电压（V）</span></div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;<span class="comment">//    float i_pwrSocVolume;///&lt; \brief i_pwrSocVolume 输入，电源板估计电池荷电状态，百分比</span></div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160; </div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;<span class="comment">//    float i_handJointPosL[7];///&lt; \brief i_handJointPos 左手臂关节当前角度，单位rad</span></div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;<span class="comment">//    float o_handJointPosRefL[7]; ///&lt; \brief o_handJointPosRef 左手臂关节角度参考,单位rad</span></div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;<span class="comment">//    float i_handJointVelL[7];///&lt; \brief i_handJointVel 左手臂关节角速度,单位rad/s</span></div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;<span class="comment">//    float i_handJointCurrentL[7];///&lt; \brief i_handJointCurrent 左手臂关节转矩，单位Nm</span></div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;<span class="comment">//    float i_forceTorqueSensorL[6];///&lt; \brief i_forceTorqueSensor 左手部六维力传感器数据，单位N和Nm</span></div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;<span class="comment">//    uint16_t i_handJointErrL[7];///&lt; \brief i_handJointErr 左手臂关节报错代码</span></div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;<span class="comment">//    uint16_t i_handJointStaL[7];</span></div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;<span class="comment">//    uint16_t o_handJointCmdL[7];///&lt; \brief o_handJointCmd 左手臂关节指令字</span></div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;<span class="comment">//    uint16_t i_handStaL;///&lt; \brief i_handSta 左灵巧手状态字</span></div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;<span class="comment">//    uint16_t i_crawStaL;///&lt; \brief i_crawSta 左夹爪状态字</span></div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;<span class="comment">//    uint16_t i_pumpStaL;///&lt; \brief i_pumpSta 左气泵状态字</span></div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;<span class="comment">//    uint16_t i_gpinStaL;///&lt; \brief i_gpinSta 左手腕GPIO输入状态字</span></div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;<span class="comment">//    uint16_t o_handCmdL;///&lt; \brief o_handCmd 左灵巧手控制字</span></div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;<span class="comment">//    uint16_t o_crawCmdL;///&lt; \brief o_crawCmd 左夹爪控制字</span></div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;<span class="comment">//    uint16_t o_pumpCmdL;///&lt; \brief o_pumpCmd 左气泵控制字</span></div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;<span class="comment">//    uint16_t o_gpoutCmdL;///&lt; \brief o_gpoutCmd 左手腕GPIO控制字</span></div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160; </div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;<span class="comment">//    float i_handJointPosR[7];///&lt; \brief i_handJointPos 右手臂关节当前角度，单位rad</span></div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;<span class="comment">//    float o_handJointPosRefR[7]; ///&lt; \brief o_handJointPosRef 右手臂关节角度参考,单位rad</span></div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;<span class="comment">//    float i_handJointVelR[7];///&lt; \brief i_handJointVel 右手臂关节角速度,单位rad/s</span></div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;<span class="comment">//    float i_handJointCurrentR[7];///&lt; \brief i_handJointCurrent 右手臂关节转矩，单位Nm</span></div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;<span class="comment">//    float i_forceTorqueSensorR[6];///&lt; \brief i_forceTorqueSensor 右手部六维力传感器数据，单位N和Nm</span></div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;<span class="comment">//    uint16_t i_handJointStaR[7];</span></div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;<span class="comment">//    uint16_t i_handJointErrR[7];///&lt; \brief i_handJointErr 右手臂关节报错代码</span></div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;<span class="comment">//    uint16_t o_handJointCmdR[7];///&lt; \brief o_handJointCmd 右手臂关节指令字</span></div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;<span class="comment">//    uint16_t i_handStaR;///&lt; \brief i_handSta 右灵巧手状态字</span></div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;<span class="comment">//    uint16_t i_crawStaR;///&lt; \brief i_crawSta 右夹爪状态字</span></div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;<span class="comment">//    uint16_t i_pumpStaR;///&lt; \brief i_pumpSta 右气泵状态字</span></div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;<span class="comment">//    uint16_t i_gpinStaR;///&lt; \brief i_gpinSta 右手腕GPIO输入状态字</span></div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;<span class="comment">//    uint16_t o_handCmdR;///&lt; \brief o_handCmd 右灵巧手控制字</span></div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;<span class="comment">//    uint16_t o_crawCmdR;///&lt; \brief o_crawCmd 右夹爪控制字</span></div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;<span class="comment">//    uint16_t o_pumpCmdR;///&lt; \brief o_pumpCmd 右气泵控制字</span></div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;<span class="comment">//    uint16_t o_gpoutCmdR;///&lt; \brief o_gpoutCmd 右手腕GPIO控制字</span></div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160; </div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;<span class="comment">//    /*!</span></div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;<span class="comment">//     * \brief i_ftSenL 输入，左足六维力传感器数值，单位为N和Nm\n</span></div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;<span class="comment">//     * 下标0 - Fx ,单位N\n</span></div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;<span class="comment">//     * 下标1 - Fy ,单位N\n</span></div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;<span class="comment">//     * 下标2 - Fz ,单位N\n</span></div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;<span class="comment">//     * 下标3 - Mx ,单位Nm\n</span></div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;<span class="comment">//     * 下标4 - My ,单位Nm\n</span></div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;<span class="comment">//     * 下标5 - Mz ,单位Nm</span></div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;<span class="comment">//     */</span></div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;<span class="comment">//    float i_ftSenL[6];</span></div>
+<div class="line"><a name="l00122"></a><span class="lineno">  122</span>&#160;<span class="comment">//    /*!</span></div>
+<div class="line"><a name="l00123"></a><span class="lineno">  123</span>&#160;<span class="comment">//     * \brief i_ftSenL 输入，右足六维力传感器数值，单位为N和Nm\n</span></div>
+<div class="line"><a name="l00124"></a><span class="lineno">  124</span>&#160;<span class="comment">//     * 下标0 - Fx ,单位N\n</span></div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;<span class="comment">//     * 下标1 - Fy ,单位N\n</span></div>
+<div class="line"><a name="l00126"></a><span class="lineno">  126</span>&#160;<span class="comment">//     * 下标2 - Fz ,单位N\n</span></div>
+<div class="line"><a name="l00127"></a><span class="lineno">  127</span>&#160;<span class="comment">//     * 下标3 - Mx ,单位Nm\n</span></div>
+<div class="line"><a name="l00128"></a><span class="lineno">  128</span>&#160;<span class="comment">//     * 下标4 - My ,单位Nm\n</span></div>
+<div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;<span class="comment">//     * 下标5 - Mz ,单位Nm</span></div>
+<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;<span class="comment">//     */</span></div>
+<div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;<span class="comment">//    float i_ftSenR[6];</span></div>
+<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160; </div>
+<div class="line"><a name="l00133"></a><span class="lineno">  133</span>&#160;    R_RH170G001::DualArmWheelLiftSta i_staMsg;</div>
+<div class="line"><a name="l00134"></a><span class="lineno">  134</span>&#160;    R_RH170G001::DualArmWheelLiftTgt o_tgtMsg;</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160; </div>
+<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;    <span class="comment">/* B03RosInterFace 的外部数据接口 end*/</span></div>
+<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160; </div>
+<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#ad913955c65550417ffb4642ce0e1579f">rosMsgTxIF023</a>();</div>
+<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160; </div>
+<div class="line"><a name="l00146"></a><span class="lineno">  146</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#afdd607868175cab21ea4f071c28e52db">rosMsgTxIF021</a>();</div>
+<div class="line"><a name="l00147"></a><span class="lineno">  147</span>&#160; </div>
+<div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;    <span class="comment">//Output data</span></div>
+<div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;    <span class="comment">//Subscribe message:If022</span></div>
+<div class="line"><a name="l00153"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#af33e416ca438614efff3887dc31d19a9">  153</a></span>&#160;<span class="comment"></span>    int8_t <a class="code" href="../../d8/d7d/classB03RosInterFace.html#af33e416ca438614efff3887dc31d19a9">o_motor_mode</a>;</div>
+<div class="line"><a name="l00157"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#aca514731b7f49a8046fdf45980395ac0">  157</a></span>&#160;    <a class="code" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html">JointDat</a> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#aca514731b7f49a8046fdf45980395ac0">o_joint</a>[TOTAL_JOINTCNT];</div>
+<div class="line"><a name="l00158"></a><span class="lineno">  158</span>&#160; </div>
+<div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a9d057c3e8bf8504012ae86a1497d88da">msg022online</a>();</div>
+<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160;<span class="comment">//    void rosMsgRxCallbackIF022(const R_RH170G001::LegTarget::ConstPtr &amp;msg);</span></div>
+<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;<span class="comment"></span><span class="comment">//    void rosMsgRxCallbackIF020(const R_RH170G001::HandTarget::ConstPtr &amp;msg);</span></div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160; </div>
+<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a0e4c3a6d2a067e8e223217d54fce8e21">rosMsgRxCallbackDualArm</a>(<span class="keyword">const</span> R_RH170G001::DualArmWheelLiftTgt::ConstPtr &amp;msg);</div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;    <span class="comment">//Subscribe message:IF013</span></div>
+<div class="line"><a name="l00180"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a5c8c22062ad6b650b654ec08b5d91e1e">  180</a></span>&#160;<span class="comment"></span>    <span class="keywordtype">bool</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a5c8c22062ad6b650b654ec08b5d91e1e">o_req_init_shot</a>;<span class="comment">//One shot</span></div>
+<div class="line"><a name="l00184"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a628f4ba4af33d7a2d19143ae343a6853">  184</a></span>&#160;<span class="comment"></span>    <span class="keywordtype">bool</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a628f4ba4af33d7a2d19143ae343a6853">o_req_selfCheck_shot</a>;</div>
+<div class="line"><a name="l00188"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a00cc4b19d36aa3cf82c08279a8d80c98">  188</a></span>&#160;    int8_t <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a00cc4b19d36aa3cf82c08279a8d80c98">o_leg_drv_mode</a>;</div>
+<div class="line"><a name="l00192"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#af48768505da33a18a5c9dd4ff0564530">  192</a></span>&#160;    int8_t <a class="code" href="../../d8/d7d/classB03RosInterFace.html#af48768505da33a18a5c9dd4ff0564530">o_arm_drv_mode</a>;</div>
+<div class="line"><a name="l00196"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#ad39e977f2db72d7ceb778c1084a323e4">  196</a></span>&#160;    int8_t <a class="code" href="../../d8/d7d/classB03RosInterFace.html#ad39e977f2db72d7ceb778c1084a323e4">o_arm_drv_follow</a>;</div>
+<div class="line"><a name="l00200"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#ad12d636ef2da356251c8bac85218f7b5">  200</a></span>&#160;    int8_t <a class="code" href="../../d8/d7d/classB03RosInterFace.html#ad12d636ef2da356251c8bac85218f7b5">o_leg_drv_follow</a>;</div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a1a0320c68b39a43b0cd181ba34c015e2">msg013online</a>();</div>
+<div class="line"><a name="l00210"></a><span class="lineno">  210</span>&#160;<span class="comment">//    void rosMsgRxCallbackIF013(const R_RH170G001::devCtrl::ConstPtr &amp;msg);</span></div>
+<div class="line"><a name="l00211"></a><span class="lineno">  211</span>&#160;    <span class="comment">//State</span></div>
+<div class="line"><a name="l00212"></a><span class="lineno">  212</span>&#160; </div>
+<div class="line"><a name="l00213"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a24bc16f6bfecef666aa3fa157892f947">  213</a></span>&#160;    QString <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a24bc16f6bfecef666aa3fa157892f947">logFName</a>=<span class="stringliteral">&quot;./rosiflog.csv&quot;</span>;</div>
+<div class="line"><a name="l00214"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a1114e99776d60810967955753b1a96cf">  214</a></span>&#160;    QFile *<a class="code" href="../../d8/d7d/classB03RosInterFace.html#a1114e99776d60810967955753b1a96cf">pLogFile</a>=<span class="keyword">nullptr</span>;</div>
+<div class="line"><a name="l00215"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#ad3232f94bc1452a4b5c0de7d8b160bef">  215</a></span>&#160;    QByteArray <a class="code" href="../../d8/d7d/classB03RosInterFace.html#ad3232f94bc1452a4b5c0de7d8b160bef">logBuf</a>;</div>
+<div class="line"><a name="l00216"></a><span class="lineno">  216</span>&#160;<span class="keyword">private</span>:</div>
+<div class="line"><a name="l00217"></a><span class="lineno">  217</span>&#160;<span class="comment">//    uint32_t m_msgTxIF023seq=0;</span></div>
+<div class="line"><a name="l00221"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a2fa1bb4d09da29a86e6a6ea5ca36e3f6">  221</a></span>&#160;<span class="comment"></span>    <span class="keywordtype">int</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a2fa1bb4d09da29a86e6a6ea5ca36e3f6">m_msg022offlineCnt</a>=0;</div>
+<div class="line"><a name="l00225"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a1c6e260482da7ef89441fcec1ae60878">  225</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a1c6e260482da7ef89441fcec1ae60878">m_msg013offlineCnt</a>=0;</div>
+<div class="line"><a name="l00229"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#ae976f2cf04a85c1a01ea817730f44c27">  229</a></span>&#160;    <span class="keywordtype">int</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#ae976f2cf04a85c1a01ea817730f44c27">m_maxofflineCnt</a>=100;<span class="comment">//100ms</span></div>
+<div class="line"><a name="l00233"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#aeb8acd9e2e4281df00c143eed7bdec0e">  233</a></span>&#160;<span class="comment"></span>    ros::Publisher <a class="code" href="../../d8/d7d/classB03RosInterFace.html#aeb8acd9e2e4281df00c143eed7bdec0e">m_PublisherIF023</a>,<a class="code" href="../../d8/d7d/classB03RosInterFace.html#a7526d31179595ce57f6ebcdbf893312e">m_PublisherIF021</a>;</div>
+<div class="line"><a name="l00234"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a4ce7dc13e236dae6d2adaa524cf85e1d">  234</a></span>&#160;    ros::Publisher <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a4ce7dc13e236dae6d2adaa524cf85e1d">m_PublisherDualArm</a>;</div>
+<div class="line"><a name="l00238"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a48e1c05b3ac79ae8f6e2e1e2820c31e0">  238</a></span>&#160;    ros::Subscriber <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a48e1c05b3ac79ae8f6e2e1e2820c31e0">m_SubscriberIF022</a>,<a class="code" href="../../d8/d7d/classB03RosInterFace.html#a4eb12ec2707a04df09f4b0ebbfc39ffc">m_SubscriberIF013</a>,<a class="code" href="../../d8/d7d/classB03RosInterFace.html#a2bb47dacfac68398ccb7d976f380b8dd">m_SubscriberIF020</a>;</div>
+<div class="line"><a name="l00239"></a><span class="lineno"><a class="line" href="../../d8/d7d/classB03RosInterFace.html#a0bcb266a78cd99b6e47c95b5a386587c">  239</a></span>&#160;    ros::Subscriber <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a0bcb266a78cd99b6e47c95b5a386587c">m_SubscriberDualArm</a>;</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a1d2afaaac69bd5000f6eb68790244e92">rosMsgUpdate</a>();</div>
+<div class="line"><a name="l00248"></a><span class="lineno">  248</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d8/d7d/classB03RosInterFace.html#a3aa95ed5f8b4574e60a98366bb41590a">timerEvent</a>(QTimerEvent *event) <span class="keyword">override</span>;</div>
+<div class="line"><a name="l00249"></a><span class="lineno">  249</span>&#160; </div>
+<div class="line"><a name="l00250"></a><span class="lineno">  250</span>&#160;signals:</div>
+<div class="line"><a name="l00251"></a><span class="lineno">  251</span>&#160; </div>
+<div class="line"><a name="l00252"></a><span class="lineno">  252</span>&#160;};</div>
+<div class="line"><a name="l00253"></a><span class="lineno">  253</span>&#160; </div>
+<div class="line"><a name="l00254"></a><span class="lineno">  254</span>&#160;<span class="preprocessor">#endif // B03ROSINTERFACE_H</span></div>
+</div><!-- fragment --></div><!-- contents -->
+<div class="ttc" id="aclassB03RosInterFace_html_a4eb12ec2707a04df09f4b0ebbfc39ffc"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a4eb12ec2707a04df09f4b0ebbfc39ffc">B03RosInterFace::m_SubscriberIF013</a></div><div class="ttdeci">ros::Subscriber m_SubscriberIF013</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:238</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a9d057c3e8bf8504012ae86a1497d88da"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a9d057c3e8bf8504012ae86a1497d88da">B03RosInterFace::msg022online</a></div><div class="ttdeci">bool msg022online()</div><div class="ttdoc">msg022online R/RH170G003 IF022接口消息在线标记</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:154</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a628f4ba4af33d7a2d19143ae343a6853"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a628f4ba4af33d7a2d19143ae343a6853">B03RosInterFace::o_req_selfCheck_shot</a></div><div class="ttdeci">bool o_req_selfCheck_shot</div><div class="ttdoc">o_req_selfCheck_shot 输出，请求自检标记</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:184</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a1a0320c68b39a43b0cd181ba34c015e2"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a1a0320c68b39a43b0cd181ba34c015e2">B03RosInterFace::msg013online</a></div><div class="ttdeci">bool msg013online()</div><div class="ttdoc">msg013online R/RH170G003 IF013消息在线标记</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:224</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_add2c3a580800c5d745a0f9ee777f7fcb"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#add2c3a580800c5d745a0f9ee777f7fcb">B03RosInterFace::loop</a></div><div class="ttdeci">void loop()</div><div class="ttdoc">loop轮询</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:69</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a4ce7dc13e236dae6d2adaa524cf85e1d"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a4ce7dc13e236dae6d2adaa524cf85e1d">B03RosInterFace::m_PublisherDualArm</a></div><div class="ttdeci">ros::Publisher m_PublisherDualArm</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:234</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a00cc4b19d36aa3cf82c08279a8d80c98"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a00cc4b19d36aa3cf82c08279a8d80c98">B03RosInterFace::o_leg_drv_mode</a></div><div class="ttdeci">int8_t o_leg_drv_mode</div><div class="ttdoc">o_leg_drv_mode 输出，腿部驱动器目标工作模式</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:188</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a3aa95ed5f8b4574e60a98366bb41590a"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a3aa95ed5f8b4574e60a98366bb41590a">B03RosInterFace::timerEvent</a></div><div class="ttdeci">void timerEvent(QTimerEvent *event) override</div><div class="ttdoc">timerEvent QObject内置定时器事件回调函数，通过startTimer()启动定时器</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:248</div></div>
+<div class="ttc" id="astructB03RosInterFace_1_1JointDat_html"><div class="ttname"><a href="../../d2/d03/structB03RosInterFace_1_1JointDat.html">B03RosInterFace::JointDat</a></div><div class="ttdoc">JointDat 关节数据</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:51</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a8bf964dbb2d603f30134351a7350eb7c"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a8bf964dbb2d603f30134351a7350eb7c">B03RosInterFace::~B03RosInterFace</a></div><div class="ttdeci">~B03RosInterFace()</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:26</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a1114e99776d60810967955753b1a96cf"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a1114e99776d60810967955753b1a96cf">B03RosInterFace::pLogFile</a></div><div class="ttdeci">QFile * pLogFile</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:214</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a1639263c42ae5aabab54e794f92310a7"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a1639263c42ae5aabab54e794f92310a7">B03RosInterFace::init</a></div><div class="ttdeci">void init()</div><div class="ttdoc">init初始化</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:31</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a5c8c22062ad6b650b654ec08b5d91e1e"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a5c8c22062ad6b650b654ec08b5d91e1e">B03RosInterFace::o_req_init_shot</a></div><div class="ttdeci">bool o_req_init_shot</div><div class="ttdoc">o_req_init_shot 输出，请求初始化标记</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:180</div></div>
+<div class="ttc" id="astructB03RosInterFace_1_1JointDat_html_a33ba2d778d810ec1f5746293f5f15248"><div class="ttname"><a href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#a33ba2d778d810ec1f5746293f5f15248">B03RosInterFace::JointDat::kp</a></div><div class="ttdeci">float kp</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:55</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_ad3232f94bc1452a4b5c0de7d8b160bef"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#ad3232f94bc1452a4b5c0de7d8b160bef">B03RosInterFace::logBuf</a></div><div class="ttdeci">QByteArray logBuf</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:215</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a9530afc5a2eff0862a5f9f65e1ff94e5"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a9530afc5a2eff0862a5f9f65e1ff94e5">B03RosInterFace::B03RosInterFace</a></div><div class="ttdeci">B03RosInterFace(QObject *parent=nullptr)</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:21</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_af48768505da33a18a5c9dd4ff0564530"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#af48768505da33a18a5c9dd4ff0564530">B03RosInterFace::o_arm_drv_mode</a></div><div class="ttdeci">int8_t o_arm_drv_mode</div><div class="ttdoc">o_arm_drv_mode 输出，手部驱动器目标工作模式</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:192</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a2bb47dacfac68398ccb7d976f380b8dd"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a2bb47dacfac68398ccb7d976f380b8dd">B03RosInterFace::m_SubscriberIF020</a></div><div class="ttdeci">ros::Subscriber m_SubscriberIF020</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:238</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_ad12d636ef2da356251c8bac85218f7b5"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#ad12d636ef2da356251c8bac85218f7b5">B03RosInterFace::o_leg_drv_follow</a></div><div class="ttdeci">int8_t o_leg_drv_follow</div><div class="ttdoc">o_leg_drv_follow 输出，腿部驱动器跟随源选择</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:200</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_ad39e977f2db72d7ceb778c1084a323e4"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#ad39e977f2db72d7ceb778c1084a323e4">B03RosInterFace::o_arm_drv_follow</a></div><div class="ttdeci">int8_t o_arm_drv_follow</div><div class="ttdoc">o_arm_drv_follow 输出，手部驱动器跟随源选择</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:196</div></div>
+<div class="ttc" id="astructB03RosInterFace_1_1JointDat_html_adc7958454bf30bddee2c259bcf12d3aa"><div class="ttname"><a href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#adc7958454bf30bddee2c259bcf12d3aa">B03RosInterFace::JointDat::torq</a></div><div class="ttdeci">float torq</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:54</div></div>
+<div class="ttc" id="astructB03RosInterFace_1_1JointDat_html_aeb78394bcb983d000772e752ea055a3a"><div class="ttname"><a href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#aeb78394bcb983d000772e752ea055a3a">B03RosInterFace::JointDat::vel</a></div><div class="ttdeci">float vel</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:53</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a7526d31179595ce57f6ebcdbf893312e"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a7526d31179595ce57f6ebcdbf893312e">B03RosInterFace::m_PublisherIF021</a></div><div class="ttdeci">ros::Publisher m_PublisherIF021</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:233</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_ad913955c65550417ffb4642ce0e1579f"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#ad913955c65550417ffb4642ce0e1579f">B03RosInterFace::rosMsgTxIF023</a></div><div class="ttdeci">void rosMsgTxIF023()</div><div class="ttdoc">i_ftSenL 输入，右足六维力传感器数值，单位为N和Nm  下标0 - Fx ,单位N  下标1 - Fy ,单位N  下标2 - Fz ,单位N  下标3 - Mx ,...</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:75</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_aca514731b7f49a8046fdf45980395ac0"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#aca514731b7f49a8046fdf45980395ac0">B03RosInterFace::o_joint</a></div><div class="ttdeci">JointDat o_joint[TOTAL_JOINTCNT]</div><div class="ttdoc">o_joint 输出，关节目标位置/速度/力矩/KP/KD等值</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:157</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_aeb8acd9e2e4281df00c143eed7bdec0e"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#aeb8acd9e2e4281df00c143eed7bdec0e">B03RosInterFace::m_PublisherIF023</a></div><div class="ttdeci">ros::Publisher m_PublisherIF023</div><div class="ttdoc">m_PublisherIF023 R/RH170G003 IF023 ROS消息发布实例</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:233</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_afdd607868175cab21ea4f071c28e52db"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#afdd607868175cab21ea4f071c28e52db">B03RosInterFace::rosMsgTxIF021</a></div><div class="ttdeci">void rosMsgTxIF021()</div><div class="ttdoc">rosMsgTxIF021 R/RH170G003 IF021接口发送ROS消息</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:119</div></div>
+<div class="ttc" id="astructB03RosInterFace_1_1JointDat_html_a6382c038bee14e03d8d1f960763f8ff1"><div class="ttname"><a href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#a6382c038bee14e03d8d1f960763f8ff1">B03RosInterFace::JointDat::pos</a></div><div class="ttdeci">float pos</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:52</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a1c6e260482da7ef89441fcec1ae60878"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a1c6e260482da7ef89441fcec1ae60878">B03RosInterFace::m_msg013offlineCnt</a></div><div class="ttdeci">int m_msg013offlineCnt</div><div class="ttdoc">m_msg013offlineCnt R/RH170G003 IF013 消息离线计数器</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:225</div></div>
+<div class="ttc" id="astructB03RosInterFace_1_1JointDat_html_af85a5efae9d00cbebd0aca2c2a0386a9"><div class="ttname"><a href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#af85a5efae9d00cbebd0aca2c2a0386a9">B03RosInterFace::JointDat::kd</a></div><div class="ttdeci">float kd</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:56</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html">B03RosInterFace</a></div><div class="ttdoc">B03RosInterFace 类实现外部ROS接口</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:32</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a1d2afaaac69bd5000f6eb68790244e92"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a1d2afaaac69bd5000f6eb68790244e92">B03RosInterFace::rosMsgUpdate</a></div><div class="ttdeci">void rosMsgUpdate()</div><div class="ttdoc">rosMsgUpdate 刷新所有发布消息</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:240</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_ae976f2cf04a85c1a01ea817730f44c27"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#ae976f2cf04a85c1a01ea817730f44c27">B03RosInterFace::m_maxofflineCnt</a></div><div class="ttdeci">int m_maxofflineCnt</div><div class="ttdoc">m_maxofflineCnt ROS消息离线判定时间</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:229</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a48e1c05b3ac79ae8f6e2e1e2820c31e0"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a48e1c05b3ac79ae8f6e2e1e2820c31e0">B03RosInterFace::m_SubscriberIF022</a></div><div class="ttdeci">ros::Subscriber m_SubscriberIF022</div><div class="ttdoc">m_SubscriberIF022，m_SubscriberIF013 ROS消息订阅实例</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:238</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a24bc16f6bfecef666aa3fa157892f947"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a24bc16f6bfecef666aa3fa157892f947">B03RosInterFace::logFName</a></div><div class="ttdeci">QString logFName</div><div class="ttdoc">rosMsgRxCallbackIF013 R/RH170G003 IF013 ROS消息接收回调</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:213</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a0bcb266a78cd99b6e47c95b5a386587c"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a0bcb266a78cd99b6e47c95b5a386587c">B03RosInterFace::m_SubscriberDualArm</a></div><div class="ttdeci">ros::Subscriber m_SubscriberDualArm</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:239</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_af33e416ca438614efff3887dc31d19a9"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#af33e416ca438614efff3887dc31d19a9">B03RosInterFace::o_motor_mode</a></div><div class="ttdeci">int8_t o_motor_mode</div><div class="ttdoc">o_motor_mode 输出，关节目标工作模式</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:153</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a0e4c3a6d2a067e8e223217d54fce8e21"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a0e4c3a6d2a067e8e223217d54fce8e21">B03RosInterFace::rosMsgRxCallbackDualArm</a></div><div class="ttdeci">void rosMsgRxCallbackDualArm(const R_RH170G001::DualArmWheelLiftTgt::ConstPtr &amp;msg)</div><div class="ttdoc">rosMsgRxCallbackIF022 R/RH170G003 IF022接口消息接收回调</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.cpp:159</div></div>
+<div class="ttc" id="aclassB03RosInterFace_html_a2fa1bb4d09da29a86e6a6ea5ca36e3f6"><div class="ttname"><a href="../../d8/d7d/classB03RosInterFace.html#a2fa1bb4d09da29a86e6a6ea5ca36e3f6">B03RosInterFace::m_msg022offlineCnt</a></div><div class="ttdeci">int m_msg022offlineCnt</div><div class="ttdoc">m_msg022offlineCnt R/RH170G003 IF022 消息离线计数器</div><div class="ttdef"><b>Definition:</b> b03_dawl_rosinterface.h:221</div></div>
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<map id="类继承关系图" name="类继承关系图">
+<area shape="rect" id="node1" title=" " alt="" coords="5,157,80,184"/>
+<area shape="rect" id="node2" href="$de/d65/classB03App.html" title="B03App 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口" alt="" coords="157,5,229,32"/>
+<area shape="rect" id="node3" href="$d8/d7d/classB03RosInterFace.html" title="B03RosInterFace 类实现外部ROS接口" alt="" coords="128,56,259,83"/>
+<area shape="rect" id="node4" href="$d5/d33/classECMaster.html" title="ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能" alt="" coords="151,107,235,133"/>
+<area shape="rect" id="node6" href="$d6/d7d/classHandTools.html" title="The HandTools class 手部工具接口" alt="" coords="149,157,238,184"/>
+<area shape="rect" id="node7" href="$db/d4f/classPowerBoardV1.html" title="PowerBoardV1 类实现电源版通讯接口，通过MODBUS&#45;RTU主站协议与电源板串口通讯" alt="" coords="135,208,252,235"/>
+<area shape="rect" id="node8" href="$dd/df8/classSrosAgv.html" title="The SrosAgv class" alt="" coords="156,259,231,285"/>
+<area shape="rect" id="node9" href="$dc/d90/classUsbCanDevs.html" title="UsbCanDevs类实现SB转CAN设备上所挂载设备的接口，包括颈部电机、腿部加速度计" alt="" coords="141,309,246,336"/>
+<area shape="rect" id="node5" href="$d2/d00/classECIghMaster.html" title="ECIghMaster 基于Igh开源主站实现ECMaster抽象主站接口" alt="" coords="307,107,411,133"/>
+</map>

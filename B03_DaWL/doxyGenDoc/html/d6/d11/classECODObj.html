@@ -1,0 +1,478 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: ECODObj类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="../../d7/d3d/classECODObj-members.html">所有成员列表</a>  </div>
+  <div class="headertitle">
+<div class="title">ECODObj类 参考</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>ECODObj类描述CAN Open对象字典内的单个对象模型  
+ <a href="../../d6/d11/classECODObj.html#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="../../dc/d28/ecnetcfg_8h_source.html">ecnetcfg.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a25999ccc7c98d0940955bb7a319ae4cc"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> { <br />
+&#160;&#160;<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42">Unknown</a> =0, 
+<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7">U64</a> =1, 
+<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73">U32</a> =2, 
+<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542">U16</a> =3, 
+<br />
+&#160;&#160;<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029">U8</a> =4, 
+<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1">S64</a> =5, 
+<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd">S32</a> =6, 
+<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221">S16</a> =7, 
+<br />
+&#160;&#160;<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad">S8</a> =8, 
+<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289">FLOAT</a> =9, 
+<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d">DOUBLE</a> =10
+<br />
+ }</td></tr>
+<tr class="memdesc:a25999ccc7c98d0940955bb7a319ae4cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type枚举表示此对象的数据类型  <a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">更多...</a><br /></td></tr>
+<tr class="separator:a25999ccc7c98d0940955bb7a319ae4cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a4268da465461a4ec2714ce04e4fd7c33"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#a4268da465461a4ec2714ce04e4fd7c33">ECODObj</a> ()</td></tr>
+<tr class="memdesc:a4268da465461a4ec2714ce04e4fd7c33"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d6/d11/classECODObj.html" title="ECODObj类描述CAN Open对象字典内的单个对象模型">ECODObj</a> 默认构造函数  <a href="../../d6/d11/classECODObj.html#a4268da465461a4ec2714ce04e4fd7c33">更多...</a><br /></td></tr>
+<tr class="separator:a4268da465461a4ec2714ce04e4fd7c33"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a59692ec60511f77372a021743a0a72ac"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#a59692ec60511f77372a021743a0a72ac">ECODObj</a> (uint16_t a_index, uint8_t a_subIndex, <a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> a_type)</td></tr>
+<tr class="memdesc:a59692ec60511f77372a021743a0a72ac"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d6/d11/classECODObj.html" title="ECODObj类描述CAN Open对象字典内的单个对象模型">ECODObj</a> 构造同时写入对象Index/Subindex/Type的构造函数  <a href="../../d6/d11/classECODObj.html#a59692ec60511f77372a021743a0a72ac">更多...</a><br /></td></tr>
+<tr class="separator:a59692ec60511f77372a021743a0a72ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1666d6336e3a28e05f377845a6fab524"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#a1666d6336e3a28e05f377845a6fab524">length</a> ()</td></tr>
+<tr class="memdesc:a1666d6336e3a28e05f377845a6fab524"><td class="mdescLeft">&#160;</td><td class="mdescRight">length 获得当前对象的占用位宽  <a href="../../d6/d11/classECODObj.html#a1666d6336e3a28e05f377845a6fab524">更多...</a><br /></td></tr>
+<tr class="separator:a1666d6336e3a28e05f377845a6fab524"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:ae914d5bce6cda2e6cea41ad8c1b95d6b"><td class="memItemLeft" align="right" valign="top">static QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#ae914d5bce6cda2e6cea41ad8c1b95d6b">Type2Str</a> (const <a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> &amp;a_type)</td></tr>
+<tr class="memdesc:ae914d5bce6cda2e6cea41ad8c1b95d6b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Type2Str 根据数据类型返回对应的描述字符串  <a href="../../d6/d11/classECODObj.html#ae914d5bce6cda2e6cea41ad8c1b95d6b">更多...</a><br /></td></tr>
+<tr class="separator:ae914d5bce6cda2e6cea41ad8c1b95d6b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adc74757d15caa09e9cf2912deaa17302"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#adc74757d15caa09e9cf2912deaa17302">Str2Type</a> (const QString &amp;a_str)</td></tr>
+<tr class="memdesc:adc74757d15caa09e9cf2912deaa17302"><td class="mdescLeft">&#160;</td><td class="mdescRight">Str2Type 根据描述字符串返回对应的数据类型a_PdoId  <a href="../../d6/d11/classECODObj.html#adc74757d15caa09e9cf2912deaa17302">更多...</a><br /></td></tr>
+<tr class="separator:adc74757d15caa09e9cf2912deaa17302"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7760b5db22c08e618db63b3228a3aa3d"><td class="memItemLeft" align="right" valign="top">static uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#a7760b5db22c08e618db63b3228a3aa3d">length</a> (<a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> a_type)</td></tr>
+<tr class="memdesc:a7760b5db22c08e618db63b3228a3aa3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">length 根据数据类型返回占用位宽  <a href="../../d6/d11/classECODObj.html#a7760b5db22c08e618db63b3228a3aa3d">更多...</a><br /></td></tr>
+<tr class="separator:a7760b5db22c08e618db63b3228a3aa3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:ab7a857c02ff72f3f3d6ede2d0a96f935"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#ab7a857c02ff72f3f3d6ede2d0a96f935">type</a></td></tr>
+<tr class="memdesc:ab7a857c02ff72f3f3d6ede2d0a96f935"><td class="mdescLeft">&#160;</td><td class="mdescRight">type 数据类型  <a href="../../d6/d11/classECODObj.html#ab7a857c02ff72f3f3d6ede2d0a96f935">更多...</a><br /></td></tr>
+<tr class="separator:ab7a857c02ff72f3f3d6ede2d0a96f935"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0bface44e8f1cc0606c9c066651f889"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#aa0bface44e8f1cc0606c9c066651f889">index</a></td></tr>
+<tr class="memdesc:aa0bface44e8f1cc0606c9c066651f889"><td class="mdescLeft">&#160;</td><td class="mdescRight">index 当前对象的Index  <a href="../../d6/d11/classECODObj.html#aa0bface44e8f1cc0606c9c066651f889">更多...</a><br /></td></tr>
+<tr class="separator:aa0bface44e8f1cc0606c9c066651f889"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74e71232576f41ddb98dc097ab61b1f2"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#a74e71232576f41ddb98dc097ab61b1f2">subIndex</a></td></tr>
+<tr class="memdesc:a74e71232576f41ddb98dc097ab61b1f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">subIndex 当前对象的Subindex  <a href="../../d6/d11/classECODObj.html#a74e71232576f41ddb98dc097ab61b1f2">更多...</a><br /></td></tr>
+<tr class="separator:a74e71232576f41ddb98dc097ab61b1f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a55c043dc40fcea57cf3abba642bc8296"><td class="memItemLeft" align="right" valign="top">QVariant&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d11/classECODObj.html#a55c043dc40fcea57cf3abba642bc8296">value</a></td></tr>
+<tr class="memdesc:a55c043dc40fcea57cf3abba642bc8296"><td class="mdescLeft">&#160;</td><td class="mdescRight">value 当前对象值缓存，一般不使用  <a href="../../d6/d11/classECODObj.html#a55c043dc40fcea57cf3abba642bc8296">更多...</a><br /></td></tr>
+<tr class="separator:a55c043dc40fcea57cf3abba642bc8296"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p>ECODObj类描述CAN Open对象字典内的单个对象模型 </p>
+<dl class="section see"><dt>参见</dt><dd>CAN in Automation(CiA) Draft Standard Proposal 301(DS301) <br  />
+CAN in Automation(CiA) Draft Standard Proposal 402(DS402) </dd></dl>
+</div><h2 class="groupheader">成员枚举类型说明</h2>
+<a id="a25999ccc7c98d0940955bb7a319ae4cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a25999ccc7c98d0940955bb7a319ae4cc">&#9670;&nbsp;</a></span>Type</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Type枚举表示此对象的数据类型 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42"></a>Unknown&#160;</td><td class="fielddoc"><p>未知类型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7"></a>U64&#160;</td><td class="fielddoc"><p>64位无符号整型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73"></a>U32&#160;</td><td class="fielddoc"><p>32位无符号整型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542"></a>U16&#160;</td><td class="fielddoc"><p>16位无符号整型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029"></a>U8&#160;</td><td class="fielddoc"><p>8位无符号整型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1"></a>S64&#160;</td><td class="fielddoc"><p>64位有符号整型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd"></a>S32&#160;</td><td class="fielddoc"><p>32位有符号整型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221"></a>S16&#160;</td><td class="fielddoc"><p>16位有符号整型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad"></a>S8&#160;</td><td class="fielddoc"><p>8位有符号整型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289"></a>FLOAT&#160;</td><td class="fielddoc"><p>32位浮点型 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d"></a>DOUBLE&#160;</td><td class="fielddoc"><p>64位浮点型 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a4268da465461a4ec2714ce04e4fd7c33"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4268da465461a4ec2714ce04e4fd7c33">&#9670;&nbsp;</a></span>ECODObj() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ECODObj::ECODObj </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="../../d6/d11/classECODObj.html" title="ECODObj类描述CAN Open对象字典内的单个对象模型">ECODObj</a> 默认构造函数 </p>
+
+</div>
+</div>
+<a id="a59692ec60511f77372a021743a0a72ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59692ec60511f77372a021743a0a72ac">&#9670;&nbsp;</a></span>ECODObj() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ECODObj::ECODObj </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>a_index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>a_subIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a>&#160;</td>
+          <td class="paramname"><em>a_type</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><a class="el" href="../../d6/d11/classECODObj.html" title="ECODObj类描述CAN Open对象字典内的单个对象模型">ECODObj</a> 构造同时写入对象Index/Subindex/Type的构造函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_index</td><td>Index </td></tr>
+    <tr><td class="paramname">a_subIndex</td><td>Subindex </td></tr>
+    <tr><td class="paramname">a_type</td><td>Type </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a1666d6336e3a28e05f377845a6fab524"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1666d6336e3a28e05f377845a6fab524">&#9670;&nbsp;</a></span>length() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t ECODObj::length </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>length 获得当前对象的占用位宽 </p>
+<dl class="section return"><dt>返回</dt><dd>占用位宽bit </dd></dl>
+
+</div>
+</div>
+<a id="a7760b5db22c08e618db63b3228a3aa3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7760b5db22c08e618db63b3228a3aa3d">&#9670;&nbsp;</a></span>length() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t ECODObj::length </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a>&#160;</td>
+          <td class="paramname"><em>a_type</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>length 根据数据类型返回占用位宽 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_type</td><td>数据类型 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>占用位宽bit </dd></dl>
+
+</div>
+</div>
+<a id="adc74757d15caa09e9cf2912deaa17302"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc74757d15caa09e9cf2912deaa17302">&#9670;&nbsp;</a></span>Str2Type()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> ECODObj::Str2Type </td>
+          <td>(</td>
+          <td class="paramtype">const QString &amp;&#160;</td>
+          <td class="paramname"><em>a_str</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Str2Type 根据描述字符串返回对应的数据类型a_PdoId </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_str</td><td>描述字符串 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>数据类型 </dd></dl>
+
+</div>
+</div>
+<a id="ae914d5bce6cda2e6cea41ad8c1b95d6b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae914d5bce6cda2e6cea41ad8c1b95d6b">&#9670;&nbsp;</a></span>Type2Str()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static QString ECODObj::Type2Str </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> &amp;&#160;</td>
+          <td class="paramname"><em>a_type</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Type2Str 根据数据类型返回对应的描述字符串 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_type</td><td>数据类型 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>描述字符串 </dd></dl>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="aa0bface44e8f1cc0606c9c066651f889"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0bface44e8f1cc0606c9c066651f889">&#9670;&nbsp;</a></span>index</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16_t ECODObj::index</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>index 当前对象的Index </p>
+
+</div>
+</div>
+<a id="a74e71232576f41ddb98dc097ab61b1f2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74e71232576f41ddb98dc097ab61b1f2">&#9670;&nbsp;</a></span>subIndex</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t ECODObj::subIndex</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>subIndex 当前对象的Subindex </p>
+
+</div>
+</div>
+<a id="ab7a857c02ff72f3f3d6ede2d0a96f935"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab7a857c02ff72f3f3d6ede2d0a96f935">&#9670;&nbsp;</a></span>type</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> ECODObj::type</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>type 数据类型 </p>
+
+</div>
+</div>
+<a id="a55c043dc40fcea57cf3abba642bc8296"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55c043dc40fcea57cf3abba642bc8296">&#9670;&nbsp;</a></span>value</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QVariant ECODObj::value</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>value 当前对象值缓存，一般不使用 </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>devices/<a class="el" href="../../dc/d28/ecnetcfg_8h_source.html">ecnetcfg.h</a></li>
+<li>devices/<a class="el" href="../../db/da0/ecnetcfg_8cpp.html">ecnetcfg.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

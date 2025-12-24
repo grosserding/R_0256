@@ -1,0 +1,105 @@
+\hypertarget{structDS402Joint_1_1DS402JointOutput}{}\doxysection{D\+S402\+Joint\+::D\+S402\+Joint\+Output结构体 参考}
+\label{structDS402Joint_1_1DS402JointOutput}\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+
+
+\mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput}{D\+S402\+Joint\+Output}} 结构体表示输出变量  
+
+
+
+
+{\ttfamily \#include $<$ds402joint.\+h$>$}
+
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_aa2dd5f9da77926a0573054a78fa29b95}{ready}} =false
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_a9ca7a1c94427b539dcfc7c2b7986b80d}{act\+Pos}} =0
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_a517ee0252c78b32178c9c1f453c6dbe8}{act\+Vel}} =0
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_acdd12e814c521c1e1ef771495b186233}{act\+Torq}} =0
+\item 
+int32\+\_\+t \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_a6ae4a28bf1a6e270331fa64ddedd5b21}{Obj607\+A00\+Tgt\+Pos}} =0
+\item 
+int32\+\_\+t \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_af6dab45507806e3a4a28cde81b6c599e}{Obj60\+F\+F00\+Tgt\+Vel}} =0
+\item 
+int16\+\_\+t \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_a547a5363ba5e829c77d2b91c28f280c8}{Obj607100\+Tgt\+Torq}} =0
+\item 
+uint16\+\_\+t \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_ae0e9d53c0a559723347091c81ebe7f7c}{Obj607200\+Max\+Torq}} =0
+\item 
+uint16\+\_\+t \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_acc9635913d746ba8c5dca30132f9292a}{Obj604000\+Ctrlword}} =0
+\item 
+int8\+\_\+t \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput_aa9616869842e2693430b6fd3adff38f8}{Obj606000\+Mode\+Of\+Op}} =4
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput}{D\+S402\+Joint\+Output}} 结构体表示输出变量 
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_a9ca7a1c94427b539dcfc7c2b7986b80d}\label{structDS402Joint_1_1DS402JointOutput_a9ca7a1c94427b539dcfc7c2b7986b80d}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!actPos@{actPos}}
+\index{actPos@{actPos}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{actPos}{actPos}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::act\+Pos =0}
+
+关节实际位置 rad \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_acdd12e814c521c1e1ef771495b186233}\label{structDS402Joint_1_1DS402JointOutput_acdd12e814c521c1e1ef771495b186233}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!actTorq@{actTorq}}
+\index{actTorq@{actTorq}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{actTorq}{actTorq}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::act\+Torq =0}
+
+关节实际转距 Nm （根据\+Q轴电流计算值） \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_a517ee0252c78b32178c9c1f453c6dbe8}\label{structDS402Joint_1_1DS402JointOutput_a517ee0252c78b32178c9c1f453c6dbe8}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!actVel@{actVel}}
+\index{actVel@{actVel}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{actVel}{actVel}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::act\+Vel =0}
+
+关节实际速度 rad/s \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_acc9635913d746ba8c5dca30132f9292a}\label{structDS402Joint_1_1DS402JointOutput_acc9635913d746ba8c5dca30132f9292a}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!Obj604000Ctrlword@{Obj604000Ctrlword}}
+\index{Obj604000Ctrlword@{Obj604000Ctrlword}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{Obj604000Ctrlword}{Obj604000Ctrlword}}
+{\footnotesize\ttfamily uint16\+\_\+t D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::\+Obj604000\+Ctrlword =0}
+
+C\+A\+N\+O\+P\+EN 6040h-\/00h控制字 \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_aa9616869842e2693430b6fd3adff38f8}\label{structDS402Joint_1_1DS402JointOutput_aa9616869842e2693430b6fd3adff38f8}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!Obj606000ModeOfOp@{Obj606000ModeOfOp}}
+\index{Obj606000ModeOfOp@{Obj606000ModeOfOp}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{Obj606000ModeOfOp}{Obj606000ModeOfOp}}
+{\footnotesize\ttfamily int8\+\_\+t D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::\+Obj606000\+Mode\+Of\+Op =4}
+
+C\+A\+N\+O\+P\+EN 6060h-\/00h运行模式 \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_a547a5363ba5e829c77d2b91c28f280c8}\label{structDS402Joint_1_1DS402JointOutput_a547a5363ba5e829c77d2b91c28f280c8}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!Obj607100TgtTorq@{Obj607100TgtTorq}}
+\index{Obj607100TgtTorq@{Obj607100TgtTorq}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{Obj607100TgtTorq}{Obj607100TgtTorq}}
+{\footnotesize\ttfamily int16\+\_\+t D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::\+Obj607100\+Tgt\+Torq =0}
+
+C\+A\+N\+O\+P\+EN 6071h-\/00h目标转距 \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_ae0e9d53c0a559723347091c81ebe7f7c}\label{structDS402Joint_1_1DS402JointOutput_ae0e9d53c0a559723347091c81ebe7f7c}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!Obj607200MaxTorq@{Obj607200MaxTorq}}
+\index{Obj607200MaxTorq@{Obj607200MaxTorq}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{Obj607200MaxTorq}{Obj607200MaxTorq}}
+{\footnotesize\ttfamily uint16\+\_\+t D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::\+Obj607200\+Max\+Torq =0}
+
+C\+A\+N\+O\+P\+EN 6072h-\/00h最大转距 \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_a6ae4a28bf1a6e270331fa64ddedd5b21}\label{structDS402Joint_1_1DS402JointOutput_a6ae4a28bf1a6e270331fa64ddedd5b21}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!Obj607A00TgtPos@{Obj607A00TgtPos}}
+\index{Obj607A00TgtPos@{Obj607A00TgtPos}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{Obj607A00TgtPos}{Obj607A00TgtPos}}
+{\footnotesize\ttfamily int32\+\_\+t D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::\+Obj607\+A00\+Tgt\+Pos =0}
+
+C\+A\+N\+O\+P\+EN 607Ah-\/00h目标位置 \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_af6dab45507806e3a4a28cde81b6c599e}\label{structDS402Joint_1_1DS402JointOutput_af6dab45507806e3a4a28cde81b6c599e}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!Obj60FF00TgtVel@{Obj60FF00TgtVel}}
+\index{Obj60FF00TgtVel@{Obj60FF00TgtVel}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{Obj60FF00TgtVel}{Obj60FF00TgtVel}}
+{\footnotesize\ttfamily int32\+\_\+t D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::\+Obj60\+F\+F00\+Tgt\+Vel =0}
+
+C\+A\+N\+O\+P\+EN 60F\+Fh-\/00h目标速度 \mbox{\Hypertarget{structDS402Joint_1_1DS402JointOutput_aa2dd5f9da77926a0573054a78fa29b95}\label{structDS402Joint_1_1DS402JointOutput_aa2dd5f9da77926a0573054a78fa29b95}} 
+\index{DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}!ready@{ready}}
+\index{ready@{ready}!DS402Joint::DS402JointOutput@{DS402Joint::DS402JointOutput}}
+\doxysubsubsection{\texorpdfstring{ready}{ready}}
+{\footnotesize\ttfamily bool D\+S402\+Joint\+::\+D\+S402\+Joint\+Output\+::ready =false}
+
+设备就绪标记，就绪后可以输入运动控制指令 
+
+该结构体的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{devices_2ds402joint_8h}{ds402joint.\+h}}\end{DoxyCompactItemize}

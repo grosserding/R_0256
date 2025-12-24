@@ -1,0 +1,5 @@
+<map id="ECIghMaster" name="ECIghMaster">
+<area shape="rect" id="node1" title="ECIghMaster 基于Igh开源主站实现ECMaster抽象主站接口" alt="" coords="5,155,109,181"/>
+<area shape="rect" id="node2" href="$d5/d33/classECMaster.html" title="ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能" alt="" coords="15,80,99,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="20,5,95,32"/>
+</map>

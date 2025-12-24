@@ -1,0 +1,9 @@
+<map id="UsbCanDevs" name="UsbCanDevs">
+<area shape="rect" id="node1" title="UsbCanDevs类实现SB转CAN设备上所挂载设备的接口，包括颈部电机、腿部加速度计" alt="" coords="413,132,519,159"/>
+<area shape="rect" id="node2" title=" " alt="" coords="85,5,159,32"/>
+<area shape="rect" id="node3" href="$d6/d4d/struct__VCI__CAN__OBJ.html" title=" " alt="" coords="64,56,180,83"/>
+<area shape="rect" id="node4" href="$df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html" title="UsbCanDevOutput结构体表示该模块的输出信息，下标表示颈部关节编号. 关节编号详见platformDefine.h" alt="" coords="5,107,239,133"/>
+<area shape="rect" id="node5" href="$dd/d83/structUsbCanDevs_1_1UsbCanDevConfig.html" title="UsbCanDevConfig结构体表示该模块的配置信息" alt="" coords="7,157,237,184"/>
+<area shape="rect" id="node6" href="$d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html" title="UsbCanDevsInput结构体表示该模块的输出信息，下标表示颈部关节编号. 关节编号详见platformDefine.h" alt="" coords="7,208,237,235"/>
+<area shape="rect" id="node7" href="$d0/dca/struct__VCI__CAN__STATUS.html" title=" " alt="" coords="51,265,193,292"/>
+</map>

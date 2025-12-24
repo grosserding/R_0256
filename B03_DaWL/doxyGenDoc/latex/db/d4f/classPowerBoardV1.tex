@@ -1,0 +1,312 @@
+\hypertarget{classPowerBoardV1}{}\doxysection{Power\+Board\+V1类 参考}
+\label{classPowerBoardV1}\index{PowerBoardV1@{PowerBoardV1}}
+
+
+\mbox{\hyperlink{classPowerBoardV1}{Power\+Board\+V1}} 类实现电源版通讯接口，通过\+M\+O\+D\+B\+U\+S-\/\+R\+T\+U主站协议与电源板串口通讯  
+
+
+
+
+{\ttfamily \#include $<$powerboardv1.\+h$>$}
+
+
+
+类 Power\+Board\+V1 继承关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=168pt]{d4/da9/classPowerBoardV1__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Power\+Board\+V1 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{d0/d7d/classPowerBoardV1__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1BitReg}{Bit\+Reg}}
+\begin{DoxyCompactList}\small\item\em Bit\+Reg按位表示\+I\+O内容 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1}{Cmd\+Reg1}}
+\begin{DoxyCompactList}\small\item\em Cmd\+Reg1是从站对象字典内容，按位表示指令 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardCfg}{Power\+Board\+Cfg}}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+Cfg结构体表示该类的配置结构 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardInput}{Power\+Board\+Input}}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+Input结构体表示该类的输入结构 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD}{Power\+Board\+OD}}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+O\+D联合体表示\+M\+O\+D\+B\+U\+S通讯对象字典 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardOutput}{Power\+Board\+Output}}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+Output结构体表示该类的输出结构 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1}{Sta\+Reg1}}
+\begin{DoxyCompactList}\small\item\em Sta\+Reg1是从站对象字典内容，按位表示当前状态值 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg2}{Sta\+Reg2}}
+\begin{DoxyCompactList}\small\item\em Sta\+Reg2是从站对象字典内容，按位表示当前状态值,预留不用 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 类型}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7c}{Power\+Board\+Run\+Status}} \{ \mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7cad95a349ebc928ca88372d16e8e6439a2}{Offline}} =0, 
+\mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca649f86d34722544f237670d59e8f2bfe}{Uninitalized}} =1, 
+\mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca246e770c441cb5f2f3a6e5fc4acf22e2}{Running}} =2, 
+\mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca7bc584ff3c416f5e353a3f948b45fe91}{Error}} =3
+ \}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+Run\+Status枚举表示模块的运行状态,以便自动配置电源板的参数。 目前版本暂未作实现，电源板参数用其他上位机串口设置 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 槽}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classPowerBoardV1_ad1202e99a2949034d555614bf1b4ed07}{on\+\_\+mdb\+Request\+Finished}} ()
+\begin{DoxyCompactList}\small\item\em on\+\_\+mdb\+Request\+Finished M\+O\+D\+B\+U\+S主站请求完成事件回调 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classPowerBoardV1_ab7112977e4927592537fa2f5830fdec6}{on\+\_\+mdb\+Request\+Err}} (Q\+Modbus\+Device\+::\+Error err)
+\begin{DoxyCompactList}\small\item\em on\+\_\+mdb\+Request\+Err M\+O\+D\+B\+U\+S主战通讯错误事件回调 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classPowerBoardV1_ab5de10317abc0c23b0e8c6d326a5763d}{Power\+Board\+V1}} (Q\+Object $\ast$parent=nullptr)
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{classPowerBoardV1}{Power\+Board\+V1}} Q\+Object默认构造函数 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classPowerBoardV1_a12bf48e0d17daa80d0ca639ccb48f0de}{Init}} ()
+\begin{DoxyCompactList}\small\item\em Init 初始化 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classPowerBoardV1_acc6acd4e567aa539ec06445e20924598}{loop}} ()
+\begin{DoxyCompactList}\small\item\em loop 轮询 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardInput}{Power\+Board\+Input}} \mbox{\hyperlink{classPowerBoardV1_a85926619c965689cff3634df599622de}{input}}
+\begin{DoxyCompactList}\small\item\em input输入缓冲区实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardOutput}{Power\+Board\+Output}} \mbox{\hyperlink{classPowerBoardV1_a2180b8e2a21cd0cd5358c040a49ef167}{output}}
+\begin{DoxyCompactList}\small\item\em output输出缓冲区实例 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classPowerBoardV1_a67de22f058a8fbfaab10947570829ba6}{send\+New\+Request}} ()
+\begin{DoxyCompactList}\small\item\em send\+New\+Request 发送下一帧请求 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classPowerBoardV1_a9360c4c66a40e990a6ef53716536d10b}{timer\+Event}} (Q\+Timer\+Event $\ast$event) override
+\end{DoxyCompactItemize}
+\doxysubsection*{Private 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD}{Power\+Board\+OD}} \mbox{\hyperlink{classPowerBoardV1_a306123649548a1c0270b2d24b598e0f3}{m\+\_\+od}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+od对象字典实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardCfg}{Power\+Board\+Cfg}} \mbox{\hyperlink{classPowerBoardV1_a76f3f43dcf6ecac97ad9a79d8e248d40}{m\+\_\+cfg}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+cfg配置内容实例 \end{DoxyCompactList}\item 
+Q\+Modbus\+Rtu\+Serial\+Master \mbox{\hyperlink{classPowerBoardV1_a77131aaf8f3f4d5147215349f3703f32}{m\+\_\+master}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+master M\+O\+D\+B\+U\+S-\/\+R\+T\+U主站对象实例 \end{DoxyCompactList}\item 
+Q\+Modbus\+Reply $\ast$ \mbox{\hyperlink{classPowerBoardV1_a9129766985b11a99be28d8b6c7517a18}{m\+\_\+last\+Reply}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+last\+Reply 最后一帧通讯数据的应答实例指针 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7c}{Power\+Board\+Run\+Status}} \mbox{\hyperlink{classPowerBoardV1_a29ed294b891dccd48187e9deaf50e499}{m\+\_\+status}} =\mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7cad95a349ebc928ca88372d16e8e6439a2}{Offline}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+status 电源板运行状态，暂未用到 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classPowerBoardV1_a7c07a18fed58067e7214769c157444b9}{m\+\_\+need\+Write\+Data}} =false
+\begin{DoxyCompactList}\small\item\em m\+\_\+need\+Write\+Data 有数据需要写入电源板的标记 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{classPowerBoardV1}{Power\+Board\+V1}} 类实现电源版通讯接口，通过\+M\+O\+D\+B\+U\+S-\/\+R\+T\+U主站协议与电源板串口通讯 
+
+\doxysubsection{成员枚举类型说明}
+\mbox{\Hypertarget{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7c}\label{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7c}} 
+\index{PowerBoardV1@{PowerBoardV1}!PowerBoardRunStatus@{PowerBoardRunStatus}}
+\index{PowerBoardRunStatus@{PowerBoardRunStatus}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{PowerBoardRunStatus}{PowerBoardRunStatus}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7c}{Power\+Board\+V1\+::\+Power\+Board\+Run\+Status}}}
+
+
+
+Power\+Board\+Run\+Status枚举表示模块的运行状态,以便自动配置电源板的参数。 目前版本暂未作实现，电源板参数用其他上位机串口设置 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Offline@{Offline}!PowerBoardV1@{PowerBoardV1}}\index{PowerBoardV1@{PowerBoardV1}!Offline@{Offline}}}\mbox{\Hypertarget{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7cad95a349ebc928ca88372d16e8e6439a2}\label{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7cad95a349ebc928ca88372d16e8e6439a2}} 
+Offline&设备离线 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Uninitalized@{Uninitalized}!PowerBoardV1@{PowerBoardV1}}\index{PowerBoardV1@{PowerBoardV1}!Uninitalized@{Uninitalized}}}\mbox{\Hypertarget{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca649f86d34722544f237670d59e8f2bfe}\label{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca649f86d34722544f237670d59e8f2bfe}} 
+Uninitalized&设备未初始化 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running@{Running}!PowerBoardV1@{PowerBoardV1}}\index{PowerBoardV1@{PowerBoardV1}!Running@{Running}}}\mbox{\Hypertarget{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca246e770c441cb5f2f3a6e5fc4acf22e2}\label{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca246e770c441cb5f2f3a6e5fc4acf22e2}} 
+Running&设备运行中 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Error@{Error}!PowerBoardV1@{PowerBoardV1}}\index{PowerBoardV1@{PowerBoardV1}!Error@{Error}}}\mbox{\Hypertarget{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca7bc584ff3c416f5e353a3f948b45fe91}\label{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7ca7bc584ff3c416f5e353a3f948b45fe91}} 
+Error&设备故障 \\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classPowerBoardV1_ab5de10317abc0c23b0e8c6d326a5763d}\label{classPowerBoardV1_ab5de10317abc0c23b0e8c6d326a5763d}} 
+\index{PowerBoardV1@{PowerBoardV1}!PowerBoardV1@{PowerBoardV1}}
+\index{PowerBoardV1@{PowerBoardV1}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{PowerBoardV1()}{PowerBoardV1()}}
+{\footnotesize\ttfamily Power\+Board\+V1\+::\+Power\+Board\+V1 (\begin{DoxyParamCaption}\item[{Q\+Object $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+\mbox{\hyperlink{classPowerBoardV1}{Power\+Board\+V1}} Q\+Object默认构造函数 
+
+
+\begin{DoxyParams}{参数}
+{\em parent} & Q\+Object父对象指针 \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classPowerBoardV1_a12bf48e0d17daa80d0ca639ccb48f0de}\label{classPowerBoardV1_a12bf48e0d17daa80d0ca639ccb48f0de}} 
+\index{PowerBoardV1@{PowerBoardV1}!Init@{Init}}
+\index{Init@{Init}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{Init()}{Init()}}
+{\footnotesize\ttfamily bool Power\+Board\+V1\+::\+Init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Init 初始化 
+
+\begin{DoxyReturn}{返回}
+true -\/ 成功， flase -\/ 失败 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classPowerBoardV1_acc6acd4e567aa539ec06445e20924598}\label{classPowerBoardV1_acc6acd4e567aa539ec06445e20924598}} 
+\index{PowerBoardV1@{PowerBoardV1}!loop@{loop}}
+\index{loop@{loop}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{loop()}{loop()}}
+{\footnotesize\ttfamily void Power\+Board\+V1\+::loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+loop 轮询 
+
+\mbox{\Hypertarget{classPowerBoardV1_ab7112977e4927592537fa2f5830fdec6}\label{classPowerBoardV1_ab7112977e4927592537fa2f5830fdec6}} 
+\index{PowerBoardV1@{PowerBoardV1}!on\_mdbRequestErr@{on\_mdbRequestErr}}
+\index{on\_mdbRequestErr@{on\_mdbRequestErr}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{on\_mdbRequestErr}{on\_mdbRequestErr}}
+{\footnotesize\ttfamily void Power\+Board\+V1\+::on\+\_\+mdb\+Request\+Err (\begin{DoxyParamCaption}\item[{Q\+Modbus\+Device\+::\+Error}]{err }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+on\+\_\+mdb\+Request\+Err M\+O\+D\+B\+U\+S主战通讯错误事件回调 
+
+
+\begin{DoxyParams}{参数}
+{\em err} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classPowerBoardV1_ad1202e99a2949034d555614bf1b4ed07}\label{classPowerBoardV1_ad1202e99a2949034d555614bf1b4ed07}} 
+\index{PowerBoardV1@{PowerBoardV1}!on\_mdbRequestFinished@{on\_mdbRequestFinished}}
+\index{on\_mdbRequestFinished@{on\_mdbRequestFinished}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{on\_mdbRequestFinished}{on\_mdbRequestFinished}}
+{\footnotesize\ttfamily void Power\+Board\+V1\+::on\+\_\+mdb\+Request\+Finished (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+
+
+on\+\_\+mdb\+Request\+Finished M\+O\+D\+B\+U\+S主站请求完成事件回调 
+
+\mbox{\Hypertarget{classPowerBoardV1_a67de22f058a8fbfaab10947570829ba6}\label{classPowerBoardV1_a67de22f058a8fbfaab10947570829ba6}} 
+\index{PowerBoardV1@{PowerBoardV1}!sendNewRequest@{sendNewRequest}}
+\index{sendNewRequest@{sendNewRequest}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{sendNewRequest()}{sendNewRequest()}}
+{\footnotesize\ttfamily void Power\+Board\+V1\+::send\+New\+Request (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+send\+New\+Request 发送下一帧请求 
+
+\mbox{\Hypertarget{classPowerBoardV1_a9360c4c66a40e990a6ef53716536d10b}\label{classPowerBoardV1_a9360c4c66a40e990a6ef53716536d10b}} 
+\index{PowerBoardV1@{PowerBoardV1}!timerEvent@{timerEvent}}
+\index{timerEvent@{timerEvent}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{timerEvent()}{timerEvent()}}
+{\footnotesize\ttfamily void Power\+Board\+V1\+::timer\+Event (\begin{DoxyParamCaption}\item[{Q\+Timer\+Event $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [private]}}
+
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classPowerBoardV1_a85926619c965689cff3634df599622de}\label{classPowerBoardV1_a85926619c965689cff3634df599622de}} 
+\index{PowerBoardV1@{PowerBoardV1}!input@{input}}
+\index{input@{input}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{input}{input}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardInput}{Power\+Board\+Input}} Power\+Board\+V1\+::input}
+
+
+
+input输入缓冲区实例 
+
+\mbox{\Hypertarget{classPowerBoardV1_a76f3f43dcf6ecac97ad9a79d8e248d40}\label{classPowerBoardV1_a76f3f43dcf6ecac97ad9a79d8e248d40}} 
+\index{PowerBoardV1@{PowerBoardV1}!m\_cfg@{m\_cfg}}
+\index{m\_cfg@{m\_cfg}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{m\_cfg}{m\_cfg}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardCfg}{Power\+Board\+Cfg}} Power\+Board\+V1\+::m\+\_\+cfg\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+cfg配置内容实例 
+
+\mbox{\Hypertarget{classPowerBoardV1_a9129766985b11a99be28d8b6c7517a18}\label{classPowerBoardV1_a9129766985b11a99be28d8b6c7517a18}} 
+\index{PowerBoardV1@{PowerBoardV1}!m\_lastReply@{m\_lastReply}}
+\index{m\_lastReply@{m\_lastReply}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{m\_lastReply}{m\_lastReply}}
+{\footnotesize\ttfamily Q\+Modbus\+Reply$\ast$ Power\+Board\+V1\+::m\+\_\+last\+Reply\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+last\+Reply 最后一帧通讯数据的应答实例指针 
+
+\mbox{\Hypertarget{classPowerBoardV1_a77131aaf8f3f4d5147215349f3703f32}\label{classPowerBoardV1_a77131aaf8f3f4d5147215349f3703f32}} 
+\index{PowerBoardV1@{PowerBoardV1}!m\_master@{m\_master}}
+\index{m\_master@{m\_master}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{m\_master}{m\_master}}
+{\footnotesize\ttfamily Q\+Modbus\+Rtu\+Serial\+Master Power\+Board\+V1\+::m\+\_\+master\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+master M\+O\+D\+B\+U\+S-\/\+R\+T\+U主站对象实例 
+
+\mbox{\Hypertarget{classPowerBoardV1_a7c07a18fed58067e7214769c157444b9}\label{classPowerBoardV1_a7c07a18fed58067e7214769c157444b9}} 
+\index{PowerBoardV1@{PowerBoardV1}!m\_needWriteData@{m\_needWriteData}}
+\index{m\_needWriteData@{m\_needWriteData}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{m\_needWriteData}{m\_needWriteData}}
+{\footnotesize\ttfamily bool Power\+Board\+V1\+::m\+\_\+need\+Write\+Data =false\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+need\+Write\+Data 有数据需要写入电源板的标记 
+
+\mbox{\Hypertarget{classPowerBoardV1_a306123649548a1c0270b2d24b598e0f3}\label{classPowerBoardV1_a306123649548a1c0270b2d24b598e0f3}} 
+\index{PowerBoardV1@{PowerBoardV1}!m\_od@{m\_od}}
+\index{m\_od@{m\_od}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{m\_od}{m\_od}}
+{\footnotesize\ttfamily \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD}{Power\+Board\+OD}} Power\+Board\+V1\+::m\+\_\+od\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+od对象字典实例 
+
+\mbox{\Hypertarget{classPowerBoardV1_a29ed294b891dccd48187e9deaf50e499}\label{classPowerBoardV1_a29ed294b891dccd48187e9deaf50e499}} 
+\index{PowerBoardV1@{PowerBoardV1}!m\_status@{m\_status}}
+\index{m\_status@{m\_status}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{m\_status}{m\_status}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7c}{Power\+Board\+Run\+Status}} Power\+Board\+V1\+::m\+\_\+status =\mbox{\hyperlink{classPowerBoardV1_aedeb2a36ade25d5de7990069e116ce7cad95a349ebc928ca88372d16e8e6439a2}{Offline}}\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+status 电源板运行状态，暂未用到 
+
+\mbox{\Hypertarget{classPowerBoardV1_a2180b8e2a21cd0cd5358c040a49ef167}\label{classPowerBoardV1_a2180b8e2a21cd0cd5358c040a49ef167}} 
+\index{PowerBoardV1@{PowerBoardV1}!output@{output}}
+\index{output@{output}!PowerBoardV1@{PowerBoardV1}}
+\doxysubsubsection{\texorpdfstring{output}{output}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardOutput}{Power\+Board\+Output}} Power\+Board\+V1\+::output}
+
+
+
+output输出缓冲区实例 
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{powerboardv1_8h}{powerboardv1.\+h}}\item 
+devices/\mbox{\hyperlink{powerboardv1_8cpp}{powerboardv1.\+cpp}}\end{DoxyCompactItemize}

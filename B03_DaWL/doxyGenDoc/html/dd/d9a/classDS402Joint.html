@@ -1,0 +1,812 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: DS402Joint类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../db/da3/classDS402Joint-members.html">所有成员列表</a>  </div>
+  <div class="headertitle">
+<div class="title">DS402Joint类 参考</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="../../dd/d9a/classDS402Joint.html" title="DS402Joint 类抽象表示CiA DS402类型驱动器">DS402Joint</a> 类抽象表示CiA DS402类型驱动器  
+ <a href="../../dd/d9a/classDS402Joint.html#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="../../d6/db5/devices_2ds402joint_8h_source.html">ds402joint.h</a>&gt;</code></p>
+<div class="dynheader">
+DS402Joint 的协作图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../de/dbb/classDS402Joint__coll__graph.png" border="0" usemap="#DS402Joint_coll__map" alt="Collaboration graph"/></div>
+<map name="DS402Joint_coll__map" id="DS402Joint_coll__map">
+<area shape="rect" title="DS402Joint 类抽象表示CiA DS402类型驱动器" alt="" coords="347,107,440,133"/>
+<area shape="rect" href="../../d2/d70/structDS402Joint_1_1DS402JointOutput.html" title="DS402JointOutput 结构体表示输出变量" alt="" coords="5,5,221,32"/>
+<area shape="rect" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html" title="DS402JointCfg 结构体表示配置信息" alt="" coords="16,56,211,83"/>
+<area shape="rect" href="../../d3/deb/unionDS402Joint_1_1Obj6041Staword.html" title="Obj6041Staword 联合体表示CiA DS402中的状态字结构，地址6041h&#45;00h" alt="" coords="9,107,217,133"/>
+<area shape="rect" href="../../d4/d1b/unionDS402Joint_1_1Obj6040Ctrlword.html" title=" " alt="" coords="8,157,219,184"/>
+<area shape="rect" href="../../dc/d6c/structDS402Joint_1_1DS402JointInput.html" title="DS402JointInput 结构体表示输入变量" alt="" coords="11,215,216,241"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html">DS402JointCfg</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html" title="DS402JointCfg 结构体表示配置信息">DS402JointCfg</a> 结构体表示配置信息  <a href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dc/d6c/structDS402Joint_1_1DS402JointInput.html">DS402JointInput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../dc/d6c/structDS402Joint_1_1DS402JointInput.html" title="DS402JointInput 结构体表示输入变量">DS402JointInput</a> 结构体表示输入变量  <a href="../../dc/d6c/structDS402Joint_1_1DS402JointInput.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d70/structDS402Joint_1_1DS402JointOutput.html">DS402JointOutput</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d2/d70/structDS402Joint_1_1DS402JointOutput.html" title="DS402JointOutput 结构体表示输出变量">DS402JointOutput</a> 结构体表示输出变量  <a href="../../d2/d70/structDS402Joint_1_1DS402JointOutput.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">union &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d4/d1b/unionDS402Joint_1_1Obj6040Ctrlword.html">Obj6040Ctrlword</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">union &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/deb/unionDS402Joint_1_1Obj6041Staword.html">Obj6041Staword</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d3/deb/unionDS402Joint_1_1Obj6041Staword.html" title="Obj6041Staword 联合体表示CiA DS402中的状态字结构，地址6041h-00h">Obj6041Staword</a> 联合体表示CiA DS402中的状态字结构，地址6041h-00h  <a href="../../d3/deb/unionDS402Joint_1_1Obj6041Staword.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a72c4f07fee43ab3d8cfb1fd677c28527"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527">DS402JointWorkMode</a> { <br />
+&#160;&#160;<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb">Encoder</a> =-3, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01">CyclicSyncPosition</a> =8, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8">ProfilePosition</a> =1, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce">ProfileTorque</a> =4, 
+<br />
+&#160;&#160;<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490">MitMixMode</a> =50, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09">NoInterplorCyclicSyncPosition</a> =56, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb">Encoder</a> =-3, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01">CyclicSyncPosition</a> =8, 
+<br />
+&#160;&#160;<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8">ProfilePosition</a> =1, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce">ProfileTorque</a> =4, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490">MitMixMode</a> =50, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09">NoInterplorCyclicSyncPosition</a> =56
+<br />
+ }</td></tr>
+<tr class="separator:a72c4f07fee43ab3d8cfb1fd677c28527"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72c4f07fee43ab3d8cfb1fd677c28527"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527">DS402JointWorkMode</a> { <br />
+&#160;&#160;<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb">Encoder</a> =-3, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01">CyclicSyncPosition</a> =8, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8">ProfilePosition</a> =1, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce">ProfileTorque</a> =4, 
+<br />
+&#160;&#160;<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490">MitMixMode</a> =50, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09">NoInterplorCyclicSyncPosition</a> =56, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb">Encoder</a> =-3, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01">CyclicSyncPosition</a> =8, 
+<br />
+&#160;&#160;<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8">ProfilePosition</a> =1, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce">ProfileTorque</a> =4, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490">MitMixMode</a> =50, 
+<a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09">NoInterplorCyclicSyncPosition</a> =56
+<br />
+ }</td></tr>
+<tr class="separator:a72c4f07fee43ab3d8cfb1fd677c28527"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a23c18926e7198e31c3913fb67d06c05d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a23c18926e7198e31c3913fb67d06c05d">DS402Joint</a> ()</td></tr>
+<tr class="separator:a23c18926e7198e31c3913fb67d06c05d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7eec7aa83b1f494a03e834ce4ed1f426"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a7eec7aa83b1f494a03e834ce4ed1f426">init</a> ()</td></tr>
+<tr class="memdesc:a7eec7aa83b1f494a03e834ce4ed1f426"><td class="mdescLeft">&#160;</td><td class="mdescRight">init初始化  <a href="../../dd/d9a/classDS402Joint.html#a7eec7aa83b1f494a03e834ce4ed1f426">更多...</a><br /></td></tr>
+<tr class="separator:a7eec7aa83b1f494a03e834ce4ed1f426"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a268850c33298e26b3e10e29021eaffbb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a268850c33298e26b3e10e29021eaffbb">aftLoop</a> ()</td></tr>
+<tr class="memdesc:a268850c33298e26b3e10e29021eaffbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">aftLoop后置轮询  <a href="../../dd/d9a/classDS402Joint.html#a268850c33298e26b3e10e29021eaffbb">更多...</a><br /></td></tr>
+<tr class="separator:a268850c33298e26b3e10e29021eaffbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa91da3c7eeca7948754c2c8263acdffb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#aa91da3c7eeca7948754c2c8263acdffb">preLoop</a> ()</td></tr>
+<tr class="memdesc:aa91da3c7eeca7948754c2c8263acdffb"><td class="mdescLeft">&#160;</td><td class="mdescRight">preLoop 前置轮询  <a href="../../dd/d9a/classDS402Joint.html#aa91da3c7eeca7948754c2c8263acdffb">更多...</a><br /></td></tr>
+<tr class="separator:aa91da3c7eeca7948754c2c8263acdffb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cf889b36bc6297a3c30703a3d8e2adb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a7cf889b36bc6297a3c30703a3d8e2adb">loadCfg</a> (<a class="el" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html">DS402JointCfg</a> &amp;a_cfg)</td></tr>
+<tr class="memdesc:a7cf889b36bc6297a3c30703a3d8e2adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">loadCfg加载配置  <a href="../../dd/d9a/classDS402Joint.html#a7cf889b36bc6297a3c30703a3d8e2adb">更多...</a><br /></td></tr>
+<tr class="separator:a7cf889b36bc6297a3c30703a3d8e2adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23c18926e7198e31c3913fb67d06c05d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a23c18926e7198e31c3913fb67d06c05d">DS402Joint</a> ()</td></tr>
+<tr class="separator:a23c18926e7198e31c3913fb67d06c05d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7eec7aa83b1f494a03e834ce4ed1f426"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a7eec7aa83b1f494a03e834ce4ed1f426">init</a> ()</td></tr>
+<tr class="memdesc:a7eec7aa83b1f494a03e834ce4ed1f426"><td class="mdescLeft">&#160;</td><td class="mdescRight">init初始化  <a href="../../dd/d9a/classDS402Joint.html#a7eec7aa83b1f494a03e834ce4ed1f426">更多...</a><br /></td></tr>
+<tr class="separator:a7eec7aa83b1f494a03e834ce4ed1f426"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a268850c33298e26b3e10e29021eaffbb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a268850c33298e26b3e10e29021eaffbb">aftLoop</a> ()</td></tr>
+<tr class="memdesc:a268850c33298e26b3e10e29021eaffbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">aftLoop后置轮询  <a href="../../dd/d9a/classDS402Joint.html#a268850c33298e26b3e10e29021eaffbb">更多...</a><br /></td></tr>
+<tr class="separator:a268850c33298e26b3e10e29021eaffbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa91da3c7eeca7948754c2c8263acdffb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#aa91da3c7eeca7948754c2c8263acdffb">preLoop</a> ()</td></tr>
+<tr class="memdesc:aa91da3c7eeca7948754c2c8263acdffb"><td class="mdescLeft">&#160;</td><td class="mdescRight">preLoop 前置轮询  <a href="../../dd/d9a/classDS402Joint.html#aa91da3c7eeca7948754c2c8263acdffb">更多...</a><br /></td></tr>
+<tr class="separator:aa91da3c7eeca7948754c2c8263acdffb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cf889b36bc6297a3c30703a3d8e2adb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a7cf889b36bc6297a3c30703a3d8e2adb">loadCfg</a> (<a class="el" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html">DS402JointCfg</a> &amp;a_cfg)</td></tr>
+<tr class="memdesc:a7cf889b36bc6297a3c30703a3d8e2adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">loadCfg加载配置  <a href="../../dd/d9a/classDS402Joint.html#a7cf889b36bc6297a3c30703a3d8e2adb">更多...</a><br /></td></tr>
+<tr class="separator:a7cf889b36bc6297a3c30703a3d8e2adb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:a594136ecf9019ad76221358cd8a50762"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a594136ecf9019ad76221358cd8a50762">m_hasBeenEnabled</a> =false</td></tr>
+<tr class="memdesc:a594136ecf9019ad76221358cd8a50762"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_hasBeenEnabled 已被使能过一次的标记，用来防止不停重复使能电机  <a href="../../dd/d9a/classDS402Joint.html#a594136ecf9019ad76221358cd8a50762">更多...</a><br /></td></tr>
+<tr class="separator:a594136ecf9019ad76221358cd8a50762"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab8e4cd0835b0949ace1ba376838e7542"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d6c/structDS402Joint_1_1DS402JointInput.html">DS402JointInput</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#ab8e4cd0835b0949ace1ba376838e7542">input</a></td></tr>
+<tr class="memdesc:ab8e4cd0835b0949ace1ba376838e7542"><td class="mdescLeft">&#160;</td><td class="mdescRight">input 输入变量实例  <a href="../../dd/d9a/classDS402Joint.html#ab8e4cd0835b0949ace1ba376838e7542">更多...</a><br /></td></tr>
+<tr class="separator:ab8e4cd0835b0949ace1ba376838e7542"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7f42fcbd97c0a1cf82911abae83a7ef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/d70/structDS402Joint_1_1DS402JointOutput.html">DS402JointOutput</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#ae7f42fcbd97c0a1cf82911abae83a7ef">output</a></td></tr>
+<tr class="memdesc:ae7f42fcbd97c0a1cf82911abae83a7ef"><td class="mdescLeft">&#160;</td><td class="mdescRight">output 输出变量实例  <a href="../../dd/d9a/classDS402Joint.html#ae7f42fcbd97c0a1cf82911abae83a7ef">更多...</a><br /></td></tr>
+<tr class="separator:ae7f42fcbd97c0a1cf82911abae83a7ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2ea7d7c00e08ded3fe844c1236007d3f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a2ea7d7c00e08ded3fe844c1236007d3f">m_setPoint</a> =false</td></tr>
+<tr class="memdesc:a2ea7d7c00e08ded3fe844c1236007d3f"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_setPoint 轮廓位置模式下用于反复反转setPoint的变量  <a href="../../dd/d9a/classDS402Joint.html#a2ea7d7c00e08ded3fe844c1236007d3f">更多...</a><br /></td></tr>
+<tr class="separator:a2ea7d7c00e08ded3fe844c1236007d3f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:a17c18bfee4f56eac553b03f02363a7d1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d4/d1b/unionDS402Joint_1_1Obj6040Ctrlword.html">Obj6040Ctrlword</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a17c18bfee4f56eac553b03f02363a7d1">m_ctrlword</a></td></tr>
+<tr class="memdesc:a17c18bfee4f56eac553b03f02363a7d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_ctrlword 控制字实例  <a href="../../dd/d9a/classDS402Joint.html#a17c18bfee4f56eac553b03f02363a7d1">更多...</a><br /></td></tr>
+<tr class="separator:a17c18bfee4f56eac553b03f02363a7d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ea5a2ddf5a8fb90adfe27caa305d9df"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d3/deb/unionDS402Joint_1_1Obj6041Staword.html">Obj6041Staword</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a1ea5a2ddf5a8fb90adfe27caa305d9df">m_staword</a></td></tr>
+<tr class="memdesc:a1ea5a2ddf5a8fb90adfe27caa305d9df"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_staword 状态字实例  <a href="../../dd/d9a/classDS402Joint.html#a1ea5a2ddf5a8fb90adfe27caa305d9df">更多...</a><br /></td></tr>
+<tr class="separator:a1ea5a2ddf5a8fb90adfe27caa305d9df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4249a565bf9fa6bc8aea6ac2ea758a61"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html">DS402JointCfg</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a4249a565bf9fa6bc8aea6ac2ea758a61">m_cfg</a></td></tr>
+<tr class="memdesc:a4249a565bf9fa6bc8aea6ac2ea758a61"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_cfg 配置实例  <a href="../../dd/d9a/classDS402Joint.html#a4249a565bf9fa6bc8aea6ac2ea758a61">更多...</a><br /></td></tr>
+<tr class="separator:a4249a565bf9fa6bc8aea6ac2ea758a61"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aefb450f4ee360c793ec038160373eda1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d6c/structDS402Joint_1_1DS402JointInput.html">DS402JointInput</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#aefb450f4ee360c793ec038160373eda1">m_lastInput</a></td></tr>
+<tr class="memdesc:aefb450f4ee360c793ec038160373eda1"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_lastInput 上周期输入内容镜像  <a href="../../dd/d9a/classDS402Joint.html#aefb450f4ee360c793ec038160373eda1">更多...</a><br /></td></tr>
+<tr class="separator:aefb450f4ee360c793ec038160373eda1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5396bf640095202d8cc40f09130cfec4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527">DS402JointWorkMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a5396bf640095202d8cc40f09130cfec4">m_workMode</a></td></tr>
+<tr class="memdesc:a5396bf640095202d8cc40f09130cfec4"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_workMode 当前工作模式（状态机状态）  <a href="../../dd/d9a/classDS402Joint.html#a5396bf640095202d8cc40f09130cfec4">更多...</a><br /></td></tr>
+<tr class="separator:a5396bf640095202d8cc40f09130cfec4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a086ea2b136c807d9899f988d02efb0fe"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a086ea2b136c807d9899f988d02efb0fe">m_lastOutputPos</a></td></tr>
+<tr class="memdesc:a086ea2b136c807d9899f988d02efb0fe"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_lastOutputPos 上周期输出的位置  <a href="../../dd/d9a/classDS402Joint.html#a086ea2b136c807d9899f988d02efb0fe">更多...</a><br /></td></tr>
+<tr class="separator:a086ea2b136c807d9899f988d02efb0fe"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a212cb37ce6ac19ede6ed7b5c2fb20072"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a212cb37ce6ac19ede6ed7b5c2fb20072">m_lastVelPlan</a> =0.0f</td></tr>
+<tr class="memdesc:a212cb37ce6ac19ede6ed7b5c2fb20072"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_lastVelPlan 上周期的速度规划  <a href="../../dd/d9a/classDS402Joint.html#a212cb37ce6ac19ede6ed7b5c2fb20072">更多...</a><br /></td></tr>
+<tr class="separator:a212cb37ce6ac19ede6ed7b5c2fb20072"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a63bfaa72f648b05b3291289064f0ed3d"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/d9a/classDS402Joint.html#a63bfaa72f648b05b3291289064f0ed3d">m_dt</a> =0.0005f</td></tr>
+<tr class="memdesc:a63bfaa72f648b05b3291289064f0ed3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_dt 轮询时间间隔  <a href="../../dd/d9a/classDS402Joint.html#a63bfaa72f648b05b3291289064f0ed3d">更多...</a><br /></td></tr>
+<tr class="separator:a63bfaa72f648b05b3291289064f0ed3d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p><a class="el" href="../../dd/d9a/classDS402Joint.html" title="DS402Joint 类抽象表示CiA DS402类型驱动器">DS402Joint</a> 类抽象表示CiA DS402类型驱动器 </p>
+</div><h2 class="groupheader">成员枚举类型说明</h2>
+<a id="a72c4f07fee43ab3d8cfb1fd677c28527"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72c4f07fee43ab3d8cfb1fd677c28527">&#9670;&nbsp;</a></span>DS402JointWorkMode <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527">DS402Joint::DS402JointWorkMode</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>枚举表示关节工作模式 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb"></a>Encoder&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01"></a>CyclicSyncPosition&#160;</td><td class="fielddoc"><p>周期位置同步模式（上位主控做运行轨迹规划），默认打开S规划插补 <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8"></a>ProfilePosition&#160;</td><td class="fielddoc"><p>轮廓位置模式（驱动器作运行轨迹规划） <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce"></a>ProfileTorque&#160;</td><td class="fielddoc"><p>力矩模式 <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490"></a>MitMixMode&#160;</td><td class="fielddoc"><p>仿Mit四足机器人力位混合控制 <br  />
+</p>
+<p>仿Mit四足机器人力位混合控制 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09"></a>NoInterplorCyclicSyncPosition&#160;</td><td class="fielddoc"><p>去除S规划的周期位置同步模式（上位主控做运行轨迹规划） </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb"></a>Encoder&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01"></a>CyclicSyncPosition&#160;</td><td class="fielddoc"><p>周期位置同步模式（上位主控做运行轨迹规划），默认打开S规划插补 <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8"></a>ProfilePosition&#160;</td><td class="fielddoc"><p>轮廓位置模式（驱动器作运行轨迹规划） <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce"></a>ProfileTorque&#160;</td><td class="fielddoc"><p>力矩模式 <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490"></a>MitMixMode&#160;</td><td class="fielddoc"><p>仿Mit四足机器人力位混合控制 <br  />
+</p>
+<p>仿Mit四足机器人力位混合控制 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09"></a>NoInterplorCyclicSyncPosition&#160;</td><td class="fielddoc"><p>去除S规划的周期位置同步模式（上位主控做运行轨迹规划） </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a72c4f07fee43ab3d8cfb1fd677c28527"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72c4f07fee43ab3d8cfb1fd677c28527">&#9670;&nbsp;</a></span>DS402JointWorkMode <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527">DS402Joint::DS402JointWorkMode</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb"></a>Encoder&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01"></a>CyclicSyncPosition&#160;</td><td class="fielddoc"><p>周期位置同步模式（上位主控做运行轨迹规划），默认打开S规划插补 <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8"></a>ProfilePosition&#160;</td><td class="fielddoc"><p>轮廓位置模式（驱动器作运行轨迹规划） <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce"></a>ProfileTorque&#160;</td><td class="fielddoc"><p>力矩模式 <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490"></a>MitMixMode&#160;</td><td class="fielddoc"><p>仿Mit四足机器人力位混合控制 <br  />
+</p>
+<p>仿Mit四足机器人力位混合控制 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09"></a>NoInterplorCyclicSyncPosition&#160;</td><td class="fielddoc"><p>去除S规划的周期位置同步模式（上位主控做运行轨迹规划） </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb"></a>Encoder&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01"></a>CyclicSyncPosition&#160;</td><td class="fielddoc"><p>周期位置同步模式（上位主控做运行轨迹规划），默认打开S规划插补 <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8"></a>ProfilePosition&#160;</td><td class="fielddoc"><p>轮廓位置模式（驱动器作运行轨迹规划） <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce"></a>ProfileTorque&#160;</td><td class="fielddoc"><p>力矩模式 <br  />
+ </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490"></a>MitMixMode&#160;</td><td class="fielddoc"><p>仿Mit四足机器人力位混合控制 <br  />
+</p>
+<p>仿Mit四足机器人力位混合控制 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09"></a>NoInterplorCyclicSyncPosition&#160;</td><td class="fielddoc"><p>去除S规划的周期位置同步模式（上位主控做运行轨迹规划） </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a23c18926e7198e31c3913fb67d06c05d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23c18926e7198e31c3913fb67d06c05d">&#9670;&nbsp;</a></span>DS402Joint() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DS402Joint::DS402Joint </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a23c18926e7198e31c3913fb67d06c05d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23c18926e7198e31c3913fb67d06c05d">&#9670;&nbsp;</a></span>DS402Joint() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">DS402Joint::DS402Joint </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a268850c33298e26b3e10e29021eaffbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a268850c33298e26b3e10e29021eaffbb">&#9670;&nbsp;</a></span>aftLoop() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DS402Joint::aftLoop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>aftLoop后置轮询 </p>
+
+</div>
+</div>
+<a id="a268850c33298e26b3e10e29021eaffbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a268850c33298e26b3e10e29021eaffbb">&#9670;&nbsp;</a></span>aftLoop() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DS402Joint::aftLoop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>aftLoop后置轮询 </p>
+
+</div>
+</div>
+<a id="a7eec7aa83b1f494a03e834ce4ed1f426"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7eec7aa83b1f494a03e834ce4ed1f426">&#9670;&nbsp;</a></span>init() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DS402Joint::init </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>init初始化 </p>
+
+</div>
+</div>
+<a id="a7eec7aa83b1f494a03e834ce4ed1f426"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7eec7aa83b1f494a03e834ce4ed1f426">&#9670;&nbsp;</a></span>init() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DS402Joint::init </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>init初始化 </p>
+
+</div>
+</div>
+<a id="a7cf889b36bc6297a3c30703a3d8e2adb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cf889b36bc6297a3c30703a3d8e2adb">&#9670;&nbsp;</a></span>loadCfg() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DS402Joint::loadCfg </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html">DS402JointCfg</a> &amp;&#160;</td>
+          <td class="paramname"><em>a_cfg</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>loadCfg加载配置 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_cfg配置内容</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a7cf889b36bc6297a3c30703a3d8e2adb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cf889b36bc6297a3c30703a3d8e2adb">&#9670;&nbsp;</a></span>loadCfg() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DS402Joint::loadCfg </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html">DS402JointCfg</a> &amp;&#160;</td>
+          <td class="paramname"><em>a_cfg</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>loadCfg加载配置 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_cfg配置内容</td><td></td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa91da3c7eeca7948754c2c8263acdffb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa91da3c7eeca7948754c2c8263acdffb">&#9670;&nbsp;</a></span>preLoop() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DS402Joint::preLoop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>preLoop 前置轮询 </p>
+
+</div>
+</div>
+<a id="aa91da3c7eeca7948754c2c8263acdffb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa91da3c7eeca7948754c2c8263acdffb">&#9670;&nbsp;</a></span>preLoop() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void DS402Joint::preLoop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>preLoop 前置轮询 </p>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="ab8e4cd0835b0949ace1ba376838e7542"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8e4cd0835b0949ace1ba376838e7542">&#9670;&nbsp;</a></span>input</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/d6c/structDS402Joint_1_1DS402JointInput.html">DS402JointInput</a> DS402Joint::input</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>input 输入变量实例 </p>
+
+</div>
+</div>
+<a id="a4249a565bf9fa6bc8aea6ac2ea758a61"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4249a565bf9fa6bc8aea6ac2ea758a61">&#9670;&nbsp;</a></span>m_cfg</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d5/d25/structDS402Joint_1_1DS402JointCfg.html">DS402JointCfg</a> DS402Joint::m_cfg</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_cfg 配置实例 </p>
+
+</div>
+</div>
+<a id="a17c18bfee4f56eac553b03f02363a7d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a17c18bfee4f56eac553b03f02363a7d1">&#9670;&nbsp;</a></span>m_ctrlword</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d4/d1b/unionDS402Joint_1_1Obj6040Ctrlword.html">Obj6040Ctrlword</a> DS402Joint::m_ctrlword</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_ctrlword 控制字实例 </p>
+
+</div>
+</div>
+<a id="a63bfaa72f648b05b3291289064f0ed3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63bfaa72f648b05b3291289064f0ed3d">&#9670;&nbsp;</a></span>m_dt</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float DS402Joint::m_dt =0.0005f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_dt 轮询时间间隔 </p>
+
+</div>
+</div>
+<a id="a594136ecf9019ad76221358cd8a50762"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a594136ecf9019ad76221358cd8a50762">&#9670;&nbsp;</a></span>m_hasBeenEnabled</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DS402Joint::m_hasBeenEnabled =false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>m_hasBeenEnabled 已被使能过一次的标记，用来防止不停重复使能电机 </p>
+
+</div>
+</div>
+<a id="aefb450f4ee360c793ec038160373eda1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aefb450f4ee360c793ec038160373eda1">&#9670;&nbsp;</a></span>m_lastInput</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/d6c/structDS402Joint_1_1DS402JointInput.html">DS402JointInput</a> DS402Joint::m_lastInput</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_lastInput 上周期输入内容镜像 </p>
+
+</div>
+</div>
+<a id="a086ea2b136c807d9899f988d02efb0fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a086ea2b136c807d9899f988d02efb0fe">&#9670;&nbsp;</a></span>m_lastOutputPos</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float DS402Joint::m_lastOutputPos</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_lastOutputPos 上周期输出的位置 </p>
+
+</div>
+</div>
+<a id="a212cb37ce6ac19ede6ed7b5c2fb20072"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a212cb37ce6ac19ede6ed7b5c2fb20072">&#9670;&nbsp;</a></span>m_lastVelPlan</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float DS402Joint::m_lastVelPlan =0.0f</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_lastVelPlan 上周期的速度规划 </p>
+
+</div>
+</div>
+<a id="a2ea7d7c00e08ded3fe844c1236007d3f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ea7d7c00e08ded3fe844c1236007d3f">&#9670;&nbsp;</a></span>m_setPoint</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool DS402Joint::m_setPoint =false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>m_setPoint 轮廓位置模式下用于反复反转setPoint的变量 </p>
+
+</div>
+</div>
+<a id="a1ea5a2ddf5a8fb90adfe27caa305d9df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ea5a2ddf5a8fb90adfe27caa305d9df">&#9670;&nbsp;</a></span>m_staword</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d3/deb/unionDS402Joint_1_1Obj6041Staword.html">Obj6041Staword</a> DS402Joint::m_staword</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_staword 状态字实例 </p>
+
+</div>
+</div>
+<a id="a5396bf640095202d8cc40f09130cfec4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5396bf640095202d8cc40f09130cfec4">&#9670;&nbsp;</a></span>m_workMode</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dd/d9a/classDS402Joint.html#a72c4f07fee43ab3d8cfb1fd677c28527">DS402JointWorkMode</a> DS402Joint::m_workMode</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_workMode 当前工作模式（状态机状态） </p>
+
+</div>
+</div>
+<a id="ae7f42fcbd97c0a1cf82911abae83a7ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7f42fcbd97c0a1cf82911abae83a7ef">&#9670;&nbsp;</a></span>output</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d2/d70/structDS402Joint_1_1DS402JointOutput.html">DS402JointOutput</a> DS402Joint::output</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>output 输出变量实例 </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>devices/<a class="el" href="../../d6/db5/devices_2ds402joint_8h_source.html">ds402joint.h</a></li>
+<li>devices/<a class="el" href="../../d8/d61/devices_2ds402joint_8cpp.html">ds402joint.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

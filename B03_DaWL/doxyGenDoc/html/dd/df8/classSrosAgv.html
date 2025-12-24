@@ -1,0 +1,622 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: SrosAgv类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-slots">Public 槽</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pri-attribs">Private 属性</a> &#124;
+<a href="../../d1/d15/classSrosAgv-members.html">所有成员列表</a>  </div>
+  <div class="headertitle">
+<div class="title">SrosAgv类 参考</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p>The <a class="el" href="../../dd/df8/classSrosAgv.html" title="The SrosAgv class">SrosAgv</a> class  
+ <a href="../../dd/df8/classSrosAgv.html#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="../../d9/dc3/srosagv_8h_source.html">srosagv.h</a>&gt;</code></p>
+<div class="dynheader">
+类 SrosAgv 继承关系图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d9/dc7/classSrosAgv__inherit__graph.png" border="0" usemap="#SrosAgv_inherit__map" alt="Inheritance graph"/></div>
+<map name="SrosAgv_inherit__map" id="SrosAgv_inherit__map">
+<area shape="rect" title="The SrosAgv class" alt="" coords="5,80,80,107"/>
+<area shape="rect" title=" " alt="" coords="5,5,80,32"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<div class="dynheader">
+SrosAgv 的协作图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d6/dd0/classSrosAgv__coll__graph.png" border="0" usemap="#SrosAgv_coll__map" alt="Collaboration graph"/></div>
+<map name="SrosAgv_coll__map" id="SrosAgv_coll__map">
+<area shape="rect" title="The SrosAgv class" alt="" coords="261,95,336,121"/>
+<area shape="rect" title=" " alt="" coords="5,5,80,32"/>
+<area shape="rect" href="../../d0/d35/structSrosAgvMdbOd__4xStruct.html" title="The SrosAgvMdbOd_4xStruct struct 按手册实现保持寄存器（只写）对象字典" alt="" coords="105,5,287,32"/>
+<area shape="rect" href="../../d7/d3a/structSrosAgvMdbOd__3xStruct.html" title="The SrosAgvMdbOd_3xStruct struct 按手册实现输入寄存器（只读）对象字典" alt="" coords="311,5,494,32"/>
+<area shape="rect" href="../../d1/df6/structSrosAgvMdbOd__0xStruct.html" title="The SrosAgvMdbOd_0xStruct struct 按手册实现线圈状态（只写）对象字典" alt="" coords="518,5,701,32"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-slots"></a>
+Public 槽</h2></td></tr>
+<tr class="memitem:a024de0a5221f85adc466f05d85474ea3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a024de0a5221f85adc466f05d85474ea3">on_reqInit</a> ()</td></tr>
+<tr class="separator:a024de0a5221f85adc466f05d85474ea3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afc623f349e0ff08bfbd22785d0d9b5cc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#afc623f349e0ff08bfbd22785d0d9b5cc">on_mdbRequestFinished</a> ()</td></tr>
+<tr class="separator:afc623f349e0ff08bfbd22785d0d9b5cc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a658085ea322fbaf4b430092ce0d4ede9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a658085ea322fbaf4b430092ce0d4ede9">on_mdbRequestErr</a> (QModbusDevice::Error err)</td></tr>
+<tr class="separator:a658085ea322fbaf4b430092ce0d4ede9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a0df362aeeebdc8912cd0524e3fe87339"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a0df362aeeebdc8912cd0524e3fe87339">SrosAgv</a> (QObject *parent=nullptr)</td></tr>
+<tr class="separator:a0df362aeeebdc8912cd0524e3fe87339"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa0daf4faf50f1880b4a8f0d5d89b3af4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#aa0daf4faf50f1880b4a8f0d5d89b3af4">isReady</a> ()</td></tr>
+<tr class="memdesc:aa0daf4faf50f1880b4a8f0d5d89b3af4"><td class="mdescLeft">&#160;</td><td class="mdescRight">isReady  <a href="../../dd/df8/classSrosAgv.html#aa0daf4faf50f1880b4a8f0d5d89b3af4">更多...</a><br /></td></tr>
+<tr class="separator:aa0daf4faf50f1880b4a8f0d5d89b3af4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4c0f27b93b42b7e2b52173e9e0e87ab6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a4c0f27b93b42b7e2b52173e9e0e87ab6">setMoveVel</a> (float a_vel_x, float a_rot_z)</td></tr>
+<tr class="memdesc:a4c0f27b93b42b7e2b52173e9e0e87ab6"><td class="mdescLeft">&#160;</td><td class="mdescRight">setMoveVel shezhi dipan yidong sudu  <a href="../../dd/df8/classSrosAgv.html#a4c0f27b93b42b7e2b52173e9e0e87ab6">更多...</a><br /></td></tr>
+<tr class="separator:a4c0f27b93b42b7e2b52173e9e0e87ab6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6abcbaa6bd707a5b4450fcb2274ee18c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a6abcbaa6bd707a5b4450fcb2274ee18c">getMoveVelx</a> ()</td></tr>
+<tr class="memdesc:a6abcbaa6bd707a5b4450fcb2274ee18c"><td class="mdescLeft">&#160;</td><td class="mdescRight">getMoveVelx  <a href="../../dd/df8/classSrosAgv.html#a6abcbaa6bd707a5b4450fcb2274ee18c">更多...</a><br /></td></tr>
+<tr class="separator:a6abcbaa6bd707a5b4450fcb2274ee18c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75dfdc6a47449e88f1ce89b8331aa588"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a75dfdc6a47449e88f1ce89b8331aa588">getRotVelz</a> ()</td></tr>
+<tr class="memdesc:a75dfdc6a47449e88f1ce89b8331aa588"><td class="mdescLeft">&#160;</td><td class="mdescRight">getRotVelz  <a href="../../dd/df8/classSrosAgv.html#a75dfdc6a47449e88f1ce89b8331aa588">更多...</a><br /></td></tr>
+<tr class="separator:a75dfdc6a47449e88f1ce89b8331aa588"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6dc497c65c3f1fd290086cd0dca8e4dc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a6dc497c65c3f1fd290086cd0dca8e4dc">init</a> ()</td></tr>
+<tr class="separator:a6dc497c65c3f1fd290086cd0dca8e4dc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac06847c80cc74ccacfa133850d1e4e9d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#ac06847c80cc74ccacfa133850d1e4e9d">loop</a> ()</td></tr>
+<tr class="separator:ac06847c80cc74ccacfa133850d1e4e9d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a78dc5560ba8beb1b57de4054edd59feb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a78dc5560ba8beb1b57de4054edd59feb">timerEvent</a> (QTimerEvent *event)</td></tr>
+<tr class="separator:a78dc5560ba8beb1b57de4054edd59feb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
+Private 属性</h2></td></tr>
+<tr class="memitem:a7f614332070a3068423fe1ef14231081"><td class="memItemLeft" align="right" valign="top">QModbusTcpClient&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a7f614332070a3068423fe1ef14231081">m_mdbClient</a></td></tr>
+<tr class="separator:a7f614332070a3068423fe1ef14231081"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1d89fec3fe4cb7ec0764bbeb80f9392d"><td class="memItemLeft" align="right" valign="top">QModbusReply *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a1d89fec3fe4cb7ec0764bbeb80f9392d">m_lastReply</a></td></tr>
+<tr class="separator:a1d89fec3fe4cb7ec0764bbeb80f9392d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a82f82431c8148ba1efdd97a3352ad543"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d1/df6/structSrosAgvMdbOd__0xStruct.html">SrosAgvMdbOd_0xStruct</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a82f82431c8148ba1efdd97a3352ad543">m_od_0x</a></td></tr>
+<tr class="separator:a82f82431c8148ba1efdd97a3352ad543"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3963f6f0577b2d31090f33026bd534e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d3a/structSrosAgvMdbOd__3xStruct.html">SrosAgvMdbOd_3xStruct</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a3963f6f0577b2d31090f33026bd534e6">m_od_3x</a></td></tr>
+<tr class="separator:a3963f6f0577b2d31090f33026bd534e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a590b304e92ef502768dda533f68ec789"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/d35/structSrosAgvMdbOd__4xStruct.html">SrosAgvMdbOd_4xStruct</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a590b304e92ef502768dda533f68ec789">m_od_4x</a></td></tr>
+<tr class="separator:a590b304e92ef502768dda533f68ec789"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89357fac2839defbcb3589ed6af6d056"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a89357fac2839defbcb3589ed6af6d056">m_lastRefVelx</a></td></tr>
+<tr class="separator:a89357fac2839defbcb3589ed6af6d056"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a91e9c70781a94cf09e23b161eefb419f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a91e9c70781a94cf09e23b161eefb419f">m_lastRefOmgz</a></td></tr>
+<tr class="separator:a91e9c70781a94cf09e23b161eefb419f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d0bd29197d6c11960c80ecb176da06e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a8d0bd29197d6c11960c80ecb176da06e">lastCmdIsSetManual</a> =false</td></tr>
+<tr class="separator:a8d0bd29197d6c11960c80ecb176da06e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d549b6304dd50aadb06936412e2c838"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/df8/classSrosAgv.html#a9d549b6304dd50aadb06936412e2c838">refVelRfreshed</a> =false</td></tr>
+<tr class="separator:a9d549b6304dd50aadb06936412e2c838"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p>The <a class="el" href="../../dd/df8/classSrosAgv.html" title="The SrosAgv class">SrosAgv</a> class </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a0df362aeeebdc8912cd0524e3fe87339"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0df362aeeebdc8912cd0524e3fe87339">&#9670;&nbsp;</a></span>SrosAgv()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">SrosAgv::SrosAgv </td>
+          <td>(</td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>parent</em> = <code>nullptr</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a6abcbaa6bd707a5b4450fcb2274ee18c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6abcbaa6bd707a5b4450fcb2274ee18c">&#9670;&nbsp;</a></span>getMoveVelx()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float SrosAgv::getMoveVelx </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>getMoveVelx </p>
+<dl class="section return"><dt>返回</dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="a75dfdc6a47449e88f1ce89b8331aa588"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75dfdc6a47449e88f1ce89b8331aa588">&#9670;&nbsp;</a></span>getRotVelz()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float SrosAgv::getRotVelz </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>getRotVelz </p>
+<dl class="section return"><dt>返回</dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="a6dc497c65c3f1fd290086cd0dca8e4dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dc497c65c3f1fd290086cd0dca8e4dc">&#9670;&nbsp;</a></span>init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SrosAgv::init </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa0daf4faf50f1880b4a8f0d5d89b3af4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0daf4faf50f1880b4a8f0d5d89b3af4">&#9670;&nbsp;</a></span>isReady()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SrosAgv::isReady </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>isReady </p>
+<dl class="section return"><dt>返回</dt><dd></dd></dl>
+
+</div>
+</div>
+<a id="ac06847c80cc74ccacfa133850d1e4e9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac06847c80cc74ccacfa133850d1e4e9d">&#9670;&nbsp;</a></span>loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SrosAgv::loop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>TODO : require manual operation</p>
+
+</div>
+</div>
+<a id="a658085ea322fbaf4b430092ce0d4ede9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a658085ea322fbaf4b430092ce0d4ede9">&#9670;&nbsp;</a></span>on_mdbRequestErr</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SrosAgv::on_mdbRequestErr </td>
+          <td>(</td>
+          <td class="paramtype">QModbusDevice::Error&#160;</td>
+          <td class="paramname"><em>err</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afc623f349e0ff08bfbd22785d0d9b5cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc623f349e0ff08bfbd22785d0d9b5cc">&#9670;&nbsp;</a></span>on_mdbRequestFinished</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SrosAgv::on_mdbRequestFinished </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a024de0a5221f85adc466f05d85474ea3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a024de0a5221f85adc466f05d85474ea3">&#9670;&nbsp;</a></span>on_reqInit</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SrosAgv::on_reqInit </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4c0f27b93b42b7e2b52173e9e0e87ab6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c0f27b93b42b7e2b52173e9e0e87ab6">&#9670;&nbsp;</a></span>setMoveVel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SrosAgv::setMoveVel </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>a_vel_x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>a_rot_z</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>setMoveVel shezhi dipan yidong sudu </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_vel_x</td><td>x zhou sudu ,mm/s </td></tr>
+    <tr><td class="paramname">a_rot_z</td><td>z zhou jiaosudu , rad/s </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a78dc5560ba8beb1b57de4054edd59feb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78dc5560ba8beb1b57de4054edd59feb">&#9670;&nbsp;</a></span>timerEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SrosAgv::timerEvent </td>
+          <td>(</td>
+          <td class="paramtype">QTimerEvent *&#160;</td>
+          <td class="paramname"><em>event</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a8d0bd29197d6c11960c80ecb176da06e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d0bd29197d6c11960c80ecb176da06e">&#9670;&nbsp;</a></span>lastCmdIsSetManual</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SrosAgv::lastCmdIsSetManual =false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a91e9c70781a94cf09e23b161eefb419f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a91e9c70781a94cf09e23b161eefb419f">&#9670;&nbsp;</a></span>m_lastRefOmgz</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float SrosAgv::m_lastRefOmgz</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a89357fac2839defbcb3589ed6af6d056"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89357fac2839defbcb3589ed6af6d056">&#9670;&nbsp;</a></span>m_lastRefVelx</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float SrosAgv::m_lastRefVelx</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1d89fec3fe4cb7ec0764bbeb80f9392d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d89fec3fe4cb7ec0764bbeb80f9392d">&#9670;&nbsp;</a></span>m_lastReply</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QModbusReply* SrosAgv::m_lastReply</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7f614332070a3068423fe1ef14231081"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f614332070a3068423fe1ef14231081">&#9670;&nbsp;</a></span>m_mdbClient</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QModbusTcpClient SrosAgv::m_mdbClient</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a82f82431c8148ba1efdd97a3352ad543"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82f82431c8148ba1efdd97a3352ad543">&#9670;&nbsp;</a></span>m_od_0x</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d1/df6/structSrosAgvMdbOd__0xStruct.html">SrosAgvMdbOd_0xStruct</a> SrosAgv::m_od_0x</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3963f6f0577b2d31090f33026bd534e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3963f6f0577b2d31090f33026bd534e6">&#9670;&nbsp;</a></span>m_od_3x</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d3a/structSrosAgvMdbOd__3xStruct.html">SrosAgvMdbOd_3xStruct</a> SrosAgv::m_od_3x</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a590b304e92ef502768dda533f68ec789"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a590b304e92ef502768dda533f68ec789">&#9670;&nbsp;</a></span>m_od_4x</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d0/d35/structSrosAgvMdbOd__4xStruct.html">SrosAgvMdbOd_4xStruct</a> SrosAgv::m_od_4x</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a9d549b6304dd50aadb06936412e2c838"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d549b6304dd50aadb06936412e2c838">&#9670;&nbsp;</a></span>refVelRfreshed</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool SrosAgv::refVelRfreshed =false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>devices/<a class="el" href="../../d9/dc3/srosagv_8h_source.html">srosagv.h</a></li>
+<li>devices/<a class="el" href="../../d5/d2f/srosagv_8cpp.html">srosagv.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

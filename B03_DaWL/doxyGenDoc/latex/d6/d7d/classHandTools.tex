@@ -1,0 +1,368 @@
+\hypertarget{classHandTools}{}\doxysection{Hand\+Tools类 参考}
+\label{classHandTools}\index{HandTools@{HandTools}}
+
+
+The \mbox{\hyperlink{classHandTools}{Hand\+Tools}} class 手部工具接口  
+
+
+
+
+{\ttfamily \#include $<$handtools.\+h$>$}
+
+
+
+类 Hand\+Tools 继承关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=147pt]{d9/d0d/classHandTools__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Hand\+Tools 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{db/d9e/classHandTools__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structHandTools_1_1HandToolInputS}{Hand\+Tool\+InputS}}
+\item 
+struct \mbox{\hyperlink{structHandTools_1_1HandToolOutputS}{Hand\+Tool\+OutputS}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Public 类型}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79}{Tool\+TypeE}} \{ \newline
+\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3}{None}}, 
+\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79a9ff4364f6237d776790639961fea4b72}{Craw}}, 
+\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79a7679b523152816d95a1b063f6abc098e}{Hand}}, 
+\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79ac1742e904579f04f3bf43831bb421f30}{Pump}}, 
+\newline
+\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79acdaec6a48418d9e88460f46cc36ce392}{Gpio}}
+ \}
+\begin{DoxyCompactList}\small\item\em The Tool\+TypeE enum \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cb}{Hand\+Tool\+CmdE}} \{ \mbox{\hyperlink{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cba0bc52341419bafd4b65e4fd6b1301af1}{Cmd\+\_\+\+Grab}} =1, 
+\mbox{\hyperlink{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cbae8ad0327ddfb2003bca4ebe56daeed64}{Cmd\+\_\+\+Release}} =2
+ \}
+\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classHandTools_a4488577b5c6e046dc89efb9ca6edf07b}{Hand\+Tools}} (Q\+Object $\ast$parent=nullptr)
+\item 
+void \mbox{\hyperlink{classHandTools_ae6700777bcd60602dcb41074b0c384f9}{bind\+Client}} (Q\+Modbus\+Client $\ast$a\+\_\+mdb\+Client)
+\begin{DoxyCompactList}\small\item\em bind\+Client \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classHandTools_a7ba6ac360f64a195c0fa7b3d134d3611}{set\+Tool\+Type}} (\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79}{Tool\+TypeE}} a\+\_\+tool\+Type)
+\begin{DoxyCompactList}\small\item\em set\+Tool\+Type \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79}{Tool\+TypeE}} \mbox{\hyperlink{classHandTools_acc1cc1b061d263b67462f35e7f8802f6}{type}} ()
+\begin{DoxyCompactList}\small\item\em type \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classHandTools_a6499b8b47d5dc4dec4c0f2f17c29edce}{start}} ()
+\item 
+void \mbox{\hyperlink{classHandTools_af02009e57e0f8aa563781fbe13582dce}{stop}} ()
+\item 
+void \mbox{\hyperlink{classHandTools_afa12e8a6996a0d6d4ffcde2a5d321639}{loop}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structHandTools_1_1HandToolInputS}{Hand\+Tool\+InputS}} \mbox{\hyperlink{classHandTools_acbf1e6ab3f7c758c66bce91de2326c71}{input}}
+\item 
+\mbox{\hyperlink{structHandTools_1_1HandToolOutputS}{Hand\+Tool\+OutputS}} \mbox{\hyperlink{classHandTools_a63b943b3e9edb9553e879e80a45812c2}{output}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Private 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classHandTools_a9ba08004855542eaf363e96ce2b1efce}{loop\+\_\+\+Pump}} ()
+\item 
+void \mbox{\hyperlink{classHandTools_a7b0754d205b1a013d6116553a9134a66}{loop\+\_\+\+Craw}} ()
+\item 
+void \mbox{\hyperlink{classHandTools_ac8d155010518d66264d5e20d51a230dd}{loop\+\_\+\+Hand}} ()
+\item 
+bool \mbox{\hyperlink{classHandTools_a125219f6a818b04b314070ced719de99}{start\+\_\+\+Pump}} ()
+\item 
+bool \mbox{\hyperlink{classHandTools_a8bafe68b4d60e8006339781e36c532f1}{start\+\_\+\+Craw}} ()
+\item 
+bool \mbox{\hyperlink{classHandTools_a706399b443a274d2f2048382cdddad80}{start\+\_\+\+Hand}} ()
+\item 
+void \mbox{\hyperlink{classHandTools_a9e809936421abaa46880fb93c61a5987}{stop\+\_\+\+Pump}} ()
+\item 
+void \mbox{\hyperlink{classHandTools_ae10288fe5fc0ff6b2b4581bfa574781e}{stop\+\_\+\+Craw}} ()
+\item 
+void \mbox{\hyperlink{classHandTools_ac9c784158e7f41b61ac1f32e3617fe4a}{stop\+\_\+\+Hand}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Private 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structHandTools_1_1HandToolInputS}{Hand\+Tool\+InputS}} \mbox{\hyperlink{classHandTools_a4d31587b0c33fe4d3440e92cf0e1b62e}{m\+\_\+last\+Input}}
+\item 
+Q\+Modbus\+Client $\ast$ \mbox{\hyperlink{classHandTools_aee4e67ce8faf528167c5c7bbc1e04db6}{m\+\_\+p\+Client}} =nullptr
+\item 
+Q\+Modbus\+Reply $\ast$ \mbox{\hyperlink{classHandTools_af7a2635eeaab2176e040c331c67fdd89}{m\+\_\+p\+Last\+Reply}} =nullptr
+\item 
+uint16\+\_\+t \mbox{\hyperlink{classHandTools_a1b8915874fc2c540e0246d0adeb5a6f1}{m\+\_\+\+Init\+Step}} =0
+\item 
+\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79}{Tool\+TypeE}} \mbox{\hyperlink{classHandTools_aab8ad192bf13e73a2908b7586821744d}{m\+\_\+type}} =\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3}{None}}
+\item 
+const uint8\+\_\+t \mbox{\hyperlink{classHandTools_a49c1480fb83784cdfca457b2437dbb7a}{c\+\_\+craw\+Slave\+Id}} =9
+\item 
+const uint8\+\_\+t \mbox{\hyperlink{classHandTools_a69805e78b082c1341c74895c658322ed}{c\+\_\+pump\+Slave\+Id}} =9
+\item 
+const uint8\+\_\+t \mbox{\hyperlink{classHandTools_a5f5ced301114acad3b0a53b90608d667}{c\+\_\+hand\+Slave\+Id}} =11
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+The \mbox{\hyperlink{classHandTools}{Hand\+Tools}} class 手部工具接口 
+
+\doxysubsection{成员枚举类型说明}
+\mbox{\Hypertarget{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cb}\label{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cb}} 
+\index{HandTools@{HandTools}!HandToolCmdE@{HandToolCmdE}}
+\index{HandToolCmdE@{HandToolCmdE}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{HandToolCmdE}{HandToolCmdE}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cb}{Hand\+Tools\+::\+Hand\+Tool\+CmdE}}}
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Cmd\_Grab@{Cmd\_Grab}!HandTools@{HandTools}}\index{HandTools@{HandTools}!Cmd\_Grab@{Cmd\_Grab}}}\mbox{\Hypertarget{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cba0bc52341419bafd4b65e4fd6b1301af1}\label{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cba0bc52341419bafd4b65e4fd6b1301af1}} 
+Cmd\+\_\+\+Grab&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Cmd\_Release@{Cmd\_Release}!HandTools@{HandTools}}\index{HandTools@{HandTools}!Cmd\_Release@{Cmd\_Release}}}\mbox{\Hypertarget{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cbae8ad0327ddfb2003bca4ebe56daeed64}\label{classHandTools_ab767fa12a72f0b1a5e5cd9a87b5a78cbae8ad0327ddfb2003bca4ebe56daeed64}} 
+Cmd\+\_\+\+Release&\\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{classHandTools_a3b936205536c972f6fe723771b45ab79}\label{classHandTools_a3b936205536c972f6fe723771b45ab79}} 
+\index{HandTools@{HandTools}!ToolTypeE@{ToolTypeE}}
+\index{ToolTypeE@{ToolTypeE}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{ToolTypeE}{ToolTypeE}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79}{Hand\+Tools\+::\+Tool\+TypeE}}}
+
+
+
+The Tool\+TypeE enum 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{None@{None}!HandTools@{HandTools}}\index{HandTools@{HandTools}!None@{None}}}\mbox{\Hypertarget{classHandTools_a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3}\label{classHandTools_a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3}} 
+None&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Craw@{Craw}!HandTools@{HandTools}}\index{HandTools@{HandTools}!Craw@{Craw}}}\mbox{\Hypertarget{classHandTools_a3b936205536c972f6fe723771b45ab79a9ff4364f6237d776790639961fea4b72}\label{classHandTools_a3b936205536c972f6fe723771b45ab79a9ff4364f6237d776790639961fea4b72}} 
+Craw&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Hand@{Hand}!HandTools@{HandTools}}\index{HandTools@{HandTools}!Hand@{Hand}}}\mbox{\Hypertarget{classHandTools_a3b936205536c972f6fe723771b45ab79a7679b523152816d95a1b063f6abc098e}\label{classHandTools_a3b936205536c972f6fe723771b45ab79a7679b523152816d95a1b063f6abc098e}} 
+Hand&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Pump@{Pump}!HandTools@{HandTools}}\index{HandTools@{HandTools}!Pump@{Pump}}}\mbox{\Hypertarget{classHandTools_a3b936205536c972f6fe723771b45ab79ac1742e904579f04f3bf43831bb421f30}\label{classHandTools_a3b936205536c972f6fe723771b45ab79ac1742e904579f04f3bf43831bb421f30}} 
+Pump&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Gpio@{Gpio}!HandTools@{HandTools}}\index{HandTools@{HandTools}!Gpio@{Gpio}}}\mbox{\Hypertarget{classHandTools_a3b936205536c972f6fe723771b45ab79acdaec6a48418d9e88460f46cc36ce392}\label{classHandTools_a3b936205536c972f6fe723771b45ab79acdaec6a48418d9e88460f46cc36ce392}} 
+Gpio&\\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classHandTools_a4488577b5c6e046dc89efb9ca6edf07b}\label{classHandTools_a4488577b5c6e046dc89efb9ca6edf07b}} 
+\index{HandTools@{HandTools}!HandTools@{HandTools}}
+\index{HandTools@{HandTools}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{HandTools()}{HandTools()}}
+{\footnotesize\ttfamily Hand\+Tools\+::\+Hand\+Tools (\begin{DoxyParamCaption}\item[{Q\+Object $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classHandTools_ae6700777bcd60602dcb41074b0c384f9}\label{classHandTools_ae6700777bcd60602dcb41074b0c384f9}} 
+\index{HandTools@{HandTools}!bindClient@{bindClient}}
+\index{bindClient@{bindClient}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{bindClient()}{bindClient()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::bind\+Client (\begin{DoxyParamCaption}\item[{Q\+Modbus\+Client $\ast$}]{a\+\_\+mdb\+Client }\end{DoxyParamCaption})}
+
+
+
+bind\+Client 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+mdb\+Client} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classHandTools_afa12e8a6996a0d6d4ffcde2a5d321639}\label{classHandTools_afa12e8a6996a0d6d4ffcde2a5d321639}} 
+\index{HandTools@{HandTools}!loop@{loop}}
+\index{loop@{loop}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{loop()}{loop()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classHandTools_a7b0754d205b1a013d6116553a9134a66}\label{classHandTools_a7b0754d205b1a013d6116553a9134a66}} 
+\index{HandTools@{HandTools}!loop\_Craw@{loop\_Craw}}
+\index{loop\_Craw@{loop\_Craw}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{loop\_Craw()}{loop\_Craw()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::loop\+\_\+\+Craw (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_ac8d155010518d66264d5e20d51a230dd}\label{classHandTools_ac8d155010518d66264d5e20d51a230dd}} 
+\index{HandTools@{HandTools}!loop\_Hand@{loop\_Hand}}
+\index{loop\_Hand@{loop\_Hand}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{loop\_Hand()}{loop\_Hand()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::loop\+\_\+\+Hand (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a9ba08004855542eaf363e96ce2b1efce}\label{classHandTools_a9ba08004855542eaf363e96ce2b1efce}} 
+\index{HandTools@{HandTools}!loop\_Pump@{loop\_Pump}}
+\index{loop\_Pump@{loop\_Pump}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{loop\_Pump()}{loop\_Pump()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::loop\+\_\+\+Pump (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a7ba6ac360f64a195c0fa7b3d134d3611}\label{classHandTools_a7ba6ac360f64a195c0fa7b3d134d3611}} 
+\index{HandTools@{HandTools}!setToolType@{setToolType}}
+\index{setToolType@{setToolType}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{setToolType()}{setToolType()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::set\+Tool\+Type (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79}{Hand\+Tools\+::\+Tool\+TypeE}}}]{a\+\_\+tool\+Type }\end{DoxyParamCaption})}
+
+
+
+set\+Tool\+Type 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+tool\+Type} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classHandTools_a6499b8b47d5dc4dec4c0f2f17c29edce}\label{classHandTools_a6499b8b47d5dc4dec4c0f2f17c29edce}} 
+\index{HandTools@{HandTools}!start@{start}}
+\index{start@{start}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{start()}{start()}}
+{\footnotesize\ttfamily bool Hand\+Tools\+::start (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classHandTools_a8bafe68b4d60e8006339781e36c532f1}\label{classHandTools_a8bafe68b4d60e8006339781e36c532f1}} 
+\index{HandTools@{HandTools}!start\_Craw@{start\_Craw}}
+\index{start\_Craw@{start\_Craw}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{start\_Craw()}{start\_Craw()}}
+{\footnotesize\ttfamily bool Hand\+Tools\+::start\+\_\+\+Craw (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a706399b443a274d2f2048382cdddad80}\label{classHandTools_a706399b443a274d2f2048382cdddad80}} 
+\index{HandTools@{HandTools}!start\_Hand@{start\_Hand}}
+\index{start\_Hand@{start\_Hand}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{start\_Hand()}{start\_Hand()}}
+{\footnotesize\ttfamily bool Hand\+Tools\+::start\+\_\+\+Hand (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a125219f6a818b04b314070ced719de99}\label{classHandTools_a125219f6a818b04b314070ced719de99}} 
+\index{HandTools@{HandTools}!start\_Pump@{start\_Pump}}
+\index{start\_Pump@{start\_Pump}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{start\_Pump()}{start\_Pump()}}
+{\footnotesize\ttfamily bool Hand\+Tools\+::start\+\_\+\+Pump (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_af02009e57e0f8aa563781fbe13582dce}\label{classHandTools_af02009e57e0f8aa563781fbe13582dce}} 
+\index{HandTools@{HandTools}!stop@{stop}}
+\index{stop@{stop}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{stop()}{stop()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::stop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classHandTools_ae10288fe5fc0ff6b2b4581bfa574781e}\label{classHandTools_ae10288fe5fc0ff6b2b4581bfa574781e}} 
+\index{HandTools@{HandTools}!stop\_Craw@{stop\_Craw}}
+\index{stop\_Craw@{stop\_Craw}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{stop\_Craw()}{stop\_Craw()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::stop\+\_\+\+Craw (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_ac9c784158e7f41b61ac1f32e3617fe4a}\label{classHandTools_ac9c784158e7f41b61ac1f32e3617fe4a}} 
+\index{HandTools@{HandTools}!stop\_Hand@{stop\_Hand}}
+\index{stop\_Hand@{stop\_Hand}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{stop\_Hand()}{stop\_Hand()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::stop\+\_\+\+Hand (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a9e809936421abaa46880fb93c61a5987}\label{classHandTools_a9e809936421abaa46880fb93c61a5987}} 
+\index{HandTools@{HandTools}!stop\_Pump@{stop\_Pump}}
+\index{stop\_Pump@{stop\_Pump}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{stop\_Pump()}{stop\_Pump()}}
+{\footnotesize\ttfamily void Hand\+Tools\+::stop\+\_\+\+Pump (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_acc1cc1b061d263b67462f35e7f8802f6}\label{classHandTools_acc1cc1b061d263b67462f35e7f8802f6}} 
+\index{HandTools@{HandTools}!type@{type}}
+\index{type@{type}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{type()}{type()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79}{Tool\+TypeE}} Hand\+Tools\+::type (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+type 
+
+\begin{DoxyReturn}{返回}
+
+\end{DoxyReturn}
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classHandTools_a49c1480fb83784cdfca457b2437dbb7a}\label{classHandTools_a49c1480fb83784cdfca457b2437dbb7a}} 
+\index{HandTools@{HandTools}!c\_crawSlaveId@{c\_crawSlaveId}}
+\index{c\_crawSlaveId@{c\_crawSlaveId}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{c\_crawSlaveId}{c\_crawSlaveId}}
+{\footnotesize\ttfamily const uint8\+\_\+t Hand\+Tools\+::c\+\_\+craw\+Slave\+Id =9\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a5f5ced301114acad3b0a53b90608d667}\label{classHandTools_a5f5ced301114acad3b0a53b90608d667}} 
+\index{HandTools@{HandTools}!c\_handSlaveId@{c\_handSlaveId}}
+\index{c\_handSlaveId@{c\_handSlaveId}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{c\_handSlaveId}{c\_handSlaveId}}
+{\footnotesize\ttfamily const uint8\+\_\+t Hand\+Tools\+::c\+\_\+hand\+Slave\+Id =11\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a69805e78b082c1341c74895c658322ed}\label{classHandTools_a69805e78b082c1341c74895c658322ed}} 
+\index{HandTools@{HandTools}!c\_pumpSlaveId@{c\_pumpSlaveId}}
+\index{c\_pumpSlaveId@{c\_pumpSlaveId}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{c\_pumpSlaveId}{c\_pumpSlaveId}}
+{\footnotesize\ttfamily const uint8\+\_\+t Hand\+Tools\+::c\+\_\+pump\+Slave\+Id =9\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_acbf1e6ab3f7c758c66bce91de2326c71}\label{classHandTools_acbf1e6ab3f7c758c66bce91de2326c71}} 
+\index{HandTools@{HandTools}!input@{input}}
+\index{input@{input}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{input}{input}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structHandTools_1_1HandToolInputS}{Hand\+Tool\+InputS}} Hand\+Tools\+::input}
+
+\mbox{\Hypertarget{classHandTools_a1b8915874fc2c540e0246d0adeb5a6f1}\label{classHandTools_a1b8915874fc2c540e0246d0adeb5a6f1}} 
+\index{HandTools@{HandTools}!m\_InitStep@{m\_InitStep}}
+\index{m\_InitStep@{m\_InitStep}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{m\_InitStep}{m\_InitStep}}
+{\footnotesize\ttfamily uint16\+\_\+t Hand\+Tools\+::m\+\_\+\+Init\+Step =0\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a4d31587b0c33fe4d3440e92cf0e1b62e}\label{classHandTools_a4d31587b0c33fe4d3440e92cf0e1b62e}} 
+\index{HandTools@{HandTools}!m\_lastInput@{m\_lastInput}}
+\index{m\_lastInput@{m\_lastInput}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{m\_lastInput}{m\_lastInput}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structHandTools_1_1HandToolInputS}{Hand\+Tool\+InputS}} Hand\+Tools\+::m\+\_\+last\+Input\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_aee4e67ce8faf528167c5c7bbc1e04db6}\label{classHandTools_aee4e67ce8faf528167c5c7bbc1e04db6}} 
+\index{HandTools@{HandTools}!m\_pClient@{m\_pClient}}
+\index{m\_pClient@{m\_pClient}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{m\_pClient}{m\_pClient}}
+{\footnotesize\ttfamily Q\+Modbus\+Client$\ast$ Hand\+Tools\+::m\+\_\+p\+Client =nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_af7a2635eeaab2176e040c331c67fdd89}\label{classHandTools_af7a2635eeaab2176e040c331c67fdd89}} 
+\index{HandTools@{HandTools}!m\_pLastReply@{m\_pLastReply}}
+\index{m\_pLastReply@{m\_pLastReply}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{m\_pLastReply}{m\_pLastReply}}
+{\footnotesize\ttfamily Q\+Modbus\+Reply$\ast$ Hand\+Tools\+::m\+\_\+p\+Last\+Reply =nullptr\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_aab8ad192bf13e73a2908b7586821744d}\label{classHandTools_aab8ad192bf13e73a2908b7586821744d}} 
+\index{HandTools@{HandTools}!m\_type@{m\_type}}
+\index{m\_type@{m\_type}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{m\_type}{m\_type}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79}{Tool\+TypeE}} Hand\+Tools\+::m\+\_\+type =\mbox{\hyperlink{classHandTools_a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3}{None}}\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classHandTools_a63b943b3e9edb9553e879e80a45812c2}\label{classHandTools_a63b943b3e9edb9553e879e80a45812c2}} 
+\index{HandTools@{HandTools}!output@{output}}
+\index{output@{output}!HandTools@{HandTools}}
+\doxysubsubsection{\texorpdfstring{output}{output}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structHandTools_1_1HandToolOutputS}{Hand\+Tool\+OutputS}} Hand\+Tools\+::output}
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{handtools_8h}{handtools.\+h}}\item 
+devices/\mbox{\hyperlink{handtools_8cpp}{handtools.\+cpp}}\end{DoxyCompactItemize}

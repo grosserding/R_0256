@@ -1,0 +1,671 @@
+\hypertarget{srosagvmdbod_8h}{}\doxysection{devices/srosagvmdbod.h 文件参考}
+\label{srosagvmdbod_8h}\index{devices/srosagvmdbod.h@{devices/srosagvmdbod.h}}
+{\ttfamily \#include $<$Q\+Vector$>$}\newline
+{\ttfamily \#include $<$set$>$}\newline
+{\ttfamily \#include \char`\"{}stdint.\+h\char`\"{}}\newline
+srosagvmdbod.\+h 的引用(Include)关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=258pt]{da/d24/srosagvmdbod_8h__incl}
+\end{center}
+\end{figure}
+此图展示该文件直接或间接的被哪些文件引用了\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=324pt]{df/dda/srosagvmdbod_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structSrosAgvMdbOd__0xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+0x\+Struct}}
+\begin{DoxyCompactList}\small\item\em The \mbox{\hyperlink{structSrosAgvMdbOd__0xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+0x\+Struct}} struct 按手册实现线圈状态（只写）对象字典 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structSrosAgvMdbOd__1xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+1x\+Struct}}
+\begin{DoxyCompactList}\small\item\em The \mbox{\hyperlink{structSrosAgvMdbOd__1xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+1x\+Struct}} struct 按手册离散输入状态（只读）对象字典 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structB32DataType}{B32\+Data\+Type}}
+\item 
+struct \mbox{\hyperlink{structSrosAgvMdbOd__3xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+3x\+Struct}}
+\begin{DoxyCompactList}\small\item\em The \mbox{\hyperlink{structSrosAgvMdbOd__3xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+3x\+Struct}} struct 按手册实现输入寄存器（只读）对象字典 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structSrosAgvMdbOd__4xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+4x\+Struct}}
+\begin{DoxyCompactList}\small\item\em The \mbox{\hyperlink{structSrosAgvMdbOd__4xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+4x\+Struct}} struct 按手册实现保持寄存器（只写）对象字典 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{枚举}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9}{Sys\+Sta\+Enum}} \{ \newline
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a07e60ba3c05639e3e4697d0536f4a3f8}{Sys\+Sta\+Init}} = 0x01, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a1f87269f5933dfdf326f4d0a992b8069}{Sys\+Sta\+Free}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9acfe7aa5bacf6207201e9c7555ecebf93}{Sys\+Sta\+Wrong}} = 0x03, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a832793ace7811b9a014882f612be1e90}{Syssta\+Start\+Pos}} = 0x04, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aac44a18bf1c2f7066c5bdf3d655a340a}{Syssta\+Navigation\+Init}} = 0x05, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a59a188516688a11292838359fea2e4eb}{syssta\+Navigation\+Path}} = 0x06, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aad5f79e6d32884a69fe12998162e8d0c}{Syssta\+Wait\+Reach\+Loca}} = 0x07, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9ab3457c0d8f62334060da274212292f9f}{Syssta\+Obstacle\+Decele}} = 0x08, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a1a66c785ce0175a122e6330d71ae88ed}{Sys\+Sta\+Navigation\+Redis}} = 0x09, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a8e13663ecd53cf2a6b7d5158a199abd8}{Syssta\+Obstacle\+Stop\+Move}} = 0x0A, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a617099f8afae003c6d6037789d4f5581}{Syssta\+Unable\+Reach\+Loca}} =0x0B, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a9648447f954a939b7f964c6c215734b2}{Syssta\+Init\+Execution\+Path}} = 0x0E, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a7004cda4fbda8dcbdbb3966f4ec936d9}{Syssta\+Wait\+Execution\+End}} = 0x0F, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aa6713f1e9d997aedf22bb73db827b3e9}{Syssta\+Obstacle\+Path\+Decele}} = 0x10, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a8e9d5539addcfbf02c8a12400b101b39}{Syssta\+Obstacle\+Path\+Stop\+Move}} = 0x11, 
+\mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a08cb9a2efd166a86d8c70438795c8310}{Sys\+Sta\+Unale\+Target\+Pos}} = 0x12
+ \}
+\begin{DoxyCompactList}\small\item\em The Sys\+Sta\+Enum Enum 输入寄存器30001的系统状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8b}{Pos\+Sta\+Enum}} \{ \newline
+\mbox{\hyperlink{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba22da643e07972b8bed75f305f89bb0e5}{Pos\+Sta\+No\+Start}} = 0x01, 
+\mbox{\hyperlink{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba247f15c0976f9837218dc362be52b15f}{Possta\+Init}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba1a9d5ce78b03d7cf060a6513157573ad}{Pos\+Sta\+Pos\+Success}} = 0x03, 
+\mbox{\hyperlink{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba15fbfa45e003ceac96fa71d055686e4a}{Possta\+Reposition}} = 0x04, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba4766b2fdfcdb4e5bad7d071991184e2f}{Possta\+Pos\+Wrong\+Restart}} = 0x05
+ \}
+\begin{DoxyCompactList}\small\item\em The Pos\+Sta\+Enum enum 输入寄存器30002的定位状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180}{Motion\+Act\+Sta\+Enum}} \{ \newline
+\mbox{\hyperlink{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180ae9985e5fd8c0cc9a78f49e8fc9e43656}{Motion\+Act\+Sta\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180ad479462a3c663bceaab6aa02ba7c121d}{Motion\+Act\+Sta\+Not\+Motion}} = 0x01, 
+\mbox{\hyperlink{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180acde9bd060ece52e99abf94a568096b84}{Motion\+Act\+Sta\+Running}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a3628a753c3c7f1d258ce391ef2652a33}{Motion\+Act\+Sta\+Pause}} = 0x03, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a37adbb805379ae0733b0ed2172070146}{Motion\+Act\+Sta\+Obstacles\+Slow}} = 0x04, 
+\mbox{\hyperlink{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a20d4304e7a1f423ea070779ec5b16ad2}{Motion\+Act\+Staobstacles\+Pause}} = 0x05
+ \}
+\begin{DoxyCompactList}\small\item\em The Motion\+Act\+Sta\+Enum enum 输入寄存器30010的运动状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723}{Navigation\+Sta\+Enum}} \{ \newline
+\mbox{\hyperlink{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a3a2baa7faa0c911f6079593ba33856dd}{Navigation\+Sta\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a85fc0b7092c2e6f2019d514c48428a09}{Navigation\+Sta\+Wait\+Start}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a0f6c5e0d4d18284ddfcf055e2cde7e8b}{Navigation\+Sta\+Running}} = 0x03, 
+\mbox{\hyperlink{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a3618938eab802301cfe3c6f9070baf3d}{Navigation\+Sta\+Pause}} = 0x04, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a140e2401ba25c1beb5198d4f65cd9df3}{Navigation\+Sta\+End}} = 0x05, 
+\mbox{\hyperlink{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723af11af5a847ec6fb797549a320832dd8c}{Navigation\+Sta\+Cancel}} = 0x06
+ \}
+\begin{DoxyCompactList}\small\item\em The Navigation\+Sta\+Enum enum 输入寄存器30011的导航任务状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848}{Action\+Sta\+Enum}} \{ \newline
+\mbox{\hyperlink{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a3b1b344c0778ecc34be7efda5970bc71}{Action\+Sta\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848aaacdf33b53b3e2f78e6dd2e406689de7}{Action\+Sta\+Wait\+Start}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a621abdc239a4882298943afac8ec7639}{Action\+Sta\+Running}} = 0x03, 
+\mbox{\hyperlink{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848acf6ff7be735621e5a5d6109c84445676}{Action\+Sta\+Pause}} = 0x04, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a8167981c0c2324ecbd8be87b026ecb46}{Action\+Staa\+End}} = 0x05, 
+\mbox{\hyperlink{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848aba42adc55907fe124c389980c5fff418}{Action\+Sta\+Cancel}} = 0x06
+ \}
+\begin{DoxyCompactList}\small\item\em The Action\+Sta\+Enum enum 输入寄存器30012的动作任务状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6}{Operation\+Sta\+Enum}} \{ \mbox{\hyperlink{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6a2a5b3ac112c09f1e97f605552d873637}{Operation\+Sta\+No\+Used}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6abd3315720a22bf64284f4ca8853ce8f6}{Operationsta\+Auto}} = 0x01, 
+\mbox{\hyperlink{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6a29563c2bc053124d1fcebc5885d54365}{Operation\+Sta\+Mannul}} = 0x02
+ \}
+\begin{DoxyCompactList}\small\item\em The Operation\+Sta\+Enum enum 输入寄存器30016的操作状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3}{Battery\+Sta\+Enum}} \{ \mbox{\hyperlink{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a5e1204d275721bf44e5cc4eb48bf8802}{Battery\+Sta\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a0e24bc3999fbad4c235e9cc4adab3d20}{Battery\+Sta\+Charge}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a87a23a4ab70364102184c3b97674bc3f}{Battery\+Sta\+Not\+Charge}} = 0x03
+ \}
+\begin{DoxyCompactList}\small\item\em The Battery\+Sta\+Enum enum 输入寄存器30038的当前电池状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026}{Mission\+Run\+Sta\+Enum}} \{ \newline
+\mbox{\hyperlink{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a45a2835e5356da9d60b840aba630e576}{Mission\+Run\+Sta\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a5edce8bf5dbcff3e4a66d97d710e76aa}{Mission\+Run\+Sta\+Not\+Start}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a07d907bee6083e523c718b395e90235a}{Mission\+Run\+Sta\+Execute}} = 0x03, 
+\mbox{\hyperlink{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a81f37da4503c863d95d7c5ac2a7c9d27}{Mission\+Run\+Sta\+Pause}} = 0x04, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a0ef21c6c65695f7385af11807dc82d73}{Mission\+Run\+Sta\+End}} = 0x05, 
+\mbox{\hyperlink{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a28875f459ea067f400bab575632cc827}{Mission\+Run\+Sta\+Cancel}} = 0x06
+ \}
+\begin{DoxyCompactList}\small\item\em The Mission\+Runsta\+Enum enum 输入寄存器30099的\+Mission运动状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25}{Mission\+Run\+Res\+Enum}} \{ \mbox{\hyperlink{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25ae7e636ed1193fe4ffde46df5b9a98dfa}{Mission\+Run\+Res\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25a4f63158ce7f210775ced07acc64b0d3d}{Mission\+Run\+Res\+Success}} = 0x01, 
+\mbox{\hyperlink{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25a9dcc6243d222990b1e8b252abbb7d231}{Mission\+Run\+Res\+Cancel}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25ad225723352af97560d6bab443f158fca}{Mission\+Run\+Res\+Wrong}} = 0x03
+ \}
+\begin{DoxyCompactList}\small\item\em The Mission\+Run\+Res\+Enum enum 输入寄存器30100的\+Mission执行结果 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320}{Motion\+Sta\+Enum}} \{ \newline
+\mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a17b79c792b7e41c52adc181de68b0ab8}{Motion\+Sta\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a13048c4a903905c201a83930d2140d7d}{Motion\+Sta\+Wait\+Execute}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320acb5fa5069bf49f67014f16c31775af03}{Motion\+Sta\+Execute}} = 0x03, 
+\mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320aefd42d308acdfca11ab7a5b1f89e70dd}{Motion\+Sta\+Pause}} = 0x04, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a96f3c55ec5901c6f6f415411682e608e}{Motion\+Sta\+Res}} = 0x05, 
+\mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a9af8f289ffcfada81047602fd811a101}{Motion\+Sta\+Cancel}} = 0x06, 
+\mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a8a3b807490c2d7e7e7bf7058313c9381}{Motion\+Sta\+Control}} = 0x08
+ \}
+\begin{DoxyCompactList}\small\item\em The Motionsta\+Enum enum 输入寄存器30113的运动状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2}{Mob\+Task\+Res\+Enum}} \{ \mbox{\hyperlink{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a919c95633d7ea518c8450236f0680fd6}{Mob\+Task\+Res\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a517352fc7fe680de2ea6a621d17e0465}{Mob\+Task\+Res\+Success}} = 0x01, 
+\mbox{\hyperlink{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a312ef5e9764fdd0376eb139e343c50b5}{Mob\+Task\+Res\+Cancel}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a0502acf377873cfbc82a01e1eeb8498d}{Mob\+Task\+Res\+Wrong}} = 0x03
+ \}
+\begin{DoxyCompactList}\small\item\em The Mobile\+Task\+Res\+Enum enum 输入寄存器30122的移动任务结果 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18}{Action\+Task\+Sta\+Enum}} \{ \newline
+\mbox{\hyperlink{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a6b10f96e8b7affd64c51112cd18cf52b}{Action\+Task\+Sta\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18aac2ff3eac87a3f1f12f2677a183212b4}{Action\+Task\+Sta\+Wait\+Execute}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18af9ee8284b7c16e7f8ea5c237bd395ace}{Action\+Task\+Sta\+Execute}} = 0x03, 
+\mbox{\hyperlink{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a79c5299ab8c804a31320eec93a4fc2a5}{Action\+Task\+Sta\+Pause}} = 0x04, 
+\newline
+\mbox{\hyperlink{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a12fda0ac9929738862482afcd2798fd4}{Action\+Task\+Sta\+Res}} = 0x05, 
+\mbox{\hyperlink{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a305599d9aba9c8fa0e66e8682c2ca61f}{Action\+Task\+Sta\+Cancel}} = 0x06
+ \}
+\begin{DoxyCompactList}\small\item\em The Action\+Task\+Sta\+Enum enum 输入寄存器30129的动作任务状态 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505}{Action\+Task\+Res\+Enum}} \{ \mbox{\hyperlink{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505aa542d176dd73ae528436984584ad87aa}{Action\+Task\+Res\+Invalid}} = 0x00, 
+\mbox{\hyperlink{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505ae64670e3c25efcc0e18b64b75daf3e79}{Action\+Task\+Res\+Success}} = 0x01, 
+\mbox{\hyperlink{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505a7a117574ad11c9be4e251796d013e8e8}{Action\+Task\+Res\+Cancel}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505abaceb59b78e29c02caa9492c28bda9e1}{Action\+Task\+Res\+Wrong}} = 0x03
+ \}
+\begin{DoxyCompactList}\small\item\em The Action\+Task\+Res\+Enum enum 输入寄存器30138的动作任务结果 \end{DoxyCompactList}\item 
+enum \mbox{\hyperlink{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0f}{Set\+Obs\+Stra\+Enum}} \{ \mbox{\hyperlink{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fa8457e5a5d216eec47d4c1d47a6b8eced}{Set\+Obs\+Stra\+Pause\+Move}} = 0x01, 
+\mbox{\hyperlink{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fa48da47cbe82e19b73a3602d38fbcc958}{Set\+Obs\+Stra\+Replan}} = 0x02, 
+\mbox{\hyperlink{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fad1086fec069f21a18e43f22ce85a6017}{Set\+Obs\+Stra\+Noavoid}} = 0x10
+ \}
+\begin{DoxyCompactList}\small\item\em The Set\+Obs\+Stra\+Enum enum 保持寄存器40016的设置避障策略 注：设置避障策略只是暂时保存在modbus模块中，所有的移动任务都用这个避障策略。 同理在\+Matrix上显示的避障策略也只是保存在\+Matrix上的，所以统一时刻两处的臂章策略可能不一样。 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{函数}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{srosagvmdbod_8h_a0968b915a7f3b3113dda754f4858187c}{handle32\+Bit\+Swap\+For3x\+Struct}} (Q\+Vector$<$ uint16\+\_\+t $>$ \&modbus\+Values, int offset=0)
+\item 
+void \mbox{\hyperlink{srosagvmdbod_8h_a675f5e620712b003a451670dab0bd37c}{handle32\+Bit\+Swap\+For4x\+Struct}} (Q\+Vector$<$ uint16\+\_\+t $>$ \&modbus\+Values, int offset=0)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{枚举类型说明}
+\mbox{\Hypertarget{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848}\label{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionStaEnum@{ActionStaEnum}}
+\index{ActionStaEnum@{ActionStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{ActionStaEnum}{ActionStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848}{Action\+Sta\+Enum}}}
+
+
+
+The Action\+Sta\+Enum enum 输入寄存器30012的动作任务状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionStaInvalid@{ActionStaInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionStaInvalid@{ActionStaInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a3b1b344c0778ecc34be7efda5970bc71}\label{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a3b1b344c0778ecc34be7efda5970bc71}} 
+Action\+Sta\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionStaWaitStart@{ActionStaWaitStart}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionStaWaitStart@{ActionStaWaitStart}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848aaacdf33b53b3e2f78e6dd2e406689de7}\label{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848aaacdf33b53b3e2f78e6dd2e406689de7}} 
+Action\+Sta\+Wait\+Start&0x02：等待开始执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionStaRunning@{ActionStaRunning}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionStaRunning@{ActionStaRunning}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a621abdc239a4882298943afac8ec7639}\label{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a621abdc239a4882298943afac8ec7639}} 
+Action\+Sta\+Running&0x03：正在执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionStaPause@{ActionStaPause}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionStaPause@{ActionStaPause}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848acf6ff7be735621e5a5d6109c84445676}\label{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848acf6ff7be735621e5a5d6109c84445676}} 
+Action\+Sta\+Pause&0x04：暂停执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionStaaEnd@{ActionStaaEnd}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionStaaEnd@{ActionStaaEnd}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a8167981c0c2324ecbd8be87b026ecb46}\label{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848a8167981c0c2324ecbd8be87b026ecb46}} 
+Action\+Staa\+End&0x05：执行结束 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionStaCancel@{ActionStaCancel}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionStaCancel@{ActionStaCancel}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848aba42adc55907fe124c389980c5fff418}\label{srosagvmdbod_8h_a5984931253ac1e40ceb40d50a5247848aba42adc55907fe124c389980c5fff418}} 
+Action\+Sta\+Cancel&0x06：正在取消 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505}\label{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskResEnum@{ActionTaskResEnum}}
+\index{ActionTaskResEnum@{ActionTaskResEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{ActionTaskResEnum}{ActionTaskResEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505}{Action\+Task\+Res\+Enum}}}
+
+
+
+The Action\+Task\+Res\+Enum enum 输入寄存器30138的动作任务结果 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskResInvalid@{ActionTaskResInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskResInvalid@{ActionTaskResInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505aa542d176dd73ae528436984584ad87aa}\label{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505aa542d176dd73ae528436984584ad87aa}} 
+Action\+Task\+Res\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskResSuccess@{ActionTaskResSuccess}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskResSuccess@{ActionTaskResSuccess}}}\mbox{\Hypertarget{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505ae64670e3c25efcc0e18b64b75daf3e79}\label{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505ae64670e3c25efcc0e18b64b75daf3e79}} 
+Action\+Task\+Res\+Success&0x01：任务执行成功 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskResCancel@{ActionTaskResCancel}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskResCancel@{ActionTaskResCancel}}}\mbox{\Hypertarget{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505a7a117574ad11c9be4e251796d013e8e8}\label{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505a7a117574ad11c9be4e251796d013e8e8}} 
+Action\+Task\+Res\+Cancel&0x02：任务取消 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskResWrong@{ActionTaskResWrong}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskResWrong@{ActionTaskResWrong}}}\mbox{\Hypertarget{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505abaceb59b78e29c02caa9492c28bda9e1}\label{srosagvmdbod_8h_ab9abc8e82fe008a9bb7687e9f93ed505abaceb59b78e29c02caa9492c28bda9e1}} 
+Action\+Task\+Res\+Wrong&0x03：任务执行出错 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18}\label{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskStaEnum@{ActionTaskStaEnum}}
+\index{ActionTaskStaEnum@{ActionTaskStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{ActionTaskStaEnum}{ActionTaskStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18}{Action\+Task\+Sta\+Enum}}}
+
+
+
+The Action\+Task\+Sta\+Enum enum 输入寄存器30129的动作任务状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskStaInvalid@{ActionTaskStaInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskStaInvalid@{ActionTaskStaInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a6b10f96e8b7affd64c51112cd18cf52b}\label{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a6b10f96e8b7affd64c51112cd18cf52b}} 
+Action\+Task\+Sta\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskStaWaitExecute@{ActionTaskStaWaitExecute}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskStaWaitExecute@{ActionTaskStaWaitExecute}}}\mbox{\Hypertarget{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18aac2ff3eac87a3f1f12f2677a183212b4}\label{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18aac2ff3eac87a3f1f12f2677a183212b4}} 
+Action\+Task\+Sta\+Wait\+Execute&0x02：等待开始执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskStaExecute@{ActionTaskStaExecute}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskStaExecute@{ActionTaskStaExecute}}}\mbox{\Hypertarget{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18af9ee8284b7c16e7f8ea5c237bd395ace}\label{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18af9ee8284b7c16e7f8ea5c237bd395ace}} 
+Action\+Task\+Sta\+Execute&0x03：正在执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskStaPause@{ActionTaskStaPause}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskStaPause@{ActionTaskStaPause}}}\mbox{\Hypertarget{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a79c5299ab8c804a31320eec93a4fc2a5}\label{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a79c5299ab8c804a31320eec93a4fc2a5}} 
+Action\+Task\+Sta\+Pause&0x04：暂停执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskStaRes@{ActionTaskStaRes}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskStaRes@{ActionTaskStaRes}}}\mbox{\Hypertarget{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a12fda0ac9929738862482afcd2798fd4}\label{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a12fda0ac9929738862482afcd2798fd4}} 
+Action\+Task\+Sta\+Res&0x05：执行结束 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ActionTaskStaCancel@{ActionTaskStaCancel}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!ActionTaskStaCancel@{ActionTaskStaCancel}}}\mbox{\Hypertarget{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a305599d9aba9c8fa0e66e8682c2ca61f}\label{srosagvmdbod_8h_adef4a421c8b0a8e12b605818c0ba4b18a305599d9aba9c8fa0e66e8682c2ca61f}} 
+Action\+Task\+Sta\+Cancel&0x06：正在取消 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3}\label{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!BatteryStaEnum@{BatteryStaEnum}}
+\index{BatteryStaEnum@{BatteryStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{BatteryStaEnum}{BatteryStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3}{Battery\+Sta\+Enum}}}
+
+
+
+The Battery\+Sta\+Enum enum 输入寄存器30038的当前电池状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{BatteryStaInvalid@{BatteryStaInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!BatteryStaInvalid@{BatteryStaInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a5e1204d275721bf44e5cc4eb48bf8802}\label{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a5e1204d275721bf44e5cc4eb48bf8802}} 
+Battery\+Sta\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{BatteryStaCharge@{BatteryStaCharge}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!BatteryStaCharge@{BatteryStaCharge}}}\mbox{\Hypertarget{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a0e24bc3999fbad4c235e9cc4adab3d20}\label{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a0e24bc3999fbad4c235e9cc4adab3d20}} 
+Battery\+Sta\+Charge&0x02：正在充电 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{BatteryStaNotCharge@{BatteryStaNotCharge}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!BatteryStaNotCharge@{BatteryStaNotCharge}}}\mbox{\Hypertarget{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a87a23a4ab70364102184c3b97674bc3f}\label{srosagvmdbod_8h_a923702138434b74bfbf856114d8b5ff3a87a23a4ab70364102184c3b97674bc3f}} 
+Battery\+Sta\+Not\+Charge&0x03：未充电 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25}\label{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunResEnum@{MissionRunResEnum}}
+\index{MissionRunResEnum@{MissionRunResEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{MissionRunResEnum}{MissionRunResEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25}{Mission\+Run\+Res\+Enum}}}
+
+
+
+The Mission\+Run\+Res\+Enum enum 输入寄存器30100的\+Mission执行结果 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunResInvalid@{MissionRunResInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunResInvalid@{MissionRunResInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25ae7e636ed1193fe4ffde46df5b9a98dfa}\label{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25ae7e636ed1193fe4ffde46df5b9a98dfa}} 
+Mission\+Run\+Res\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunResSuccess@{MissionRunResSuccess}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunResSuccess@{MissionRunResSuccess}}}\mbox{\Hypertarget{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25a4f63158ce7f210775ced07acc64b0d3d}\label{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25a4f63158ce7f210775ced07acc64b0d3d}} 
+Mission\+Run\+Res\+Success&0x01：任务执行成功 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunResCancel@{MissionRunResCancel}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunResCancel@{MissionRunResCancel}}}\mbox{\Hypertarget{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25a9dcc6243d222990b1e8b252abbb7d231}\label{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25a9dcc6243d222990b1e8b252abbb7d231}} 
+Mission\+Run\+Res\+Cancel&0x02：任务取消 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunResWrong@{MissionRunResWrong}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunResWrong@{MissionRunResWrong}}}\mbox{\Hypertarget{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25ad225723352af97560d6bab443f158fca}\label{srosagvmdbod_8h_af557fd1fa541b3f68c106d7f652d8f25ad225723352af97560d6bab443f158fca}} 
+Mission\+Run\+Res\+Wrong&0x03：任务执行出错 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026}\label{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunStaEnum@{MissionRunStaEnum}}
+\index{MissionRunStaEnum@{MissionRunStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{MissionRunStaEnum}{MissionRunStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026}{Mission\+Run\+Sta\+Enum}}}
+
+
+
+The Mission\+Runsta\+Enum enum 输入寄存器30099的\+Mission运动状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunStaInvalid@{MissionRunStaInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunStaInvalid@{MissionRunStaInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a45a2835e5356da9d60b840aba630e576}\label{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a45a2835e5356da9d60b840aba630e576}} 
+Mission\+Run\+Sta\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunStaNotStart@{MissionRunStaNotStart}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunStaNotStart@{MissionRunStaNotStart}}}\mbox{\Hypertarget{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a5edce8bf5dbcff3e4a66d97d710e76aa}\label{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a5edce8bf5dbcff3e4a66d97d710e76aa}} 
+Mission\+Run\+Sta\+Not\+Start&0x02：任务在队列中，但是又还没有启动的状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunStaExecute@{MissionRunStaExecute}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunStaExecute@{MissionRunStaExecute}}}\mbox{\Hypertarget{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a07d907bee6083e523c718b395e90235a}\label{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a07d907bee6083e523c718b395e90235a}} 
+Mission\+Run\+Sta\+Execute&0x03：正在执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunStaPause@{MissionRunStaPause}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunStaPause@{MissionRunStaPause}}}\mbox{\Hypertarget{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a81f37da4503c863d95d7c5ac2a7c9d27}\label{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a81f37da4503c863d95d7c5ac2a7c9d27}} 
+Mission\+Run\+Sta\+Pause&0x04：暂停执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunStaEnd@{MissionRunStaEnd}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunStaEnd@{MissionRunStaEnd}}}\mbox{\Hypertarget{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a0ef21c6c65695f7385af11807dc82d73}\label{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a0ef21c6c65695f7385af11807dc82d73}} 
+Mission\+Run\+Sta\+End&0x05：执行结束 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MissionRunStaCancel@{MissionRunStaCancel}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MissionRunStaCancel@{MissionRunStaCancel}}}\mbox{\Hypertarget{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a28875f459ea067f400bab575632cc827}\label{srosagvmdbod_8h_a0d846f926ec2f6e62bf48c6b13c8e026a28875f459ea067f400bab575632cc827}} 
+Mission\+Run\+Sta\+Cancel&0x06：正在取消 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2}\label{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!MobTaskResEnum@{MobTaskResEnum}}
+\index{MobTaskResEnum@{MobTaskResEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{MobTaskResEnum}{MobTaskResEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2}{Mob\+Task\+Res\+Enum}}}
+
+
+
+The Mobile\+Task\+Res\+Enum enum 输入寄存器30122的移动任务结果 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MobTaskResInvalid@{MobTaskResInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MobTaskResInvalid@{MobTaskResInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a919c95633d7ea518c8450236f0680fd6}\label{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a919c95633d7ea518c8450236f0680fd6}} 
+Mob\+Task\+Res\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MobTaskResSuccess@{MobTaskResSuccess}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MobTaskResSuccess@{MobTaskResSuccess}}}\mbox{\Hypertarget{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a517352fc7fe680de2ea6a621d17e0465}\label{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a517352fc7fe680de2ea6a621d17e0465}} 
+Mob\+Task\+Res\+Success&0x01：任务执行成功 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MobTaskResCancel@{MobTaskResCancel}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MobTaskResCancel@{MobTaskResCancel}}}\mbox{\Hypertarget{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a312ef5e9764fdd0376eb139e343c50b5}\label{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a312ef5e9764fdd0376eb139e343c50b5}} 
+Mob\+Task\+Res\+Cancel&0x02：任务取消 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MobTaskResWrong@{MobTaskResWrong}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MobTaskResWrong@{MobTaskResWrong}}}\mbox{\Hypertarget{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a0502acf377873cfbc82a01e1eeb8498d}\label{srosagvmdbod_8h_af1de0e514985d33e57bae342074bbcc2a0502acf377873cfbc82a01e1eeb8498d}} 
+Mob\+Task\+Res\+Wrong&0x03：任务执行出错 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180}\label{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionActStaEnum@{MotionActStaEnum}}
+\index{MotionActStaEnum@{MotionActStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{MotionActStaEnum}{MotionActStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180}{Motion\+Act\+Sta\+Enum}}}
+
+
+
+The Motion\+Act\+Sta\+Enum enum 输入寄存器30010的运动状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionActStaInvalid@{MotionActStaInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionActStaInvalid@{MotionActStaInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180ae9985e5fd8c0cc9a78f49e8fc9e43656}\label{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180ae9985e5fd8c0cc9a78f49e8fc9e43656}} 
+Motion\+Act\+Sta\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionActStaNotMotion@{MotionActStaNotMotion}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionActStaNotMotion@{MotionActStaNotMotion}}}\mbox{\Hypertarget{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180ad479462a3c663bceaab6aa02ba7c121d}\label{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180ad479462a3c663bceaab6aa02ba7c121d}} 
+Motion\+Act\+Sta\+Not\+Motion&0x01：未运动 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionActStaRunning@{MotionActStaRunning}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionActStaRunning@{MotionActStaRunning}}}\mbox{\Hypertarget{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180acde9bd060ece52e99abf94a568096b84}\label{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180acde9bd060ece52e99abf94a568096b84}} 
+Motion\+Act\+Sta\+Running&0x02：正在正常运动中 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionActStaPause@{MotionActStaPause}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionActStaPause@{MotionActStaPause}}}\mbox{\Hypertarget{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a3628a753c3c7f1d258ce391ef2652a33}\label{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a3628a753c3c7f1d258ce391ef2652a33}} 
+Motion\+Act\+Sta\+Pause&0x03：手动暂停 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionActStaObstaclesSlow@{MotionActStaObstaclesSlow}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionActStaObstaclesSlow@{MotionActStaObstaclesSlow}}}\mbox{\Hypertarget{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a37adbb805379ae0733b0ed2172070146}\label{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a37adbb805379ae0733b0ed2172070146}} 
+Motion\+Act\+Sta\+Obstacles\+Slow&0x04：遇到障碍物减速运行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionActStaobstaclesPause@{MotionActStaobstaclesPause}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionActStaobstaclesPause@{MotionActStaobstaclesPause}}}\mbox{\Hypertarget{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a20d4304e7a1f423ea070779ec5b16ad2}\label{srosagvmdbod_8h_a156a1046c3eeebc8f96071c662f68180a20d4304e7a1f423ea070779ec5b16ad2}} 
+Motion\+Act\+Staobstacles\+Pause&0x05：遇到障碍物暂停运动 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320}\label{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionStaEnum@{MotionStaEnum}}
+\index{MotionStaEnum@{MotionStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{MotionStaEnum}{MotionStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320}{Motion\+Sta\+Enum}}}
+
+
+
+The Motionsta\+Enum enum 输入寄存器30113的运动状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionStaInvalid@{MotionStaInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionStaInvalid@{MotionStaInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a17b79c792b7e41c52adc181de68b0ab8}\label{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a17b79c792b7e41c52adc181de68b0ab8}} 
+Motion\+Sta\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionStaWaitExecute@{MotionStaWaitExecute}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionStaWaitExecute@{MotionStaWaitExecute}}}\mbox{\Hypertarget{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a13048c4a903905c201a83930d2140d7d}\label{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a13048c4a903905c201a83930d2140d7d}} 
+Motion\+Sta\+Wait\+Execute&0x02：等待开始执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionStaExecute@{MotionStaExecute}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionStaExecute@{MotionStaExecute}}}\mbox{\Hypertarget{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320acb5fa5069bf49f67014f16c31775af03}\label{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320acb5fa5069bf49f67014f16c31775af03}} 
+Motion\+Sta\+Execute&0x03：正在执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionStaPause@{MotionStaPause}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionStaPause@{MotionStaPause}}}\mbox{\Hypertarget{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320aefd42d308acdfca11ab7a5b1f89e70dd}\label{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320aefd42d308acdfca11ab7a5b1f89e70dd}} 
+Motion\+Sta\+Pause&0x04：暂停执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionStaRes@{MotionStaRes}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionStaRes@{MotionStaRes}}}\mbox{\Hypertarget{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a96f3c55ec5901c6f6f415411682e608e}\label{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a96f3c55ec5901c6f6f415411682e608e}} 
+Motion\+Sta\+Res&0x05：执行结束 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionStaCancel@{MotionStaCancel}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionStaCancel@{MotionStaCancel}}}\mbox{\Hypertarget{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a9af8f289ffcfada81047602fd811a101}\label{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a9af8f289ffcfada81047602fd811a101}} 
+Motion\+Sta\+Cancel&0x06：正在取消 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MotionStaControl@{MotionStaControl}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!MotionStaControl@{MotionStaControl}}}\mbox{\Hypertarget{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a8a3b807490c2d7e7e7bf7058313c9381}\label{srosagvmdbod_8h_a08bf3c4cbdf1a91c4db8254eb641c320a8a3b807490c2d7e7e7bf7058313c9381}} 
+Motion\+Sta\+Control&0x08：交通管制 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723}\label{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!NavigationStaEnum@{NavigationStaEnum}}
+\index{NavigationStaEnum@{NavigationStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{NavigationStaEnum}{NavigationStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723}{Navigation\+Sta\+Enum}}}
+
+
+
+The Navigation\+Sta\+Enum enum 输入寄存器30011的导航任务状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NavigationStaInvalid@{NavigationStaInvalid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!NavigationStaInvalid@{NavigationStaInvalid}}}\mbox{\Hypertarget{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a3a2baa7faa0c911f6079593ba33856dd}\label{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a3a2baa7faa0c911f6079593ba33856dd}} 
+Navigation\+Sta\+Invalid&0x00：无效状态 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NavigationStaWaitStart@{NavigationStaWaitStart}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!NavigationStaWaitStart@{NavigationStaWaitStart}}}\mbox{\Hypertarget{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a85fc0b7092c2e6f2019d514c48428a09}\label{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a85fc0b7092c2e6f2019d514c48428a09}} 
+Navigation\+Sta\+Wait\+Start&0x02：等待开始执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NavigationStaRunning@{NavigationStaRunning}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!NavigationStaRunning@{NavigationStaRunning}}}\mbox{\Hypertarget{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a0f6c5e0d4d18284ddfcf055e2cde7e8b}\label{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a0f6c5e0d4d18284ddfcf055e2cde7e8b}} 
+Navigation\+Sta\+Running&0x03：正在执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NavigationStaPause@{NavigationStaPause}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!NavigationStaPause@{NavigationStaPause}}}\mbox{\Hypertarget{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a3618938eab802301cfe3c6f9070baf3d}\label{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a3618938eab802301cfe3c6f9070baf3d}} 
+Navigation\+Sta\+Pause&0x04：暂停执行 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NavigationStaEnd@{NavigationStaEnd}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!NavigationStaEnd@{NavigationStaEnd}}}\mbox{\Hypertarget{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a140e2401ba25c1beb5198d4f65cd9df3}\label{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723a140e2401ba25c1beb5198d4f65cd9df3}} 
+Navigation\+Sta\+End&0x05：执行结束 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NavigationStaCancel@{NavigationStaCancel}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!NavigationStaCancel@{NavigationStaCancel}}}\mbox{\Hypertarget{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723af11af5a847ec6fb797549a320832dd8c}\label{srosagvmdbod_8h_a14d4a961fdd0bef70098311c483e8723af11af5a847ec6fb797549a320832dd8c}} 
+Navigation\+Sta\+Cancel&0x06：正在取消 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6}\label{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!OperationStaEnum@{OperationStaEnum}}
+\index{OperationStaEnum@{OperationStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{OperationStaEnum}{OperationStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6}{Operation\+Sta\+Enum}}}
+
+
+
+The Operation\+Sta\+Enum enum 输入寄存器30016的操作状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{OperationStaNoUsed@{OperationStaNoUsed}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!OperationStaNoUsed@{OperationStaNoUsed}}}\mbox{\Hypertarget{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6a2a5b3ac112c09f1e97f605552d873637}\label{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6a2a5b3ac112c09f1e97f605552d873637}} 
+Operation\+Sta\+No\+Used&0x00：状态不可用 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{OperationstaAuto@{OperationstaAuto}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!OperationstaAuto@{OperationstaAuto}}}\mbox{\Hypertarget{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6abd3315720a22bf64284f4ca8853ce8f6}\label{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6abd3315720a22bf64284f4ca8853ce8f6}} 
+Operationsta\+Auto&0x01：自动控制模式 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{OperationStaMannul@{OperationStaMannul}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!OperationStaMannul@{OperationStaMannul}}}\mbox{\Hypertarget{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6a29563c2bc053124d1fcebc5885d54365}\label{srosagvmdbod_8h_a7f8d4cfc4ebe14233de0baca8c51a6e6a29563c2bc053124d1fcebc5885d54365}} 
+Operation\+Sta\+Mannul&0x02：手动控制模式 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8b}\label{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8b}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!PosStaEnum@{PosStaEnum}}
+\index{PosStaEnum@{PosStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{PosStaEnum}{PosStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8b}{Pos\+Sta\+Enum}}}
+
+
+
+The Pos\+Sta\+Enum enum 输入寄存器30002的定位状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{PosStaNoStart@{PosStaNoStart}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!PosStaNoStart@{PosStaNoStart}}}\mbox{\Hypertarget{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba22da643e07972b8bed75f305f89bb0e5}\label{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba22da643e07972b8bed75f305f89bb0e5}} 
+Pos\+Sta\+No\+Start&0x01：定位未启动 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{PosstaInit@{PosstaInit}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!PosstaInit@{PosstaInit}}}\mbox{\Hypertarget{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba247f15c0976f9837218dc362be52b15f}\label{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba247f15c0976f9837218dc362be52b15f}} 
+Possta\+Init&0x02：定位正在初始化 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{PosStaPosSuccess@{PosStaPosSuccess}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!PosStaPosSuccess@{PosStaPosSuccess}}}\mbox{\Hypertarget{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba1a9d5ce78b03d7cf060a6513157573ad}\label{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba1a9d5ce78b03d7cf060a6513157573ad}} 
+Pos\+Sta\+Pos\+Success&0x03：定位成功 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{PosstaReposition@{PosstaReposition}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!PosstaReposition@{PosstaReposition}}}\mbox{\Hypertarget{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba15fbfa45e003ceac96fa71d055686e4a}\label{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba15fbfa45e003ceac96fa71d055686e4a}} 
+Possta\+Reposition&0x04：正在重定位 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{PosstaPosWrongRestart@{PosstaPosWrongRestart}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!PosstaPosWrongRestart@{PosstaPosWrongRestart}}}\mbox{\Hypertarget{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba4766b2fdfcdb4e5bad7d071991184e2f}\label{srosagvmdbod_8h_abadac65012ba34d85df288f8fe39fa8ba4766b2fdfcdb4e5bad7d071991184e2f}} 
+Possta\+Pos\+Wrong\+Restart&0x05：定位错误，需要重新启动定位 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0f}\label{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0f}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!SetObsStraEnum@{SetObsStraEnum}}
+\index{SetObsStraEnum@{SetObsStraEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{SetObsStraEnum}{SetObsStraEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0f}{Set\+Obs\+Stra\+Enum}}}
+
+
+
+The Set\+Obs\+Stra\+Enum enum 保持寄存器40016的设置避障策略 注：设置避障策略只是暂时保存在modbus模块中，所有的移动任务都用这个避障策略。 同理在\+Matrix上显示的避障策略也只是保存在\+Matrix上的，所以统一时刻两处的臂章策略可能不一样。 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SetObsStraPauseMove@{SetObsStraPauseMove}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SetObsStraPauseMove@{SetObsStraPauseMove}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fa8457e5a5d216eec47d4c1d47a6b8eced}\label{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fa8457e5a5d216eec47d4c1d47a6b8eced}} 
+Set\+Obs\+Stra\+Pause\+Move&0x01：暂停运动直至障碍消失 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SetObsStraReplan@{SetObsStraReplan}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SetObsStraReplan@{SetObsStraReplan}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fa48da47cbe82e19b73a3602d38fbcc958}\label{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fa48da47cbe82e19b73a3602d38fbcc958}} 
+Set\+Obs\+Stra\+Replan&0x02：重新规划路径绕过障碍 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SetObsStraNoavoid@{SetObsStraNoavoid}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SetObsStraNoavoid@{SetObsStraNoavoid}}}\mbox{\Hypertarget{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fad1086fec069f21a18e43f22ce85a6017}\label{srosagvmdbod_8h_a5fd163a8c98fb90e7464cadd7786de0fad1086fec069f21a18e43f22ce85a6017}} 
+Set\+Obs\+Stra\+Noavoid&0x10：不避障（可能导致事故，谨慎使用，自由导航有效 \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!SysStaEnum@{SysStaEnum}}
+\index{SysStaEnum@{SysStaEnum}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{SysStaEnum}{SysStaEnum}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9}{Sys\+Sta\+Enum}}}
+
+
+
+The Sys\+Sta\+Enum Enum 输入寄存器30001的系统状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysStaInit@{SysStaInit}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysStaInit@{SysStaInit}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a07e60ba3c05639e3e4697d0536f4a3f8}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a07e60ba3c05639e3e4697d0536f4a3f8}} 
+Sys\+Sta\+Init&0x01：系统正在初始化 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysStaFree@{SysStaFree}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysStaFree@{SysStaFree}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a1f87269f5933dfdf326f4d0a992b8069}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a1f87269f5933dfdf326f4d0a992b8069}} 
+Sys\+Sta\+Free&0x02：系统空闲 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysStaWrong@{SysStaWrong}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysStaWrong@{SysStaWrong}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9acfe7aa5bacf6207201e9c7555ecebf93}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9acfe7aa5bacf6207201e9c7555ecebf93}} 
+Sys\+Sta\+Wrong&0x03：系统出错 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaStartPos@{SysstaStartPos}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaStartPos@{SysstaStartPos}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a832793ace7811b9a014882f612be1e90}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a832793ace7811b9a014882f612be1e90}} 
+Syssta\+Start\+Pos&0x04：正在启动定位 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaNavigationInit@{SysstaNavigationInit}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaNavigationInit@{SysstaNavigationInit}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aac44a18bf1c2f7066c5bdf3d655a340a}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aac44a18bf1c2f7066c5bdf3d655a340a}} 
+Syssta\+Navigation\+Init&0x05：导航正在初始化 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{sysstaNavigationPath@{sysstaNavigationPath}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!sysstaNavigationPath@{sysstaNavigationPath}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a59a188516688a11292838359fea2e4eb}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a59a188516688a11292838359fea2e4eb}} 
+syssta\+Navigation\+Path&0x06：导航正在寻路 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaWaitReachLoca@{SysstaWaitReachLoca}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaWaitReachLoca@{SysstaWaitReachLoca}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aad5f79e6d32884a69fe12998162e8d0c}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aad5f79e6d32884a69fe12998162e8d0c}} 
+Syssta\+Wait\+Reach\+Loca&0x07：正在等待到达目标位置 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaObstacleDecele@{SysstaObstacleDecele}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaObstacleDecele@{SysstaObstacleDecele}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9ab3457c0d8f62334060da274212292f9f}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9ab3457c0d8f62334060da274212292f9f}} 
+Syssta\+Obstacle\+Decele&0x08：检测到障碍，减速 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysStaNavigationRedis@{SysStaNavigationRedis}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysStaNavigationRedis@{SysStaNavigationRedis}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a1a66c785ce0175a122e6330d71ae88ed}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a1a66c785ce0175a122e6330d71ae88ed}} 
+Sys\+Sta\+Navigation\+Redis&0x09：导航正在重新寻路 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaObstacleStopMove@{SysstaObstacleStopMove}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaObstacleStopMove@{SysstaObstacleStopMove}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a8e13663ecd53cf2a6b7d5158a199abd8}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a8e13663ecd53cf2a6b7d5158a199abd8}} 
+Syssta\+Obstacle\+Stop\+Move&0x0\+A：遇到障碍暂停运动 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaUnableReachLoca@{SysstaUnableReachLoca}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaUnableReachLoca@{SysstaUnableReachLoca}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a617099f8afae003c6d6037789d4f5581}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a617099f8afae003c6d6037789d4f5581}} 
+Syssta\+Unable\+Reach\+Loca&0x0\+B：无法抵达目标位置 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaInitExecutionPath@{SysstaInitExecutionPath}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaInitExecutionPath@{SysstaInitExecutionPath}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a9648447f954a939b7f964c6c215734b2}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a9648447f954a939b7f964c6c215734b2}} 
+Syssta\+Init\+Execution\+Path&0x0E\+:正在初始化执行固定路径 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaWaitExecutionEnd@{SysstaWaitExecutionEnd}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaWaitExecutionEnd@{SysstaWaitExecutionEnd}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a7004cda4fbda8dcbdbb3966f4ec936d9}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a7004cda4fbda8dcbdbb3966f4ec936d9}} 
+Syssta\+Wait\+Execution\+End&0x0F\+:正在等待固定路径执行结束 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaObstaclePathDecele@{SysstaObstaclePathDecele}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaObstaclePathDecele@{SysstaObstaclePathDecele}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aa6713f1e9d997aedf22bb73db827b3e9}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9aa6713f1e9d997aedf22bb73db827b3e9}} 
+Syssta\+Obstacle\+Path\+Decele&0x10\+:执行固定路径检测到障碍,减速前进 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysstaObstaclePathStopMove@{SysstaObstaclePathStopMove}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysstaObstaclePathStopMove@{SysstaObstaclePathStopMove}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a8e9d5539addcfbf02c8a12400b101b39}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a8e9d5539addcfbf02c8a12400b101b39}} 
+Syssta\+Obstacle\+Path\+Stop\+Move&0x11\+:执行固定路径遇到障碍暂停运动 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SysStaUnaleTargetPos@{SysStaUnaleTargetPos}!srosagvmdbod.h@{srosagvmdbod.h}}\index{srosagvmdbod.h@{srosagvmdbod.h}!SysStaUnaleTargetPos@{SysStaUnaleTargetPos}}}\mbox{\Hypertarget{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a08cb9a2efd166a86d8c70438795c8310}\label{srosagvmdbod_8h_ad8fcf654f08d0ca133515ec70c25c1a9a08cb9a2efd166a86d8c70438795c8310}} 
+Sys\+Sta\+Unale\+Target\+Pos&0x12\+:无法检测到目标地点 \\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\doxysubsection{函数说明}
+\mbox{\Hypertarget{srosagvmdbod_8h_a0968b915a7f3b3113dda754f4858187c}\label{srosagvmdbod_8h_a0968b915a7f3b3113dda754f4858187c}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!handle32BitSwapFor3xStruct@{handle32BitSwapFor3xStruct}}
+\index{handle32BitSwapFor3xStruct@{handle32BitSwapFor3xStruct}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{handle32BitSwapFor3xStruct()}{handle32BitSwapFor3xStruct()}}
+{\footnotesize\ttfamily void handle32\+Bit\+Swap\+For3x\+Struct (\begin{DoxyParamCaption}\item[{Q\+Vector$<$ uint16\+\_\+t $>$ \&}]{modbus\+Values,  }\item[{int}]{offset = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+\mbox{\Hypertarget{srosagvmdbod_8h_a675f5e620712b003a451670dab0bd37c}\label{srosagvmdbod_8h_a675f5e620712b003a451670dab0bd37c}} 
+\index{srosagvmdbod.h@{srosagvmdbod.h}!handle32BitSwapFor4xStruct@{handle32BitSwapFor4xStruct}}
+\index{handle32BitSwapFor4xStruct@{handle32BitSwapFor4xStruct}!srosagvmdbod.h@{srosagvmdbod.h}}
+\doxysubsubsection{\texorpdfstring{handle32BitSwapFor4xStruct()}{handle32BitSwapFor4xStruct()}}
+{\footnotesize\ttfamily void handle32\+Bit\+Swap\+For4x\+Struct (\begin{DoxyParamCaption}\item[{Q\+Vector$<$ uint16\+\_\+t $>$ \&}]{modbus\+Values,  }\item[{int}]{offset = {\ttfamily 0} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+

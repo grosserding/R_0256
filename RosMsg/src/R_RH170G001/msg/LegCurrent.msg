@@ -1,0 +1,17 @@
+Header head_msg
+int8 dev_online
+int8[13] motor_mode
+uint16[13] motor_sta
+JointTarget[13] joint
+float32[4] bodyImuQ4
+float32[3] bodyImuAcc
+float32[3] bodyImuROT
+float32[6] ftSenL
+float32[6] ftSenR
+bool isMotionPwrOn
+bool isCtrlPwrOn
+bool isPwrErr
+bool isPwrCharging
+float32 pwrCurrent
+float32 pwrVoltage
+float32 pwrSocVolume

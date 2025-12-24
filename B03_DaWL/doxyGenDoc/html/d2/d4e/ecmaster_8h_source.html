@@ -1,0 +1,174 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: devices/ecmaster.h 源文件</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../dir_07b86ffc266b39efa5bbdc0e9fdb330a.html">devices</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle">
+<div class="title">ecmaster.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="../../d2/d4e/ecmaster_8h.html">浏览该文件的文档.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160;<span class="comment">/* ****************************************************</span></div>
+<div class="line"><a name="l00002"></a><span class="lineno">    2</span>&#160;<span class="comment"> * \copyright (C)2023,CETC。</span></div>
+<div class="line"><a name="l00003"></a><span class="lineno">    3</span>&#160;<span class="comment"> * \file b03app.h</span></div>
+<div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="comment"> * \brief EtherCAT主站抽象接口</span></div>
+<div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160;<span class="comment"> * \see R/RH170G001B03.SSD  软件概要设计说明 V0.0.0</span></div>
+<div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;<span class="comment"> * \author Huanghao</span></div>
+<div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160;<span class="comment"> * \date 2023/12/16</span></div>
+<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="comment"> * \version 0.0.0 尚未正式提交</span></div>
+<div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160;<span class="comment"> * \history1</span></div>
+<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160;<span class="comment"> * ***************************************************/</span></div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;<span class="preprocessor">#ifndef ECMASTER_H</span></div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="preprocessor">#define ECMASTER_H</span></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160; </div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;<span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;<span class="preprocessor">#include &lt;QString&gt;</span></div>
+<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;<span class="preprocessor">#include &lt;QVariant&gt;</span></div>
+<div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160;<span class="preprocessor">#include &lt;QMap&gt;</span></div>
+<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160; </div>
+<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../dc/d28/ecnetcfg_8h.html">ecnetcfg.h</a>&quot;</span></div>
+<div class="line"><a name="l00020"></a><span class="lineno">   20</span>&#160; </div>
+<div class="line"><a name="l00025"></a><span class="lineno"><a class="line" href="../../d5/d33/classECMaster.html">   25</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d5/d33/classECMaster.html">ECMaster</a> : <span class="keyword">public</span> QObject</div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;{</div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;    Q_OBJECT</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../d5/d33/classECMaster.html#ab91efb88a5b1b3166c84ae1b7d42168d">ECMaster</a>(QObject *parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160; </div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#aa386a5fc100344dc9f520c0617e7bbdd">loadCfg</a>(QString a_CfgFileName,uint8_t a_devInd);</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#aa386a5fc100344dc9f520c0617e7bbdd">loadCfg</a>(<a class="code" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a>&amp; a_ecNetCfg,uint8_t a_devInd);</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160; </div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;<span class="comment">//    /*!</span></div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;<span class="comment">//     * \brief The MasterState enum</span></div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;<span class="comment">//     */</span></div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;<span class="comment">//    enum MasterState{</span></div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;<span class="comment">//        //Temply not use</span></div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;<span class="comment">//    };</span></div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;<span class="comment">//    /*!</span></div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;<span class="comment">//     * \brief SlaveState枚举表示从站状态</span></div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;<span class="comment">//     */</span></div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;<span class="comment">//    enum SlaveState{</span></div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;<span class="comment">//        Slave_Init, /*!&lt; 初始化 */</span></div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;<span class="comment">//        Slave_PreOP,/*!&lt; PreOP */</span></div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;<span class="comment">//        Slave_SafeOP,/*!&lt; SafeOP */</span></div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;<span class="comment">//        Slave_OP/*!&lt; OP */</span></div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;<span class="comment">//    };</span></div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;<span class="comment">//    /*!</span></div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;<span class="comment">//     * \brief SlaveIO struct</span></div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;<span class="comment">//     */</span></div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;<span class="comment">//    struct SlaveIO{</span></div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;<span class="comment">//        SlaveState state;</span></div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;<span class="comment">//    };</span></div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;<span class="comment"></span>    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#a4014248cce532623a617e6951429f0c2">init</a>();</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160; </div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#ae501f31d50dc32c588c1568d11a40b83">preLoop</a>();</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#abe7628660283e20aabbe57a94d5911b8">aftLoop</a>();</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">void</span> <a class="code" href="../../d5/d33/classECMaster.html#a3ca750a906d2be9e91222f12c54bd85f">stop</a>();</div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160; </div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#a3b1060c4a513333f9c1076dff359b4ed">ready</a>();</div>
+<div class="line"><a name="l00101"></a><span class="lineno"><a class="line" href="../../d5/d33/classECMaster.html#a89b8f34e0f350d54739aa7cffa0424e5">  101</a></span>&#160;    <span class="keyword">virtual</span> QString <a class="code" href="../../d5/d33/classECMaster.html#a89b8f34e0f350d54739aa7cffa0424e5">errStr</a>(){<span class="keywordflow">return</span> <a class="code" href="../../d5/d33/classECMaster.html#ada9960a44ea2ee6e39541b9b0662a349">m_errStr</a>;};</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;    <span class="keyword">virtual</span> QVariant <a class="code" href="../../d5/d33/classECMaster.html#a1949fae28b068447397c9cccd4c18189">readPdo</a>(uint8_t a_masterId,uint8_t a_devInd,uint16_t a_objInd,uint16_t a_objSubInd);</div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    <span class="keyword">virtual</span> QVariant <a class="code" href="../../d5/d33/classECMaster.html#a1949fae28b068447397c9cccd4c18189">readPdo</a>(uint64_t a_PdoId);</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160; </div>
+<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#a784b7e73c27c4024fc8ffb33a72f004b">writePdo</a>(uint8_t a_masterId, uint8_t a_devInd,</div>
+<div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;                          uint16_t a_objInd, uint16_t a_objSubInd,</div>
+<div class="line"><a name="l00132"></a><span class="lineno">  132</span>&#160;                          <span class="keyword">const</span> QVariant &amp;a_val);</div>
+<div class="line"><a name="l00142"></a><span class="lineno">  142</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#a784b7e73c27c4024fc8ffb33a72f004b">writePdo</a>(uint64_t a_PdoId, <span class="keyword">const</span> QVariant &amp;a_val);</div>
+<div class="line"><a name="l00143"></a><span class="lineno">  143</span>&#160; </div>
+<div class="line"><a name="l00155"></a><span class="lineno">  155</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#a13fb53109d785c1144bdc90d5f312da9">writeSdo</a>(uint8_t a_masterId,uint16_t a_slaveInd,uint16_t a_Index,uint16_t a_SubIndex,<a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a> a_type,QVariant a_val);</div>
+<div class="line"><a name="l00167"></a><span class="lineno">  167</span>&#160;    <span class="keyword">virtual</span> <span class="keywordtype">bool</span> <a class="code" href="../../d5/d33/classECMaster.html#a68c232f90e01380ecd4063c967aedb9d">readSdo</a>(uint8_t a_masterId,uint16_t a_slaveInd,uint16_t a_Index,uint16_t a_SubIndex,<a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a> a_type,QVariant* a_destVal);</div>
+<div class="line"><a name="l00168"></a><span class="lineno">  168</span>&#160; </div>
+<div class="line"><a name="l00169"></a><span class="lineno">  169</span>&#160;<span class="keyword">protected</span>:</div>
+<div class="line"><a name="l00170"></a><span class="lineno"><a class="line" href="../../d5/d33/classECMaster.html#ada9960a44ea2ee6e39541b9b0662a349">  170</a></span>&#160;    QString <a class="code" href="../../d5/d33/classECMaster.html#ada9960a44ea2ee6e39541b9b0662a349">m_errStr</a>;</div>
+<div class="line"><a name="l00171"></a><span class="lineno">  171</span>&#160;signals:</div>
+<div class="line"><a name="l00172"></a><span class="lineno">  172</span>&#160; </div>
+<div class="line"><a name="l00173"></a><span class="lineno">  173</span>&#160;};</div>
+<div class="line"><a name="l00174"></a><span class="lineno">  174</span>&#160;<span class="preprocessor">#endif // ECMASTER_H</span></div>
+</div><!-- fragment --></div><!-- contents -->
+<div class="ttc" id="aclassECMaster_html_ab91efb88a5b1b3166c84ae1b7d42168d"><div class="ttname"><a href="../../d5/d33/classECMaster.html#ab91efb88a5b1b3166c84ae1b7d42168d">ECMaster::ECMaster</a></div><div class="ttdeci">ECMaster(QObject *parent=nullptr)</div><div class="ttdoc">ECMaster QObject默认构造函数</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:13</div></div>
+<div class="ttc" id="aclassECMaster_html_a4014248cce532623a617e6951429f0c2"><div class="ttname"><a href="../../d5/d33/classECMaster.html#a4014248cce532623a617e6951429f0c2">ECMaster::init</a></div><div class="ttdeci">virtual bool init()</div><div class="ttdoc">SlaveState枚举表示从站状态 ‍/ enum SlaveState{ Slave_Init, /*!&lt; 初始化 ‍/ Slave_PreOP,/!&lt; PreOP ‍/ Slave_SafeOP,...</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:33</div></div>
+<div class="ttc" id="aclassECMaster_html_a784b7e73c27c4024fc8ffb33a72f004b"><div class="ttname"><a href="../../d5/d33/classECMaster.html#a784b7e73c27c4024fc8ffb33a72f004b">ECMaster::writePdo</a></div><div class="ttdeci">virtual bool writePdo(uint8_t a_masterId, uint8_t a_devInd, uint16_t a_objInd, uint16_t a_objSubInd, const QVariant &amp;a_val)</div><div class="ttdoc">writePdo 根据主站序号、从站序号、Index和Subindex写入PDO数据数值</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:75</div></div>
+<div class="ttc" id="aecnetcfg_8h_html"><div class="ttname"><a href="../../dc/d28/ecnetcfg_8h.html">ecnetcfg.h</a></div></div>
+<div class="ttc" id="aclassECMaster_html_ada9960a44ea2ee6e39541b9b0662a349"><div class="ttname"><a href="../../d5/d33/classECMaster.html#ada9960a44ea2ee6e39541b9b0662a349">ECMaster::m_errStr</a></div><div class="ttdeci">QString m_errStr</div><div class="ttdef"><b>Definition:</b> ecmaster.h:170</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cc"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a></div><div class="ttdeci">Type</div><div class="ttdoc">Type枚举表示此对象的数据类型</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:30</div></div>
+<div class="ttc" id="aclassECMaster_html_a13fb53109d785c1144bdc90d5f312da9"><div class="ttname"><a href="../../d5/d33/classECMaster.html#a13fb53109d785c1144bdc90d5f312da9">ECMaster::writeSdo</a></div><div class="ttdeci">virtual bool writeSdo(uint8_t a_masterId, uint16_t a_slaveInd, uint16_t a_Index, uint16_t a_SubIndex, ECODObj::Type a_type, QVariant a_val)</div><div class="ttdoc">writeSdo 根据主站序号、从站序号、Index和Subindex、数据类型写入SDO数据数值， 阻塞函数，建议仅在初始化和PREOP阶段调用</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:91</div></div>
+<div class="ttc" id="aclassECMaster_html_a68c232f90e01380ecd4063c967aedb9d"><div class="ttname"><a href="../../d5/d33/classECMaster.html#a68c232f90e01380ecd4063c967aedb9d">ECMaster::readSdo</a></div><div class="ttdeci">virtual bool readSdo(uint8_t a_masterId, uint16_t a_slaveInd, uint16_t a_Index, uint16_t a_SubIndex, ECODObj::Type a_type, QVariant *a_destVal)</div><div class="ttdoc">readSdo 根据主站序号、从站序号、Index和Subindex、数据类型读出SDO数据数值， 阻塞函数，建议仅在初始化和PREOP阶段调用</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:104</div></div>
+<div class="ttc" id="aclassECMaster_html"><div class="ttname"><a href="../../d5/d33/classECMaster.html">ECMaster</a></div><div class="ttdoc">ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能</div><div class="ttdef"><b>Definition:</b> ecmaster.h:25</div></div>
+<div class="ttc" id="aclassECMaster_html_ae501f31d50dc32c588c1568d11a40b83"><div class="ttname"><a href="../../d5/d33/classECMaster.html#ae501f31d50dc32c588c1568d11a40b83">ECMaster::preLoop</a></div><div class="ttdeci">virtual bool preLoop()</div><div class="ttdoc">preLoop前置轮询</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:38</div></div>
+<div class="ttc" id="aclassECMaster_html_a3ca750a906d2be9e91222f12c54bd85f"><div class="ttname"><a href="../../d5/d33/classECMaster.html#a3ca750a906d2be9e91222f12c54bd85f">ECMaster::stop</a></div><div class="ttdeci">virtual void stop()</div><div class="ttdoc">stop停止</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:49</div></div>
+<div class="ttc" id="aclassECMaster_html_a89b8f34e0f350d54739aa7cffa0424e5"><div class="ttname"><a href="../../d5/d33/classECMaster.html#a89b8f34e0f350d54739aa7cffa0424e5">ECMaster::errStr</a></div><div class="ttdeci">virtual QString errStr()</div><div class="ttdoc">errStr获取错误描述文字</div><div class="ttdef"><b>Definition:</b> ecmaster.h:101</div></div>
+<div class="ttc" id="aclassECNetCfg_html"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html">ECNetCfg</a></div><div class="ttdoc">ECNetCfg 类描述一个EtherCAT主站对应的网络配置文件。当有多个主站时，每个主站可对应 一份网络配置文件</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:236</div></div>
+<div class="ttc" id="aclassECMaster_html_aa386a5fc100344dc9f520c0617e7bbdd"><div class="ttname"><a href="../../d5/d33/classECMaster.html#aa386a5fc100344dc9f520c0617e7bbdd">ECMaster::loadCfg</a></div><div class="ttdeci">virtual bool loadCfg(QString a_CfgFileName, uint8_t a_devInd)</div><div class="ttdoc">loadCfg 从文件加载配置</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:18</div></div>
+<div class="ttc" id="aclassECMaster_html_a1949fae28b068447397c9cccd4c18189"><div class="ttname"><a href="../../d5/d33/classECMaster.html#a1949fae28b068447397c9cccd4c18189">ECMaster::readPdo</a></div><div class="ttdeci">virtual QVariant readPdo(uint8_t a_masterId, uint8_t a_devInd, uint16_t a_objInd, uint16_t a_objSubInd)</div><div class="ttdoc">readPdo 根据主站序号、从站序号、Index和Subindex获取PDO数据数值</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:59</div></div>
+<div class="ttc" id="aclassECMaster_html_abe7628660283e20aabbe57a94d5911b8"><div class="ttname"><a href="../../d5/d33/classECMaster.html#abe7628660283e20aabbe57a94d5911b8">ECMaster::aftLoop</a></div><div class="ttdeci">virtual bool aftLoop()</div><div class="ttdoc">aftLoop后置轮询</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:43</div></div>
+<div class="ttc" id="aclassECMaster_html_a3b1060c4a513333f9c1076dff359b4ed"><div class="ttname"><a href="../../d5/d33/classECMaster.html#a3b1060c4a513333f9c1076dff359b4ed">ECMaster::ready</a></div><div class="ttdeci">virtual bool ready()</div><div class="ttdoc">ready主站就绪，已可以输入PDO通讯数据</div><div class="ttdef"><b>Definition:</b> ecmaster.cpp:54</div></div>
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

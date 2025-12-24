@@ -1,0 +1,49 @@
+\hypertarget{usbcandevs_8h}{}\doxysection{devices/usbcandevs.h 文件参考}
+\label{usbcandevs_8h}\index{devices/usbcandevs.h@{devices/usbcandevs.h}}
+{\ttfamily \#include $<$Q\+Object$>$}\newline
+{\ttfamily \#include \char`\"{}controlcan.\+h\char`\"{}}\newline
+{\ttfamily \#include $<$Q\+Can\+Bus\+Frame$>$}\newline
+{\ttfamily \#include $<$Q\+Vector$>$}\newline
+usbcandevs.\+h 的引用(Include)关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{d1/da5/usbcandevs_8h__incl}
+\end{center}
+\end{figure}
+此图展示该文件直接或间接的被哪些文件引用了\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=344pt]{da/d22/usbcandevs_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classUsbCanDevs}{Usb\+Can\+Devs}}
+\begin{DoxyCompactList}\small\item\em Usb\+Can\+Devs类实现\+S\+B转\+C\+A\+N设备上所挂载设备的接口，包括颈部电机、腿部加速度计 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevsInput}{Usb\+Can\+Devs\+::\+Usb\+Can\+Devs\+Input}}
+\begin{DoxyCompactList}\small\item\em Usb\+Can\+Devs\+Input结构体表示该模块的输出信息，下标表示颈部关节编号.~\newline
+关节编号详见platform\+Define.\+h \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevOutput}{Usb\+Can\+Devs\+::\+Usb\+Can\+Dev\+Output}}
+\begin{DoxyCompactList}\small\item\em Usb\+Can\+Dev\+Output结构体表示该模块的输出信息，下标表示颈部关节编号.~\newline
+关节编号详见platform\+Define.\+h \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevConfig}{Usb\+Can\+Devs\+::\+Usb\+Can\+Dev\+Config}}
+\begin{DoxyCompactList}\small\item\em Usb\+Can\+Dev\+Config结构体表示该模块的配置信息 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{宏定义}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{usbcandevs_8h_a8acf42f7f75a62a04d1432c6a336c3da}{M\+A\+X\+\_\+\+C\+A\+N\+R\+X\+B\+U\+F\+\_\+\+S\+I\+ZE}}~(512)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{宏定义说明}
+\mbox{\Hypertarget{usbcandevs_8h_a8acf42f7f75a62a04d1432c6a336c3da}\label{usbcandevs_8h_a8acf42f7f75a62a04d1432c6a336c3da}} 
+\index{usbcandevs.h@{usbcandevs.h}!MAX\_CANRXBUF\_SIZE@{MAX\_CANRXBUF\_SIZE}}
+\index{MAX\_CANRXBUF\_SIZE@{MAX\_CANRXBUF\_SIZE}!usbcandevs.h@{usbcandevs.h}}
+\doxysubsubsection{\texorpdfstring{MAX\_CANRXBUF\_SIZE}{MAX\_CANRXBUF\_SIZE}}
+{\footnotesize\ttfamily \#define M\+A\+X\+\_\+\+C\+A\+N\+R\+X\+B\+U\+F\+\_\+\+S\+I\+ZE~(512)}
+

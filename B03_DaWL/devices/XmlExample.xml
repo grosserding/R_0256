@@ -1,0 +1,1008 @@
+<?xml version="1.0" ?>
+<EtherCATInfoList>
+  <EtherCATInfo>
+    <!-- Slave 0 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>SubIndex 001</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 1 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 2 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 3 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 4 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 5 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 6 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 7 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>SubIndex 001</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 8 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>SubIndex 001</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 9 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 10 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 11 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 12 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 13 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Physical outputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+  <EtherCATInfo>
+    <!-- Slave 14 -->
+    <Vendor>
+      <Id>154</Id>
+    </Vendor>
+    <Descriptions>
+      <Devices>
+        <Device>
+          <Type ProductCode="#x00030924" RevisionNo="#x00010420"></Type>
+          <Sm Enable="1" StartAddress="#x1800" ControlByte="#x26" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1900" ControlByte="#x22" DefaultSize="140" />
+          <Sm Enable="1" StartAddress="#x1100" ControlByte="#x64" DefaultSize="32" />
+          <Sm Enable="1" StartAddress="#x1180" ControlByte="#x20" DefaultSize="32" />
+          <RxPdo Sm="2" Fixed="1" Mandatory="1">
+            <Index>#x1600</Index>
+            <Name>RPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x607a</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Target position</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fe</Index>
+              <SubIndex>1</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>SubIndex 001</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6040</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Controlword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </RxPdo>
+          <TxPdo Sm="3" Fixed="1" Mandatory="1">
+            <Index>#x1a00</Index>
+            <Name>TPDO1 Mapping</Name>
+            <Entry>
+              <Index>#x6064</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Position actual value</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x60fd</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>32</BitLen>
+              <Name>Digital inputs</Name>
+              <DataType>UINT32</DataType>
+            </Entry>
+            <Entry>
+              <Index>#x6041</Index>
+              <SubIndex>0</SubIndex>
+              <BitLen>16</BitLen>
+              <Name>Statusword</Name>
+              <DataType>UINT16</DataType>
+            </Entry>
+          </TxPdo>
+        </Device>
+      </Devices>
+    </Descriptions>
+  </EtherCATInfo>
+</EtherCATInfoList>

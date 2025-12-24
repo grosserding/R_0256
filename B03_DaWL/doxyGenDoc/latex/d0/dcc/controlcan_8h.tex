@@ -1,0 +1,553 @@
+\hypertarget{controlcan_8h}{}\doxysection{third\+Party/controlcan.h 文件参考}
+\label{controlcan_8h}\index{thirdParty/controlcan.h@{thirdParty/controlcan.h}}
+此图展示该文件直接或间接的被哪些文件引用了\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=344pt]{db/dd2/controlcan_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{struct__VCI__BOARD__INFO}{\+\_\+\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}}
+\item 
+struct \mbox{\hyperlink{struct__VCI__CAN__OBJ}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}}
+\item 
+struct \mbox{\hyperlink{struct__VCI__CAN__STATUS}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}}
+\item 
+struct \mbox{\hyperlink{struct__ERR__INFO}{\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}}
+\item 
+struct \mbox{\hyperlink{struct__INIT__CONFIG}{\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}}
+\end{DoxyCompactItemize}
+\doxysubsection*{宏定义}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a8455d51b86d85468ad1617f8da2ccc54}{V\+C\+I\+\_\+\+P\+C\+I5121}}~1
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a04997c31278b249cb7e34bd5c4ab3532}{V\+C\+I\+\_\+\+P\+C\+I9810}}~2
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a67b09c367e2932828a2538138c2d6013}{V\+C\+I\+\_\+\+U\+S\+B\+C\+A\+N1}}~3
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_ac131c0f24b6ffb294a914a2be3021933}{V\+C\+I\+\_\+\+U\+S\+B\+C\+A\+N2}}~4
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a0b3010996f585d4e71bfbc7f402a28aa}{V\+C\+I\+\_\+\+P\+C\+I9820}}~5
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a61155f2fb34f73de133aa94ae1dff599}{V\+C\+I\+\_\+\+C\+A\+N232}}~6
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a7507529370399d55aeb916c93f6c7c6e}{V\+C\+I\+\_\+\+P\+C\+I5110}}~7
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_acba82e3fcbdefa8ba33b7fb082cf661a}{V\+C\+I\+\_\+\+C\+A\+N\+Lite}}~8
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_ae14ecfd078cef21dcff23fac2adea883}{V\+C\+I\+\_\+\+I\+S\+A9620}}~9
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a60167dc289970e0a45d4fa12a80743ce}{V\+C\+I\+\_\+\+I\+S\+A5420}}~10
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a96d40de9ea57d6a8755654d829c13167}{E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+O\+V\+E\+R\+F\+L\+OW}}~0x0001
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_ac399bcea13103e0c8ddca869364fa0a1}{E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+E\+R\+R\+A\+L\+A\+RM}}~0x0002
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_ab5338e8125403d8afba124a82ad05033}{E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+P\+A\+S\+S\+I\+VE}}~0x0004
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_ad43a6aadfe92f0e89b89417ccd02eece}{E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+L\+O\+SE}}~0x0008
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a440dd9e4bd59aa6492f391cf2e54e9cb}{E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+B\+U\+S\+E\+RR}}~0x0010
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a298696a46039a86c645512b333ce0207}{E\+R\+R\+\_\+\+D\+E\+V\+I\+C\+E\+O\+P\+E\+N\+ED}}~0x0100
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a095c1049e96bab986fce7c216b4eb991}{E\+R\+R\+\_\+\+D\+E\+V\+I\+C\+E\+O\+P\+EN}}~0x0200
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_af6da5e5ff9df06fddec068766f9d21d3}{E\+R\+R\+\_\+\+D\+E\+V\+I\+C\+E\+N\+O\+T\+O\+P\+EN}}~0x0400
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_abb3df667f9d9dc43b26e29ce4c24f92f}{E\+R\+R\+\_\+\+B\+U\+F\+F\+E\+R\+O\+V\+E\+R\+F\+L\+OW}}~0x0800
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a35d3c668af4f4c4222a89bdc724a4d3c}{E\+R\+R\+\_\+\+D\+E\+V\+I\+C\+E\+N\+O\+T\+E\+X\+I\+ST}}~0x1000
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a434646138b406a076f0803402971857a}{E\+R\+R\+\_\+\+L\+O\+A\+D\+K\+E\+R\+N\+E\+L\+D\+LL}}~0x2000
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a8a7712decf2ec4d71c6b2bd64739bb45}{E\+R\+R\+\_\+\+C\+M\+D\+F\+A\+I\+L\+ED}}~0x4000
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_ab7c207f1344173e4672712d98d8de787}{E\+R\+R\+\_\+\+B\+U\+F\+F\+E\+R\+C\+R\+E\+A\+TE}}~0x8000
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a2403320c41f08e7567cb169de5db66b3}{S\+T\+A\+T\+U\+S\+\_\+\+OK}}~1
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a23205a6a97096d57a247794f5e250963}{S\+T\+A\+T\+U\+S\+\_\+\+E\+RR}}~0
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_aea50feaf24fd53b7ffab0e9b62ff30a6}{U\+S\+H\+O\+RT}}~unsigned short int
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_aec93e83855ac17c3c25c55c37ca186dd}{B\+Y\+TE}}~unsigned char
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a35cd67ba7bb0db8105eb6267467535d7}{C\+H\+AR}}~char
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a9a1dc6d243c6f75bb42f87e3f69649e4}{U\+C\+H\+AR}}~unsigned char
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}{U\+I\+NT}}~unsigned int
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}~unsigned int
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a03f3290757a46f2993802ffc9750d347}{P\+V\+O\+ID}}~void$\ast$
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}{U\+L\+O\+NG}}~unsigned int
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_afeeffe52c8fd59db7c61cf8b02042dbf}{I\+NT}}~int
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a69afa2e50b905f4eab1f2df8a3fd9f23}{U\+I\+N\+T32}}~\mbox{\hyperlink{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}{U\+I\+NT}}
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_a085f5f68a0ee4ab24d9f3954a78e8063}{L\+P\+V\+O\+ID}}~void$\ast$
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_ae4cc35dcc70810fa972cc8a5185a28fa}{B\+O\+OL}}~\mbox{\hyperlink{controlcan_8h_aec93e83855ac17c3c25c55c37ca186dd}{B\+Y\+TE}}
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_aa8cecfc5c5c054d2875c03e77b7be15d}{T\+R\+UE}}~1
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_aa93f0eb578d23995850d61f7d61c55c1}{F\+A\+L\+SE}}~0
+\item 
+\#define \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}}
+\end{DoxyCompactItemize}
+\doxysubsection*{类型定义}
+\begin{DoxyCompactItemize}
+\item 
+typedef struct \mbox{\hyperlink{struct__VCI__BOARD__INFO}{\+\_\+\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}} \mbox{\hyperlink{controlcan_8h_a358187e0e55245d62b61c06d792d4525}{V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}}
+\item 
+typedef struct \mbox{\hyperlink{struct__VCI__BOARD__INFO}{\+\_\+\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}} $\ast$ \mbox{\hyperlink{controlcan_8h_aa3bda8f1cb2aaf82099e7e31b46e47c1}{P\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}}
+\item 
+typedef struct \mbox{\hyperlink{struct__VCI__CAN__OBJ}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}} \mbox{\hyperlink{controlcan_8h_ac5c59135cf3e0242acc1af79251a28c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}}
+\item 
+typedef struct \mbox{\hyperlink{struct__VCI__CAN__OBJ}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}} $\ast$ \mbox{\hyperlink{controlcan_8h_acf9321870c319d1dbc22a26e506cb43d}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}}
+\item 
+typedef struct \mbox{\hyperlink{struct__VCI__CAN__STATUS}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}} \mbox{\hyperlink{controlcan_8h_a43dd1cce2d5c2d7b40dff13756f475c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}}
+\item 
+typedef struct \mbox{\hyperlink{struct__VCI__CAN__STATUS}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}} $\ast$ \mbox{\hyperlink{controlcan_8h_aa37a955306704ac5911b65e3ec30b17c}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}}
+\item 
+typedef struct \mbox{\hyperlink{struct__ERR__INFO}{\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}} \mbox{\hyperlink{controlcan_8h_a44b647b510593fff467f38168ffc35ab}{V\+C\+I\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}}
+\item 
+typedef struct \mbox{\hyperlink{struct__ERR__INFO}{\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}} $\ast$ \mbox{\hyperlink{controlcan_8h_a881aa3c94e8fb5d0cf0a5c6856354fce}{P\+V\+C\+I\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}}
+\item 
+typedef struct \mbox{\hyperlink{struct__INIT__CONFIG}{\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}} \mbox{\hyperlink{controlcan_8h_a0c967890650a96273af61cba97b3b10f}{V\+C\+I\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}}
+\item 
+typedef struct \mbox{\hyperlink{struct__INIT__CONFIG}{\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}} $\ast$ \mbox{\hyperlink{controlcan_8h_a0f5cf38068dc009682c11f4bc570f6be}{P\+V\+C\+I\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}}
+\end{DoxyCompactItemize}
+\doxysubsection*{函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_af4bde9fda8155f97c8d0f093636527a6}{V\+C\+I\+\_\+\+Open\+Device}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Reserved)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_a8aca74bba10a4055de957082f2ca171f}{V\+C\+I\+\_\+\+Close\+Device}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_ad91cf87389e82e1efe0907e001e5cda7}{V\+C\+I\+\_\+\+Init\+C\+AN}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind, \mbox{\hyperlink{controlcan_8h_a0f5cf38068dc009682c11f4bc570f6be}{P\+V\+C\+I\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}} p\+Init\+Config)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_af1a386fbb83d81736a20d28b434c61f9}{V\+C\+I\+\_\+\+Read\+Board\+Info}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa3bda8f1cb2aaf82099e7e31b46e47c1}{P\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}} p\+Info)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_a15f7caddbe97170d4e9bd7f1d69d3833}{V\+C\+I\+\_\+\+Read\+Err\+Info}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind, \mbox{\hyperlink{controlcan_8h_a881aa3c94e8fb5d0cf0a5c6856354fce}{P\+V\+C\+I\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}} p\+Err\+Info)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_acfaa14909e7b0a2f8cd8073b1b7157c1}{V\+C\+I\+\_\+\+Read\+C\+A\+N\+Status}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind, \mbox{\hyperlink{controlcan_8h_aa37a955306704ac5911b65e3ec30b17c}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}} p\+C\+A\+N\+Status)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_aeb45f69d737ae6f61434d9e0ff6f8388}{V\+C\+I\+\_\+\+Get\+Reference}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Ref\+Type, \mbox{\hyperlink{controlcan_8h_a03f3290757a46f2993802ffc9750d347}{P\+V\+O\+ID}} p\+Data)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_ad1db0d6ed2e2b5d7725c58521836f31b}{V\+C\+I\+\_\+\+Set\+Reference}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Ref\+Type, \mbox{\hyperlink{controlcan_8h_a03f3290757a46f2993802ffc9750d347}{P\+V\+O\+ID}} p\+Data)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}{U\+L\+O\+NG}} \mbox{\hyperlink{controlcan_8h_a56893a95c51200dac30461497269ed44}{V\+C\+I\+\_\+\+Get\+Receive\+Num}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_ad0e5c2034370ff522637cb01d602df5e}{V\+C\+I\+\_\+\+Clear\+Buffer}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_a9c362392aa6f52527fdc9bf63189aae5}{V\+C\+I\+\_\+\+Start\+C\+AN}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} \mbox{\hyperlink{controlcan_8h_a10cd39fc2e17d67eaa8578969447828b}{V\+C\+I\+\_\+\+Reset\+C\+AN}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}{U\+L\+O\+NG}} \mbox{\hyperlink{controlcan_8h_a1d621fa26531c9f54b5d35d3b76b17c7}{V\+C\+I\+\_\+\+Transmit}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind, \mbox{\hyperlink{controlcan_8h_acf9321870c319d1dbc22a26e506cb43d}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}} p\+Send, \mbox{\hyperlink{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}{U\+I\+NT}} Len)
+\item 
+\mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}{U\+L\+O\+NG}} \mbox{\hyperlink{controlcan_8h_a50b56efedb960d1353e7f619dea8328f}{V\+C\+I\+\_\+\+Receive}} (\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Type, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} Device\+Ind, \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} C\+A\+N\+Ind, \mbox{\hyperlink{controlcan_8h_acf9321870c319d1dbc22a26e506cb43d}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}} p\+Receive, \mbox{\hyperlink{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}{U\+I\+NT}} Len, \mbox{\hyperlink{controlcan_8h_afeeffe52c8fd59db7c61cf8b02042dbf}{I\+NT}} Wait\+Time)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{宏定义说明}
+\mbox{\Hypertarget{controlcan_8h_ae4cc35dcc70810fa972cc8a5185a28fa}\label{controlcan_8h_ae4cc35dcc70810fa972cc8a5185a28fa}} 
+\index{controlcan.h@{controlcan.h}!BOOL@{BOOL}}
+\index{BOOL@{BOOL}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{BOOL}{BOOL}}
+{\footnotesize\ttfamily \#define B\+O\+OL~\mbox{\hyperlink{controlcan_8h_aec93e83855ac17c3c25c55c37ca186dd}{B\+Y\+TE}}}
+
+\mbox{\Hypertarget{controlcan_8h_aec93e83855ac17c3c25c55c37ca186dd}\label{controlcan_8h_aec93e83855ac17c3c25c55c37ca186dd}} 
+\index{controlcan.h@{controlcan.h}!BYTE@{BYTE}}
+\index{BYTE@{BYTE}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{BYTE}{BYTE}}
+{\footnotesize\ttfamily \#define B\+Y\+TE~unsigned char}
+
+\mbox{\Hypertarget{controlcan_8h_a35cd67ba7bb0db8105eb6267467535d7}\label{controlcan_8h_a35cd67ba7bb0db8105eb6267467535d7}} 
+\index{controlcan.h@{controlcan.h}!CHAR@{CHAR}}
+\index{CHAR@{CHAR}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{CHAR}{CHAR}}
+{\footnotesize\ttfamily \#define C\+H\+AR~char}
+
+\mbox{\Hypertarget{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}\label{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}} 
+\index{controlcan.h@{controlcan.h}!DWORD@{DWORD}}
+\index{DWORD@{DWORD}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{DWORD}{DWORD}}
+{\footnotesize\ttfamily \#define D\+W\+O\+RD~unsigned int}
+
+\mbox{\Hypertarget{controlcan_8h_ab7c207f1344173e4672712d98d8de787}\label{controlcan_8h_ab7c207f1344173e4672712d98d8de787}} 
+\index{controlcan.h@{controlcan.h}!ERR\_BUFFERCREATE@{ERR\_BUFFERCREATE}}
+\index{ERR\_BUFFERCREATE@{ERR\_BUFFERCREATE}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_BUFFERCREATE}{ERR\_BUFFERCREATE}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+B\+U\+F\+F\+E\+R\+C\+R\+E\+A\+TE~0x8000}
+
+\mbox{\Hypertarget{controlcan_8h_abb3df667f9d9dc43b26e29ce4c24f92f}\label{controlcan_8h_abb3df667f9d9dc43b26e29ce4c24f92f}} 
+\index{controlcan.h@{controlcan.h}!ERR\_BUFFEROVERFLOW@{ERR\_BUFFEROVERFLOW}}
+\index{ERR\_BUFFEROVERFLOW@{ERR\_BUFFEROVERFLOW}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_BUFFEROVERFLOW}{ERR\_BUFFEROVERFLOW}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+B\+U\+F\+F\+E\+R\+O\+V\+E\+R\+F\+L\+OW~0x0800}
+
+\mbox{\Hypertarget{controlcan_8h_a440dd9e4bd59aa6492f391cf2e54e9cb}\label{controlcan_8h_a440dd9e4bd59aa6492f391cf2e54e9cb}} 
+\index{controlcan.h@{controlcan.h}!ERR\_CAN\_BUSERR@{ERR\_CAN\_BUSERR}}
+\index{ERR\_CAN\_BUSERR@{ERR\_CAN\_BUSERR}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_CAN\_BUSERR}{ERR\_CAN\_BUSERR}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+B\+U\+S\+E\+RR~0x0010}
+
+\mbox{\Hypertarget{controlcan_8h_ac399bcea13103e0c8ddca869364fa0a1}\label{controlcan_8h_ac399bcea13103e0c8ddca869364fa0a1}} 
+\index{controlcan.h@{controlcan.h}!ERR\_CAN\_ERRALARM@{ERR\_CAN\_ERRALARM}}
+\index{ERR\_CAN\_ERRALARM@{ERR\_CAN\_ERRALARM}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_CAN\_ERRALARM}{ERR\_CAN\_ERRALARM}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+E\+R\+R\+A\+L\+A\+RM~0x0002}
+
+\mbox{\Hypertarget{controlcan_8h_ad43a6aadfe92f0e89b89417ccd02eece}\label{controlcan_8h_ad43a6aadfe92f0e89b89417ccd02eece}} 
+\index{controlcan.h@{controlcan.h}!ERR\_CAN\_LOSE@{ERR\_CAN\_LOSE}}
+\index{ERR\_CAN\_LOSE@{ERR\_CAN\_LOSE}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_CAN\_LOSE}{ERR\_CAN\_LOSE}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+L\+O\+SE~0x0008}
+
+\mbox{\Hypertarget{controlcan_8h_a96d40de9ea57d6a8755654d829c13167}\label{controlcan_8h_a96d40de9ea57d6a8755654d829c13167}} 
+\index{controlcan.h@{controlcan.h}!ERR\_CAN\_OVERFLOW@{ERR\_CAN\_OVERFLOW}}
+\index{ERR\_CAN\_OVERFLOW@{ERR\_CAN\_OVERFLOW}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_CAN\_OVERFLOW}{ERR\_CAN\_OVERFLOW}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+O\+V\+E\+R\+F\+L\+OW~0x0001}
+
+\mbox{\Hypertarget{controlcan_8h_ab5338e8125403d8afba124a82ad05033}\label{controlcan_8h_ab5338e8125403d8afba124a82ad05033}} 
+\index{controlcan.h@{controlcan.h}!ERR\_CAN\_PASSIVE@{ERR\_CAN\_PASSIVE}}
+\index{ERR\_CAN\_PASSIVE@{ERR\_CAN\_PASSIVE}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_CAN\_PASSIVE}{ERR\_CAN\_PASSIVE}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+C\+A\+N\+\_\+\+P\+A\+S\+S\+I\+VE~0x0004}
+
+\mbox{\Hypertarget{controlcan_8h_a8a7712decf2ec4d71c6b2bd64739bb45}\label{controlcan_8h_a8a7712decf2ec4d71c6b2bd64739bb45}} 
+\index{controlcan.h@{controlcan.h}!ERR\_CMDFAILED@{ERR\_CMDFAILED}}
+\index{ERR\_CMDFAILED@{ERR\_CMDFAILED}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_CMDFAILED}{ERR\_CMDFAILED}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+C\+M\+D\+F\+A\+I\+L\+ED~0x4000}
+
+\mbox{\Hypertarget{controlcan_8h_a35d3c668af4f4c4222a89bdc724a4d3c}\label{controlcan_8h_a35d3c668af4f4c4222a89bdc724a4d3c}} 
+\index{controlcan.h@{controlcan.h}!ERR\_DEVICENOTEXIST@{ERR\_DEVICENOTEXIST}}
+\index{ERR\_DEVICENOTEXIST@{ERR\_DEVICENOTEXIST}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_DEVICENOTEXIST}{ERR\_DEVICENOTEXIST}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+D\+E\+V\+I\+C\+E\+N\+O\+T\+E\+X\+I\+ST~0x1000}
+
+\mbox{\Hypertarget{controlcan_8h_af6da5e5ff9df06fddec068766f9d21d3}\label{controlcan_8h_af6da5e5ff9df06fddec068766f9d21d3}} 
+\index{controlcan.h@{controlcan.h}!ERR\_DEVICENOTOPEN@{ERR\_DEVICENOTOPEN}}
+\index{ERR\_DEVICENOTOPEN@{ERR\_DEVICENOTOPEN}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_DEVICENOTOPEN}{ERR\_DEVICENOTOPEN}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+D\+E\+V\+I\+C\+E\+N\+O\+T\+O\+P\+EN~0x0400}
+
+\mbox{\Hypertarget{controlcan_8h_a095c1049e96bab986fce7c216b4eb991}\label{controlcan_8h_a095c1049e96bab986fce7c216b4eb991}} 
+\index{controlcan.h@{controlcan.h}!ERR\_DEVICEOPEN@{ERR\_DEVICEOPEN}}
+\index{ERR\_DEVICEOPEN@{ERR\_DEVICEOPEN}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_DEVICEOPEN}{ERR\_DEVICEOPEN}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+D\+E\+V\+I\+C\+E\+O\+P\+EN~0x0200}
+
+\mbox{\Hypertarget{controlcan_8h_a298696a46039a86c645512b333ce0207}\label{controlcan_8h_a298696a46039a86c645512b333ce0207}} 
+\index{controlcan.h@{controlcan.h}!ERR\_DEVICEOPENED@{ERR\_DEVICEOPENED}}
+\index{ERR\_DEVICEOPENED@{ERR\_DEVICEOPENED}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_DEVICEOPENED}{ERR\_DEVICEOPENED}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+D\+E\+V\+I\+C\+E\+O\+P\+E\+N\+ED~0x0100}
+
+\mbox{\Hypertarget{controlcan_8h_a434646138b406a076f0803402971857a}\label{controlcan_8h_a434646138b406a076f0803402971857a}} 
+\index{controlcan.h@{controlcan.h}!ERR\_LOADKERNELDLL@{ERR\_LOADKERNELDLL}}
+\index{ERR\_LOADKERNELDLL@{ERR\_LOADKERNELDLL}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ERR\_LOADKERNELDLL}{ERR\_LOADKERNELDLL}}
+{\footnotesize\ttfamily \#define E\+R\+R\+\_\+\+L\+O\+A\+D\+K\+E\+R\+N\+E\+L\+D\+LL~0x2000}
+
+\mbox{\Hypertarget{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}\label{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}} 
+\index{controlcan.h@{controlcan.h}!EXTERN\_C@{EXTERN\_C}}
+\index{EXTERN\_C@{EXTERN\_C}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{EXTERN\_C}{EXTERN\_C}}
+{\footnotesize\ttfamily \#define E\+X\+T\+E\+R\+N\+\_\+C}
+
+\mbox{\Hypertarget{controlcan_8h_aa93f0eb578d23995850d61f7d61c55c1}\label{controlcan_8h_aa93f0eb578d23995850d61f7d61c55c1}} 
+\index{controlcan.h@{controlcan.h}!FALSE@{FALSE}}
+\index{FALSE@{FALSE}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{FALSE}{FALSE}}
+{\footnotesize\ttfamily \#define F\+A\+L\+SE~0}
+
+\mbox{\Hypertarget{controlcan_8h_afeeffe52c8fd59db7c61cf8b02042dbf}\label{controlcan_8h_afeeffe52c8fd59db7c61cf8b02042dbf}} 
+\index{controlcan.h@{controlcan.h}!INT@{INT}}
+\index{INT@{INT}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{INT}{INT}}
+{\footnotesize\ttfamily \#define I\+NT~int}
+
+\mbox{\Hypertarget{controlcan_8h_a085f5f68a0ee4ab24d9f3954a78e8063}\label{controlcan_8h_a085f5f68a0ee4ab24d9f3954a78e8063}} 
+\index{controlcan.h@{controlcan.h}!LPVOID@{LPVOID}}
+\index{LPVOID@{LPVOID}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{LPVOID}{LPVOID}}
+{\footnotesize\ttfamily \#define L\+P\+V\+O\+ID~void$\ast$}
+
+\mbox{\Hypertarget{controlcan_8h_a03f3290757a46f2993802ffc9750d347}\label{controlcan_8h_a03f3290757a46f2993802ffc9750d347}} 
+\index{controlcan.h@{controlcan.h}!PVOID@{PVOID}}
+\index{PVOID@{PVOID}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{PVOID}{PVOID}}
+{\footnotesize\ttfamily \#define P\+V\+O\+ID~void$\ast$}
+
+\mbox{\Hypertarget{controlcan_8h_a23205a6a97096d57a247794f5e250963}\label{controlcan_8h_a23205a6a97096d57a247794f5e250963}} 
+\index{controlcan.h@{controlcan.h}!STATUS\_ERR@{STATUS\_ERR}}
+\index{STATUS\_ERR@{STATUS\_ERR}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{STATUS\_ERR}{STATUS\_ERR}}
+{\footnotesize\ttfamily \#define S\+T\+A\+T\+U\+S\+\_\+\+E\+RR~0}
+
+\mbox{\Hypertarget{controlcan_8h_a2403320c41f08e7567cb169de5db66b3}\label{controlcan_8h_a2403320c41f08e7567cb169de5db66b3}} 
+\index{controlcan.h@{controlcan.h}!STATUS\_OK@{STATUS\_OK}}
+\index{STATUS\_OK@{STATUS\_OK}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{STATUS\_OK}{STATUS\_OK}}
+{\footnotesize\ttfamily \#define S\+T\+A\+T\+U\+S\+\_\+\+OK~1}
+
+\mbox{\Hypertarget{controlcan_8h_aa8cecfc5c5c054d2875c03e77b7be15d}\label{controlcan_8h_aa8cecfc5c5c054d2875c03e77b7be15d}} 
+\index{controlcan.h@{controlcan.h}!TRUE@{TRUE}}
+\index{TRUE@{TRUE}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{TRUE}{TRUE}}
+{\footnotesize\ttfamily \#define T\+R\+UE~1}
+
+\mbox{\Hypertarget{controlcan_8h_a9a1dc6d243c6f75bb42f87e3f69649e4}\label{controlcan_8h_a9a1dc6d243c6f75bb42f87e3f69649e4}} 
+\index{controlcan.h@{controlcan.h}!UCHAR@{UCHAR}}
+\index{UCHAR@{UCHAR}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{UCHAR}{UCHAR}}
+{\footnotesize\ttfamily \#define U\+C\+H\+AR~unsigned char}
+
+\mbox{\Hypertarget{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}\label{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}} 
+\index{controlcan.h@{controlcan.h}!UINT@{UINT}}
+\index{UINT@{UINT}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{UINT}{UINT}}
+{\footnotesize\ttfamily \#define U\+I\+NT~unsigned int}
+
+\mbox{\Hypertarget{controlcan_8h_a69afa2e50b905f4eab1f2df8a3fd9f23}\label{controlcan_8h_a69afa2e50b905f4eab1f2df8a3fd9f23}} 
+\index{controlcan.h@{controlcan.h}!UINT32@{UINT32}}
+\index{UINT32@{UINT32}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{UINT32}{UINT32}}
+{\footnotesize\ttfamily \#define U\+I\+N\+T32~\mbox{\hyperlink{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}{U\+I\+NT}}}
+
+\mbox{\Hypertarget{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}\label{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}} 
+\index{controlcan.h@{controlcan.h}!ULONG@{ULONG}}
+\index{ULONG@{ULONG}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{ULONG}{ULONG}}
+{\footnotesize\ttfamily \#define U\+L\+O\+NG~unsigned int}
+
+\mbox{\Hypertarget{controlcan_8h_aea50feaf24fd53b7ffab0e9b62ff30a6}\label{controlcan_8h_aea50feaf24fd53b7ffab0e9b62ff30a6}} 
+\index{controlcan.h@{controlcan.h}!USHORT@{USHORT}}
+\index{USHORT@{USHORT}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{USHORT}{USHORT}}
+{\footnotesize\ttfamily \#define U\+S\+H\+O\+RT~unsigned short int}
+
+\mbox{\Hypertarget{controlcan_8h_a61155f2fb34f73de133aa94ae1dff599}\label{controlcan_8h_a61155f2fb34f73de133aa94ae1dff599}} 
+\index{controlcan.h@{controlcan.h}!VCI\_CAN232@{VCI\_CAN232}}
+\index{VCI\_CAN232@{VCI\_CAN232}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_CAN232}{VCI\_CAN232}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+C\+A\+N232~6}
+
+\mbox{\Hypertarget{controlcan_8h_acba82e3fcbdefa8ba33b7fb082cf661a}\label{controlcan_8h_acba82e3fcbdefa8ba33b7fb082cf661a}} 
+\index{controlcan.h@{controlcan.h}!VCI\_CANLite@{VCI\_CANLite}}
+\index{VCI\_CANLite@{VCI\_CANLite}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_CANLite}{VCI\_CANLite}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+C\+A\+N\+Lite~8}
+
+\mbox{\Hypertarget{controlcan_8h_a60167dc289970e0a45d4fa12a80743ce}\label{controlcan_8h_a60167dc289970e0a45d4fa12a80743ce}} 
+\index{controlcan.h@{controlcan.h}!VCI\_ISA5420@{VCI\_ISA5420}}
+\index{VCI\_ISA5420@{VCI\_ISA5420}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_ISA5420}{VCI\_ISA5420}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+I\+S\+A5420~10}
+
+\mbox{\Hypertarget{controlcan_8h_ae14ecfd078cef21dcff23fac2adea883}\label{controlcan_8h_ae14ecfd078cef21dcff23fac2adea883}} 
+\index{controlcan.h@{controlcan.h}!VCI\_ISA9620@{VCI\_ISA9620}}
+\index{VCI\_ISA9620@{VCI\_ISA9620}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_ISA9620}{VCI\_ISA9620}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+I\+S\+A9620~9}
+
+\mbox{\Hypertarget{controlcan_8h_a7507529370399d55aeb916c93f6c7c6e}\label{controlcan_8h_a7507529370399d55aeb916c93f6c7c6e}} 
+\index{controlcan.h@{controlcan.h}!VCI\_PCI5110@{VCI\_PCI5110}}
+\index{VCI\_PCI5110@{VCI\_PCI5110}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_PCI5110}{VCI\_PCI5110}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+P\+C\+I5110~7}
+
+\mbox{\Hypertarget{controlcan_8h_a8455d51b86d85468ad1617f8da2ccc54}\label{controlcan_8h_a8455d51b86d85468ad1617f8da2ccc54}} 
+\index{controlcan.h@{controlcan.h}!VCI\_PCI5121@{VCI\_PCI5121}}
+\index{VCI\_PCI5121@{VCI\_PCI5121}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_PCI5121}{VCI\_PCI5121}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+P\+C\+I5121~1}
+
+\mbox{\Hypertarget{controlcan_8h_a04997c31278b249cb7e34bd5c4ab3532}\label{controlcan_8h_a04997c31278b249cb7e34bd5c4ab3532}} 
+\index{controlcan.h@{controlcan.h}!VCI\_PCI9810@{VCI\_PCI9810}}
+\index{VCI\_PCI9810@{VCI\_PCI9810}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_PCI9810}{VCI\_PCI9810}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+P\+C\+I9810~2}
+
+\mbox{\Hypertarget{controlcan_8h_a0b3010996f585d4e71bfbc7f402a28aa}\label{controlcan_8h_a0b3010996f585d4e71bfbc7f402a28aa}} 
+\index{controlcan.h@{controlcan.h}!VCI\_PCI9820@{VCI\_PCI9820}}
+\index{VCI\_PCI9820@{VCI\_PCI9820}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_PCI9820}{VCI\_PCI9820}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+P\+C\+I9820~5}
+
+\mbox{\Hypertarget{controlcan_8h_a67b09c367e2932828a2538138c2d6013}\label{controlcan_8h_a67b09c367e2932828a2538138c2d6013}} 
+\index{controlcan.h@{controlcan.h}!VCI\_USBCAN1@{VCI\_USBCAN1}}
+\index{VCI\_USBCAN1@{VCI\_USBCAN1}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_USBCAN1}{VCI\_USBCAN1}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+U\+S\+B\+C\+A\+N1~3}
+
+\mbox{\Hypertarget{controlcan_8h_ac131c0f24b6ffb294a914a2be3021933}\label{controlcan_8h_ac131c0f24b6ffb294a914a2be3021933}} 
+\index{controlcan.h@{controlcan.h}!VCI\_USBCAN2@{VCI\_USBCAN2}}
+\index{VCI\_USBCAN2@{VCI\_USBCAN2}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_USBCAN2}{VCI\_USBCAN2}}
+{\footnotesize\ttfamily \#define V\+C\+I\+\_\+\+U\+S\+B\+C\+A\+N2~4}
+
+
+
+\doxysubsection{类型定义说明}
+\mbox{\Hypertarget{controlcan_8h_aa3bda8f1cb2aaf82099e7e31b46e47c1}\label{controlcan_8h_aa3bda8f1cb2aaf82099e7e31b46e47c1}} 
+\index{controlcan.h@{controlcan.h}!PVCI\_BOARD\_INFO@{PVCI\_BOARD\_INFO}}
+\index{PVCI\_BOARD\_INFO@{PVCI\_BOARD\_INFO}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{PVCI\_BOARD\_INFO}{PVCI\_BOARD\_INFO}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__VCI__BOARD__INFO}{\+\_\+\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}}$\ast$ \mbox{\hyperlink{controlcan_8h_aa3bda8f1cb2aaf82099e7e31b46e47c1}{P\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}}}
+
+\mbox{\Hypertarget{controlcan_8h_acf9321870c319d1dbc22a26e506cb43d}\label{controlcan_8h_acf9321870c319d1dbc22a26e506cb43d}} 
+\index{controlcan.h@{controlcan.h}!PVCI\_CAN\_OBJ@{PVCI\_CAN\_OBJ}}
+\index{PVCI\_CAN\_OBJ@{PVCI\_CAN\_OBJ}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{PVCI\_CAN\_OBJ}{PVCI\_CAN\_OBJ}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__VCI__CAN__OBJ}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}}$\ast$ \mbox{\hyperlink{controlcan_8h_acf9321870c319d1dbc22a26e506cb43d}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}}}
+
+\mbox{\Hypertarget{controlcan_8h_aa37a955306704ac5911b65e3ec30b17c}\label{controlcan_8h_aa37a955306704ac5911b65e3ec30b17c}} 
+\index{controlcan.h@{controlcan.h}!PVCI\_CAN\_STATUS@{PVCI\_CAN\_STATUS}}
+\index{PVCI\_CAN\_STATUS@{PVCI\_CAN\_STATUS}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{PVCI\_CAN\_STATUS}{PVCI\_CAN\_STATUS}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__VCI__CAN__STATUS}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}}$\ast$ \mbox{\hyperlink{controlcan_8h_aa37a955306704ac5911b65e3ec30b17c}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}}}
+
+\mbox{\Hypertarget{controlcan_8h_a881aa3c94e8fb5d0cf0a5c6856354fce}\label{controlcan_8h_a881aa3c94e8fb5d0cf0a5c6856354fce}} 
+\index{controlcan.h@{controlcan.h}!PVCI\_ERR\_INFO@{PVCI\_ERR\_INFO}}
+\index{PVCI\_ERR\_INFO@{PVCI\_ERR\_INFO}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{PVCI\_ERR\_INFO}{PVCI\_ERR\_INFO}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__ERR__INFO}{\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}}$\ast$ \mbox{\hyperlink{controlcan_8h_a881aa3c94e8fb5d0cf0a5c6856354fce}{P\+V\+C\+I\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}}}
+
+\mbox{\Hypertarget{controlcan_8h_a0f5cf38068dc009682c11f4bc570f6be}\label{controlcan_8h_a0f5cf38068dc009682c11f4bc570f6be}} 
+\index{controlcan.h@{controlcan.h}!PVCI\_INIT\_CONFIG@{PVCI\_INIT\_CONFIG}}
+\index{PVCI\_INIT\_CONFIG@{PVCI\_INIT\_CONFIG}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{PVCI\_INIT\_CONFIG}{PVCI\_INIT\_CONFIG}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__INIT__CONFIG}{\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}}$\ast$ \mbox{\hyperlink{controlcan_8h_a0f5cf38068dc009682c11f4bc570f6be}{P\+V\+C\+I\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}}}
+
+\mbox{\Hypertarget{controlcan_8h_a358187e0e55245d62b61c06d792d4525}\label{controlcan_8h_a358187e0e55245d62b61c06d792d4525}} 
+\index{controlcan.h@{controlcan.h}!VCI\_BOARD\_INFO@{VCI\_BOARD\_INFO}}
+\index{VCI\_BOARD\_INFO@{VCI\_BOARD\_INFO}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_BOARD\_INFO}{VCI\_BOARD\_INFO}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__VCI__BOARD__INFO}{\+\_\+\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}} \mbox{\hyperlink{controlcan_8h_a358187e0e55245d62b61c06d792d4525}{V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}}}
+
+\mbox{\Hypertarget{controlcan_8h_ac5c59135cf3e0242acc1af79251a28c7}\label{controlcan_8h_ac5c59135cf3e0242acc1af79251a28c7}} 
+\index{controlcan.h@{controlcan.h}!VCI\_CAN\_OBJ@{VCI\_CAN\_OBJ}}
+\index{VCI\_CAN\_OBJ@{VCI\_CAN\_OBJ}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_CAN\_OBJ}{VCI\_CAN\_OBJ}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__VCI__CAN__OBJ}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}} \mbox{\hyperlink{controlcan_8h_ac5c59135cf3e0242acc1af79251a28c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}}}
+
+\mbox{\Hypertarget{controlcan_8h_a43dd1cce2d5c2d7b40dff13756f475c7}\label{controlcan_8h_a43dd1cce2d5c2d7b40dff13756f475c7}} 
+\index{controlcan.h@{controlcan.h}!VCI\_CAN\_STATUS@{VCI\_CAN\_STATUS}}
+\index{VCI\_CAN\_STATUS@{VCI\_CAN\_STATUS}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_CAN\_STATUS}{VCI\_CAN\_STATUS}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__VCI__CAN__STATUS}{\+\_\+\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}} \mbox{\hyperlink{controlcan_8h_a43dd1cce2d5c2d7b40dff13756f475c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}}}
+
+\mbox{\Hypertarget{controlcan_8h_a44b647b510593fff467f38168ffc35ab}\label{controlcan_8h_a44b647b510593fff467f38168ffc35ab}} 
+\index{controlcan.h@{controlcan.h}!VCI\_ERR\_INFO@{VCI\_ERR\_INFO}}
+\index{VCI\_ERR\_INFO@{VCI\_ERR\_INFO}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_ERR\_INFO}{VCI\_ERR\_INFO}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__ERR__INFO}{\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}} \mbox{\hyperlink{controlcan_8h_a44b647b510593fff467f38168ffc35ab}{V\+C\+I\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}}}
+
+\mbox{\Hypertarget{controlcan_8h_a0c967890650a96273af61cba97b3b10f}\label{controlcan_8h_a0c967890650a96273af61cba97b3b10f}} 
+\index{controlcan.h@{controlcan.h}!VCI\_INIT\_CONFIG@{VCI\_INIT\_CONFIG}}
+\index{VCI\_INIT\_CONFIG@{VCI\_INIT\_CONFIG}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_INIT\_CONFIG}{VCI\_INIT\_CONFIG}}
+{\footnotesize\ttfamily typedef struct \mbox{\hyperlink{struct__INIT__CONFIG}{\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}} \mbox{\hyperlink{controlcan_8h_a0c967890650a96273af61cba97b3b10f}{V\+C\+I\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}}}
+
+
+
+\doxysubsection{函数说明}
+\mbox{\Hypertarget{controlcan_8h_ad0e5c2034370ff522637cb01d602df5e}\label{controlcan_8h_ad0e5c2034370ff522637cb01d602df5e}} 
+\index{controlcan.h@{controlcan.h}!VCI\_ClearBuffer@{VCI\_ClearBuffer}}
+\index{VCI\_ClearBuffer@{VCI\_ClearBuffer}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_ClearBuffer()}{VCI\_ClearBuffer()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Clear\+Buffer (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_a8aca74bba10a4055de957082f2ca171f}\label{controlcan_8h_a8aca74bba10a4055de957082f2ca171f}} 
+\index{controlcan.h@{controlcan.h}!VCI\_CloseDevice@{VCI\_CloseDevice}}
+\index{VCI\_CloseDevice@{VCI\_CloseDevice}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_CloseDevice()}{VCI\_CloseDevice()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Close\+Device (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_a56893a95c51200dac30461497269ed44}\label{controlcan_8h_a56893a95c51200dac30461497269ed44}} 
+\index{controlcan.h@{controlcan.h}!VCI\_GetReceiveNum@{VCI\_GetReceiveNum}}
+\index{VCI\_GetReceiveNum@{VCI\_GetReceiveNum}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_GetReceiveNum()}{VCI\_GetReceiveNum()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}{U\+L\+O\+NG}} V\+C\+I\+\_\+\+Get\+Receive\+Num (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_aeb45f69d737ae6f61434d9e0ff6f8388}\label{controlcan_8h_aeb45f69d737ae6f61434d9e0ff6f8388}} 
+\index{controlcan.h@{controlcan.h}!VCI\_GetReference@{VCI\_GetReference}}
+\index{VCI\_GetReference@{VCI\_GetReference}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_GetReference()}{VCI\_GetReference()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Get\+Reference (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Ref\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_a03f3290757a46f2993802ffc9750d347}{P\+V\+O\+ID}}}]{p\+Data }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_ad91cf87389e82e1efe0907e001e5cda7}\label{controlcan_8h_ad91cf87389e82e1efe0907e001e5cda7}} 
+\index{controlcan.h@{controlcan.h}!VCI\_InitCAN@{VCI\_InitCAN}}
+\index{VCI\_InitCAN@{VCI\_InitCAN}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_InitCAN()}{VCI\_InitCAN()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Init\+C\+AN (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_a0f5cf38068dc009682c11f4bc570f6be}{P\+V\+C\+I\+\_\+\+I\+N\+I\+T\+\_\+\+C\+O\+N\+F\+IG}}}]{p\+Init\+Config }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_af4bde9fda8155f97c8d0f093636527a6}\label{controlcan_8h_af4bde9fda8155f97c8d0f093636527a6}} 
+\index{controlcan.h@{controlcan.h}!VCI\_OpenDevice@{VCI\_OpenDevice}}
+\index{VCI\_OpenDevice@{VCI\_OpenDevice}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_OpenDevice()}{VCI\_OpenDevice()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Open\+Device (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Reserved }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_af1a386fbb83d81736a20d28b434c61f9}\label{controlcan_8h_af1a386fbb83d81736a20d28b434c61f9}} 
+\index{controlcan.h@{controlcan.h}!VCI\_ReadBoardInfo@{VCI\_ReadBoardInfo}}
+\index{VCI\_ReadBoardInfo@{VCI\_ReadBoardInfo}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_ReadBoardInfo()}{VCI\_ReadBoardInfo()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Read\+Board\+Info (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa3bda8f1cb2aaf82099e7e31b46e47c1}{P\+V\+C\+I\+\_\+\+B\+O\+A\+R\+D\+\_\+\+I\+N\+FO}}}]{p\+Info }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_acfaa14909e7b0a2f8cd8073b1b7157c1}\label{controlcan_8h_acfaa14909e7b0a2f8cd8073b1b7157c1}} 
+\index{controlcan.h@{controlcan.h}!VCI\_ReadCANStatus@{VCI\_ReadCANStatus}}
+\index{VCI\_ReadCANStatus@{VCI\_ReadCANStatus}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_ReadCANStatus()}{VCI\_ReadCANStatus()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Read\+C\+A\+N\+Status (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa37a955306704ac5911b65e3ec30b17c}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}}}]{p\+C\+A\+N\+Status }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_a15f7caddbe97170d4e9bd7f1d69d3833}\label{controlcan_8h_a15f7caddbe97170d4e9bd7f1d69d3833}} 
+\index{controlcan.h@{controlcan.h}!VCI\_ReadErrInfo@{VCI\_ReadErrInfo}}
+\index{VCI\_ReadErrInfo@{VCI\_ReadErrInfo}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_ReadErrInfo()}{VCI\_ReadErrInfo()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Read\+Err\+Info (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_a881aa3c94e8fb5d0cf0a5c6856354fce}{P\+V\+C\+I\+\_\+\+E\+R\+R\+\_\+\+I\+N\+FO}}}]{p\+Err\+Info }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_a50b56efedb960d1353e7f619dea8328f}\label{controlcan_8h_a50b56efedb960d1353e7f619dea8328f}} 
+\index{controlcan.h@{controlcan.h}!VCI\_Receive@{VCI\_Receive}}
+\index{VCI\_Receive@{VCI\_Receive}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_Receive()}{VCI\_Receive()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}{U\+L\+O\+NG}} V\+C\+I\+\_\+\+Receive (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_acf9321870c319d1dbc22a26e506cb43d}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}}}]{p\+Receive,  }\item[{\mbox{\hyperlink{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}{U\+I\+NT}}}]{Len,  }\item[{\mbox{\hyperlink{controlcan_8h_afeeffe52c8fd59db7c61cf8b02042dbf}{I\+NT}}}]{Wait\+Time }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_a10cd39fc2e17d67eaa8578969447828b}\label{controlcan_8h_a10cd39fc2e17d67eaa8578969447828b}} 
+\index{controlcan.h@{controlcan.h}!VCI\_ResetCAN@{VCI\_ResetCAN}}
+\index{VCI\_ResetCAN@{VCI\_ResetCAN}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_ResetCAN()}{VCI\_ResetCAN()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Reset\+C\+AN (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_ad1db0d6ed2e2b5d7725c58521836f31b}\label{controlcan_8h_ad1db0d6ed2e2b5d7725c58521836f31b}} 
+\index{controlcan.h@{controlcan.h}!VCI\_SetReference@{VCI\_SetReference}}
+\index{VCI\_SetReference@{VCI\_SetReference}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_SetReference()}{VCI\_SetReference()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Set\+Reference (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Ref\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_a03f3290757a46f2993802ffc9750d347}{P\+V\+O\+ID}}}]{p\+Data }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_a9c362392aa6f52527fdc9bf63189aae5}\label{controlcan_8h_a9c362392aa6f52527fdc9bf63189aae5}} 
+\index{controlcan.h@{controlcan.h}!VCI\_StartCAN@{VCI\_StartCAN}}
+\index{VCI\_StartCAN@{VCI\_StartCAN}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_StartCAN()}{VCI\_StartCAN()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}} V\+C\+I\+\_\+\+Start\+C\+AN (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{controlcan_8h_a1d621fa26531c9f54b5d35d3b76b17c7}\label{controlcan_8h_a1d621fa26531c9f54b5d35d3b76b17c7}} 
+\index{controlcan.h@{controlcan.h}!VCI\_Transmit@{VCI\_Transmit}}
+\index{VCI\_Transmit@{VCI\_Transmit}!controlcan.h@{controlcan.h}}
+\doxysubsubsection{\texorpdfstring{VCI\_Transmit()}{VCI\_Transmit()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_abbaccfbed35b945162c27ef6d3748e77}{E\+X\+T\+E\+R\+N\+\_\+C}} \mbox{\hyperlink{controlcan_8h_a13503cb3b34d9eb71eda8ff4065e80ff}{U\+L\+O\+NG}} V\+C\+I\+\_\+\+Transmit (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Type,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{Device\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_aa39b39d94407451a6ec0226479db68cf}{D\+W\+O\+RD}}}]{C\+A\+N\+Ind,  }\item[{\mbox{\hyperlink{controlcan_8h_acf9321870c319d1dbc22a26e506cb43d}{P\+V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}}}]{p\+Send,  }\item[{\mbox{\hyperlink{controlcan_8h_a45c20c14d3d8790a22153d08ab2eb2ff}{U\+I\+NT}}}]{Len }\end{DoxyParamCaption})}
+

@@ -1,0 +1,4 @@
+<map id="ECMaster" name="ECMaster">
+<area shape="rect" id="node1" title="ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能" alt="" coords="5,80,89,107"/>
+<area shape="rect" id="node2" title=" " alt="" coords="10,5,85,32"/>
+</map>

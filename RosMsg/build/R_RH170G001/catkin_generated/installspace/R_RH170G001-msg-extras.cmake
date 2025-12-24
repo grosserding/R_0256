@@ -1,0 +1,2 @@
+set(R_RH170G001_MESSAGE_FILES "msg/JointTarget.msg;msg/LegCurrent.msg;msg/LegMotionSta.msg;msg/LegMotionTgt.msg;msg/LegTarget.msg;msg/devCtrl.msg;msg/devSta.msg;msg/HandState.msg;msg/HandTarget.msg;msg/Rect.msg;msg/DetectedTarget.msg;msg/HandMotionTgt.msg;msg/HandMotionState.msg;msg/DualArmWheelLiftSta.msg;msg/DualArmWheelLiftTgt.msg;msg/ChasisWheelState.msg;msg/ChasisWheelTarget.msg;msg/BMSOutputReg.msg;msg/MotorDriverInputReg.msg;msg/MotorDriverOutputReg.msg;msg/BMSLeadAcidOutputReg.msg")
+set(R_RH170G001_SERVICE_FILES "")

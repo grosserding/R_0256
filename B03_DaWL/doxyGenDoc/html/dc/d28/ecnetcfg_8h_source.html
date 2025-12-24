@@ -1,0 +1,275 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: devices/ecnetcfg.h 源文件</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../dir_07b86ffc266b39efa5bbdc0e9fdb330a.html">devices</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle">
+<div class="title">ecnetcfg.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="../../dc/d28/ecnetcfg_8h.html">浏览该文件的文档.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160;<span class="comment">/* ****************************************************</span></div>
+<div class="line"><a name="l00002"></a><span class="lineno">    2</span>&#160;<span class="comment"> * \copyright (C)2023,CETC。</span></div>
+<div class="line"><a name="l00003"></a><span class="lineno">    3</span>&#160;<span class="comment"> * \file ecnetcfg.h</span></div>
+<div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="comment"> * \brief EtherCAT网络配置用结构体，类似Twincat生成的.eni文件，可加载igh主站通过ethercat</span></div>
+<div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160;<span class="comment"> *  xml 指令生成的信息文件</span></div>
+<div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;<span class="comment"> * \see R/RH170G001B03.SSD  软件概要设计说明 V0.0.0</span></div>
+<div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160;<span class="comment"> * \author Huanghao</span></div>
+<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="comment"> * \date 2023/12/16</span></div>
+<div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160;<span class="comment"> * \version 0.0.0 尚未正式提交</span></div>
+<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160;<span class="comment"> * \history1</span></div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;<span class="comment"> * ***************************************************/</span></div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="preprocessor">#ifndef ECNETCFG_H</span></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;<span class="preprocessor">#define ECNETCFG_H</span></div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160; </div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;<span class="preprocessor">#include &lt;QVector&gt;</span></div>
+<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;<span class="preprocessor">#include &lt;QVariant&gt;</span></div>
+<div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160;<span class="preprocessor">#include &lt;QMap&gt;</span></div>
+<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;<span class="preprocessor">#include &lt;QXmlStreamReader&gt;</span></div>
+<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160; </div>
+<div class="line"><a name="l00025"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html">   25</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d6/d11/classECODObj.html">ECODObj</a>{</div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;  <span class="keyword">public</span>:</div>
+<div class="line"><a name="l00030"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">   30</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a>{</div>
+<div class="line"><a name="l00031"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42">   31</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42">Unknown</a>=0, </div>
+<div class="line"><a name="l00032"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7">   32</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7">U64</a> =1, </div>
+<div class="line"><a name="l00033"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73">   33</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73">U32</a> =2, </div>
+<div class="line"><a name="l00034"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542">   34</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542">U16</a> =3, </div>
+<div class="line"><a name="l00035"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029">   35</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029">U8</a>  =4, </div>
+<div class="line"><a name="l00036"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1">   36</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1">S64</a> =5, </div>
+<div class="line"><a name="l00037"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd">   37</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd">S32</a> =6, </div>
+<div class="line"><a name="l00038"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221">   38</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221">S16</a> =7, </div>
+<div class="line"><a name="l00039"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad">   39</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad">S8</a>  =8, </div>
+<div class="line"><a name="l00040"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289">   40</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289">FLOAT</a> =9, </div>
+<div class="line"><a name="l00041"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d">   41</a></span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d">DOUBLE</a> =10 </div>
+<div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;    };</div>
+<div class="line"><a name="l00048"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#ae914d5bce6cda2e6cea41ad8c1b95d6b">   48</a></span>&#160;    <span class="keyword">static</span> QString <a class="code" href="../../d6/d11/classECODObj.html#ae914d5bce6cda2e6cea41ad8c1b95d6b">Type2Str</a>(<span class="keyword">const</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a>&amp; a_type){</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;        <span class="keywordflow">switch</span> (a_type) {</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7">U64</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;UINT64&quot;</span>;</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73">U32</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;UINT32&quot;</span>;</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542">U16</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;UINT16&quot;</span>;</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029">U8</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;UINT8&quot;</span>;</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1">S64</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;INT64&quot;</span>;</div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd">S32</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;INT32&quot;</span>;</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221">S16</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;INT16&quot;</span>;</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad">S8</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;INT8&quot;</span>;</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289">FLOAT</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;FLOAT&quot;</span>;</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;        <span class="keywordflow">case</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d">DOUBLE</a>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;DOUBLE&quot;</span>;</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;        <span class="keywordflow">default</span>:<span class="keywordflow">return</span> <span class="stringliteral">&quot;Unknown&quot;</span>;</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;        }</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;    }</div>
+<div class="line"><a name="l00068"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#adc74757d15caa09e9cf2912deaa17302">   68</a></span>&#160;    <span class="keyword">static</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> <a class="code" href="../../d6/d11/classECODObj.html#adc74757d15caa09e9cf2912deaa17302">Str2Type</a>(<span class="keyword">const</span> QString&amp; a_str){</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;UINT64&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7">U64</a>;</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;UINT32&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73">U32</a>;</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;UINT16&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542">U16</a>;</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;UINT8&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029">U8</a>;</div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;INT64&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7">U64</a>;</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;INT32&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd">S32</a>;</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;INT16&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221">S16</a>;</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;INT8&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad">S8</a>;</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;FLOAT&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289">FLOAT</a>;</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;        <span class="keywordflow">if</span>(a_str==<span class="stringliteral">&quot;DOUBLE&quot;</span>)<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d">DOUBLE</a>;</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42">Unknown</a>;</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;    }</div>
+<div class="line"><a name="l00084"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a4268da465461a4ec2714ce04e4fd7c33">   84</a></span>&#160;    <a class="code" href="../../d6/d11/classECODObj.html#a4268da465461a4ec2714ce04e4fd7c33">ECODObj</a>(){</div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a55c043dc40fcea57cf3abba642bc8296">value</a>=0;</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#aa0bface44e8f1cc0606c9c066651f889">index</a>=0;</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a74e71232576f41ddb98dc097ab61b1f2">subIndex</a>=0;</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#ab7a857c02ff72f3f3d6ede2d0a96f935">type</a>=<a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42">Unknown</a>;</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;    }</div>
+<div class="line"><a name="l00096"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a59692ec60511f77372a021743a0a72ac">   96</a></span>&#160;    <a class="code" href="../../d6/d11/classECODObj.html#a59692ec60511f77372a021743a0a72ac">ECODObj</a>(uint16_t a_index,uint8_t a_subIndex,<a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> a_type){</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a55c043dc40fcea57cf3abba642bc8296">value</a>=0;</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#aa0bface44e8f1cc0606c9c066651f889">index</a>=a_index;</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#a74e71232576f41ddb98dc097ab61b1f2">subIndex</a>=a_subIndex;</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;        <a class="code" href="../../d6/d11/classECODObj.html#ab7a857c02ff72f3f3d6ede2d0a96f935">type</a>=a_type;</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    }</div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;    <span class="keyword">static</span> uint8_t <a class="code" href="../../d6/d11/classECODObj.html#a1666d6336e3a28e05f377845a6fab524">length</a>(<a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> a_type);</div>
+<div class="line"><a name="l00112"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#ab7a857c02ff72f3f3d6ede2d0a96f935">  112</a></span>&#160;    uint8_t <a class="code" href="../../d6/d11/classECODObj.html#a1666d6336e3a28e05f377845a6fab524">length</a>(){<span class="keywordflow">return</span> <a class="code" href="../../d6/d11/classECODObj.html#a1666d6336e3a28e05f377845a6fab524">length</a>(<a class="code" href="../../d6/d11/classECODObj.html#ab7a857c02ff72f3f3d6ede2d0a96f935">type</a>);};</div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;    <a class="code" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">Type</a> <a class="code" href="../../d6/d11/classECODObj.html#ab7a857c02ff72f3f3d6ede2d0a96f935">type</a>;</div>
+<div class="line"><a name="l00120"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#aa0bface44e8f1cc0606c9c066651f889">  120</a></span>&#160;    uint16_t <a class="code" href="../../d6/d11/classECODObj.html#aa0bface44e8f1cc0606c9c066651f889">index</a>;</div>
+<div class="line"><a name="l00124"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a74e71232576f41ddb98dc097ab61b1f2">  124</a></span>&#160;    uint8_t <a class="code" href="../../d6/d11/classECODObj.html#a74e71232576f41ddb98dc097ab61b1f2">subIndex</a>;</div>
+<div class="line"><a name="l00128"></a><span class="lineno"><a class="line" href="../../d6/d11/classECODObj.html#a55c043dc40fcea57cf3abba642bc8296">  128</a></span>&#160;    QVariant <a class="code" href="../../d6/d11/classECODObj.html#a55c043dc40fcea57cf3abba642bc8296">value</a>;</div>
+<div class="line"><a name="l00129"></a><span class="lineno">  129</span>&#160;};</div>
+<div class="line"><a name="l00130"></a><span class="lineno">  130</span>&#160; </div>
+<div class="line"><a name="l00134"></a><span class="lineno"><a class="line" href="../../d7/d0e/classECPdo.html">  134</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d7/d0e/classECPdo.html">ECPdo</a>{</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00139"></a><span class="lineno"><a class="line" href="../../d7/d0e/classECPdo.html#a82b66c6dca4a8bdfb4a706255dd94cd9">  139</a></span>&#160;    <a class="code" href="../../d7/d0e/classECPdo.html#a82b66c6dca4a8bdfb4a706255dd94cd9">ECPdo</a>(){</div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;        <a class="code" href="../../d7/d0e/classECPdo.html#af8e6b7a032f15d7d26eb7d24857fe9e5">index</a>=0;</div>
+<div class="line"><a name="l00141"></a><span class="lineno">  141</span>&#160;    }</div>
+<div class="line"><a name="l00147"></a><span class="lineno"><a class="line" href="../../d7/d0e/classECPdo.html#adde396a54604bd72452d659d25d6ae85">  147</a></span>&#160;    <a class="code" href="../../d7/d0e/classECPdo.html#adde396a54604bd72452d659d25d6ae85">ECPdo</a>(uint16_t a_index,QVector&lt;ECODObj&gt; a_objs){</div>
+<div class="line"><a name="l00148"></a><span class="lineno">  148</span>&#160;        <a class="code" href="../../d7/d0e/classECPdo.html#af8e6b7a032f15d7d26eb7d24857fe9e5">index</a>=a_index;</div>
+<div class="line"><a name="l00149"></a><span class="lineno">  149</span>&#160;        <a class="code" href="../../d7/d0e/classECPdo.html#aeafd5b54d42a7cc9efa1b98effaf7438">objs</a>=a_objs;</div>
+<div class="line"><a name="l00150"></a><span class="lineno">  150</span>&#160;    }</div>
+<div class="line"><a name="l00154"></a><span class="lineno"><a class="line" href="../../d7/d0e/classECPdo.html#af8e6b7a032f15d7d26eb7d24857fe9e5">  154</a></span>&#160;    uint16_t <a class="code" href="../../d7/d0e/classECPdo.html#af8e6b7a032f15d7d26eb7d24857fe9e5">index</a>;</div>
+<div class="line"><a name="l00158"></a><span class="lineno"><a class="line" href="../../d7/d0e/classECPdo.html#aeafd5b54d42a7cc9efa1b98effaf7438">  158</a></span>&#160;    QVector&lt;ECODObj&gt; <a class="code" href="../../d7/d0e/classECPdo.html#aeafd5b54d42a7cc9efa1b98effaf7438">objs</a>;</div>
+<div class="line"><a name="l00162"></a><span class="lineno"><a class="line" href="../../d7/d0e/classECPdo.html#a4350b167fd956015194d91fae0f95e9a">  162</a></span>&#160;    QString <a class="code" href="../../d7/d0e/classECPdo.html#a4350b167fd956015194d91fae0f95e9a">name</a>;</div>
+<div class="line"><a name="l00163"></a><span class="lineno">  163</span>&#160;    <span class="comment">//For rewrite</span></div>
+<div class="line"><a name="l00164"></a><span class="lineno">  164</span>&#160;};</div>
+<div class="line"><a name="l00165"></a><span class="lineno">  165</span>&#160; </div>
+<div class="line"><a name="l00169"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html">  169</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../dc/d0d/classECSync.html">ECSync</a>{</div>
+<div class="line"><a name="l00170"></a><span class="lineno">  170</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00174"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#a8a1a624a8aa3a21942905f6288a8af84">  174</a></span>&#160;    <a class="code" href="../../dc/d0d/classECSync.html#a8a1a624a8aa3a21942905f6288a8af84">ECSync</a>(){</div>
+<div class="line"><a name="l00175"></a><span class="lineno">  175</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#a8e5924916d162e9f39a55060e0ff23e0">alias</a>=0;</div>
+<div class="line"><a name="l00176"></a><span class="lineno">  176</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#add65e8edafa2d407755622947ca019c5">position</a>=0;</div>
+<div class="line"><a name="l00177"></a><span class="lineno">  177</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#a6ed3eadba238159ac6aef0c7b87b2949">VenderID</a>=0;</div>
+<div class="line"><a name="l00178"></a><span class="lineno">  178</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#ae64ae166e1a3ca36653df6ca59812533">ProductorID</a>=0;</div>
+<div class="line"><a name="l00179"></a><span class="lineno">  179</span>&#160;    };</div>
+<div class="line"><a name="l00183"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#a4a52d0a32a270288c5cfa77293d54c22">  183</a></span>&#160;    <a class="code" href="../../dc/d0d/classECSync.html#a4a52d0a32a270288c5cfa77293d54c22">~ECSync</a>(){</div>
+<div class="line"><a name="l00184"></a><span class="lineno">  184</span>&#160; </div>
+<div class="line"><a name="l00185"></a><span class="lineno">  185</span>&#160;    }</div>
+<div class="line"><a name="l00190"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#a5fee4685105227f06155550f82ff0a0c">  190</a></span>&#160;    <span class="keyword">inline</span> <a class="code" href="../../dc/d0d/classECSync.html#a5fee4685105227f06155550f82ff0a0c">ECSync</a>(<a class="code" href="../../dc/d0d/classECSync.html">ECSync</a> <span class="keyword">const</span> &amp;a_data){</div>
+<div class="line"><a name="l00191"></a><span class="lineno">  191</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#a8e5924916d162e9f39a55060e0ff23e0">alias</a>=a_data.<a class="code" href="../../dc/d0d/classECSync.html#a8e5924916d162e9f39a55060e0ff23e0">alias</a>;</div>
+<div class="line"><a name="l00192"></a><span class="lineno">  192</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#add65e8edafa2d407755622947ca019c5">position</a>=a_data.<a class="code" href="../../dc/d0d/classECSync.html#add65e8edafa2d407755622947ca019c5">position</a>;</div>
+<div class="line"><a name="l00193"></a><span class="lineno">  193</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#a6ed3eadba238159ac6aef0c7b87b2949">VenderID</a>=a_data.<a class="code" href="../../dc/d0d/classECSync.html#a6ed3eadba238159ac6aef0c7b87b2949">VenderID</a>;</div>
+<div class="line"><a name="l00194"></a><span class="lineno">  194</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#ae64ae166e1a3ca36653df6ca59812533">ProductorID</a>=a_data.<a class="code" href="../../dc/d0d/classECSync.html#ae64ae166e1a3ca36653df6ca59812533">ProductorID</a>;</div>
+<div class="line"><a name="l00195"></a><span class="lineno">  195</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#a1eef47f9b55730d28fe3074173105e1e">InputEntrys</a>=a_data.<a class="code" href="../../dc/d0d/classECSync.html#a1eef47f9b55730d28fe3074173105e1e">InputEntrys</a>;</div>
+<div class="line"><a name="l00196"></a><span class="lineno">  196</span>&#160;        <a class="code" href="../../dc/d0d/classECSync.html#ac4ed3de5e0a9b27ee570bb7e1286b8b9">OutputEntrys</a>=a_data.<a class="code" href="../../dc/d0d/classECSync.html#ac4ed3de5e0a9b27ee570bb7e1286b8b9">OutputEntrys</a>;</div>
+<div class="line"><a name="l00197"></a><span class="lineno">  197</span>&#160;    }</div>
+<div class="line"><a name="l00203"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#a439b84bab342f25501663d10412b3d97">  203</a></span>&#160;    <span class="keyword">inline</span> <a class="code" href="../../dc/d0d/classECSync.html">ECSync</a> <a class="code" href="../../dc/d0d/classECSync.html#a439b84bab342f25501663d10412b3d97">operator =</a>(<a class="code" href="../../dc/d0d/classECSync.html">ECSync</a> <span class="keyword">const</span> &amp;a_data){</div>
+<div class="line"><a name="l00204"></a><span class="lineno">  204</span>&#160;        <span class="keywordflow">return</span> <a class="code" href="../../dc/d0d/classECSync.html#a8a1a624a8aa3a21942905f6288a8af84">ECSync</a>(a_data);</div>
+<div class="line"><a name="l00205"></a><span class="lineno">  205</span>&#160;    }</div>
+<div class="line"><a name="l00209"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#a8e5924916d162e9f39a55060e0ff23e0">  209</a></span>&#160;    uint16_t <a class="code" href="../../dc/d0d/classECSync.html#a8e5924916d162e9f39a55060e0ff23e0">alias</a>;</div>
+<div class="line"><a name="l00213"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#add65e8edafa2d407755622947ca019c5">  213</a></span>&#160;    uint16_t <a class="code" href="../../dc/d0d/classECSync.html#add65e8edafa2d407755622947ca019c5">position</a>;</div>
+<div class="line"><a name="l00217"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#a6ed3eadba238159ac6aef0c7b87b2949">  217</a></span>&#160;    uint32_t <a class="code" href="../../dc/d0d/classECSync.html#a6ed3eadba238159ac6aef0c7b87b2949">VenderID</a>;</div>
+<div class="line"><a name="l00221"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#ae64ae166e1a3ca36653df6ca59812533">  221</a></span>&#160;    uint32_t <a class="code" href="../../dc/d0d/classECSync.html#ae64ae166e1a3ca36653df6ca59812533">ProductorID</a>;</div>
+<div class="line"><a name="l00225"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#a1eef47f9b55730d28fe3074173105e1e">  225</a></span>&#160;    QVector&lt;ECPdo&gt; <a class="code" href="../../dc/d0d/classECSync.html#a1eef47f9b55730d28fe3074173105e1e">InputEntrys</a>;</div>
+<div class="line"><a name="l00229"></a><span class="lineno"><a class="line" href="../../dc/d0d/classECSync.html#ac4ed3de5e0a9b27ee570bb7e1286b8b9">  229</a></span>&#160;    QVector&lt;ECPdo&gt; <a class="code" href="../../dc/d0d/classECSync.html#ac4ed3de5e0a9b27ee570bb7e1286b8b9">OutputEntrys</a>;</div>
+<div class="line"><a name="l00230"></a><span class="lineno">  230</span>&#160;};</div>
+<div class="line"><a name="l00231"></a><span class="lineno">  231</span>&#160; </div>
+<div class="line"><a name="l00236"></a><span class="lineno"><a class="line" href="../../d2/ded/classECNetCfg.html">  236</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a></div>
+<div class="line"><a name="l00237"></a><span class="lineno">  237</span>&#160;{</div>
+<div class="line"><a name="l00238"></a><span class="lineno">  238</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00242"></a><span class="lineno"><a class="line" href="../../d2/ded/classECNetCfg.html#a4857af7412d396bf966134756077a91b">  242</a></span>&#160;    <a class="code" href="../../d2/ded/classECNetCfg.html#a4857af7412d396bf966134756077a91b">ECNetCfg</a>(){</div>
+<div class="line"><a name="l00243"></a><span class="lineno">  243</span>&#160;        <a class="code" href="../../d2/ded/classECNetCfg.html#a3723813251805a661ffc1287657c36ca">looptime</a>=0.002f;</div>
+<div class="line"><a name="l00244"></a><span class="lineno">  244</span>&#160;    }</div>
+<div class="line"><a name="l00245"></a><span class="lineno">  245</span>&#160; </div>
+<div class="line"><a name="l00246"></a><span class="lineno">  246</span>&#160;    <span class="comment">//Master Configuration</span></div>
+<div class="line"><a name="l00250"></a><span class="lineno"><a class="line" href="../../d2/ded/classECNetCfg.html#a3723813251805a661ffc1287657c36ca">  250</a></span>&#160;<span class="comment"></span>    <span class="keywordtype">float</span> <a class="code" href="../../d2/ded/classECNetCfg.html#a3723813251805a661ffc1287657c36ca">looptime</a>;</div>
+<div class="line"><a name="l00254"></a><span class="lineno"><a class="line" href="../../d2/ded/classECNetCfg.html#a7d76d9b686a0223d7f5a90b35c2e1279">  254</a></span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d2/ded/classECNetCfg.html#a7d76d9b686a0223d7f5a90b35c2e1279">useDC</a>;</div>
+<div class="line"><a name="l00255"></a><span class="lineno">  255</span>&#160; </div>
+<div class="line"><a name="l00256"></a><span class="lineno">  256</span>&#160;    <span class="comment">//Slave Configuration</span></div>
+<div class="line"><a name="l00260"></a><span class="lineno"><a class="line" href="../../d2/ded/classECNetCfg.html#ad9d2702a41cca1f6ea7b1dd0b615cc83">  260</a></span>&#160;<span class="comment"></span>    QVector&lt;ECSync&gt; <a class="code" href="../../d2/ded/classECNetCfg.html#ad9d2702a41cca1f6ea7b1dd0b615cc83">slaves</a>;</div>
+<div class="line"><a name="l00266"></a><span class="lineno">  266</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d2/ded/classECNetCfg.html#a75c3397fd627d514629096c8a5dd5c8c">loadIghXml</a>(QString a_fileName);</div>
+<div class="line"><a name="l00272"></a><span class="lineno">  272</span>&#160;    <a class="code" href="../../dc/d0d/classECSync.html">ECSync</a> <a class="code" href="../../d2/ded/classECNetCfg.html#adfc49b9ffc97fe515854988f7bf248b4">readIghXmlSlave</a>(QXmlStreamReader&amp; a_xml);</div>
+<div class="line"><a name="l00278"></a><span class="lineno">  278</span>&#160;    <a class="code" href="../../dc/d0d/classECSync.html">ECSync</a> <a class="code" href="../../d2/ded/classECNetCfg.html#a6278e119eda392a9a4083b513cb06494">readIghXmlDevice</a>(QXmlStreamReader&amp; a_xml);</div>
+<div class="line"><a name="l00279"></a><span class="lineno">  279</span>&#160;};</div>
+<div class="line"><a name="l00280"></a><span class="lineno">  280</span>&#160; </div>
+<div class="line"><a name="l00281"></a><span class="lineno">  281</span>&#160;<span class="preprocessor">#endif // ECNETCFG_H</span></div>
+</div><!-- fragment --></div><!-- contents -->
+<div class="ttc" id="aclassECPdo_html_a82b66c6dca4a8bdfb4a706255dd94cd9"><div class="ttname"><a href="../../d7/d0e/classECPdo.html#a82b66c6dca4a8bdfb4a706255dd94cd9">ECPdo::ECPdo</a></div><div class="ttdeci">ECPdo()</div><div class="ttdoc">ECPdo 默认构造函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:139</div></div>
+<div class="ttc" id="aclassECODObj_html_a1666d6336e3a28e05f377845a6fab524"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a1666d6336e3a28e05f377845a6fab524">ECODObj::length</a></div><div class="ttdeci">uint8_t length()</div><div class="ttdoc">length 获得当前对象的占用位宽</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:112</div></div>
+<div class="ttc" id="aclassECSync_html_a1eef47f9b55730d28fe3074173105e1e"><div class="ttname"><a href="../../dc/d0d/classECSync.html#a1eef47f9b55730d28fe3074173105e1e">ECSync::InputEntrys</a></div><div class="ttdeci">QVector&lt; ECPdo &gt; InputEntrys</div><div class="ttdoc">InputEntrys 输入接口(一般包含从站的TPDO)</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:225</div></div>
+<div class="ttc" id="aclassECSync_html_a439b84bab342f25501663d10412b3d97"><div class="ttname"><a href="../../dc/d0d/classECSync.html#a439b84bab342f25501663d10412b3d97">ECSync::operator=</a></div><div class="ttdeci">ECSync operator=(ECSync const &amp;a_data)</div><div class="ttdoc">operator = 拷贝构造函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:203</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1">ECODObj::S64</a></div><div class="ttdeci">@ S64</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:36</div></div>
+<div class="ttc" id="aclassECNetCfg_html_a3723813251805a661ffc1287657c36ca"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html#a3723813251805a661ffc1287657c36ca">ECNetCfg::looptime</a></div><div class="ttdeci">float looptime</div><div class="ttdoc">looptime主站循环周期，目前无效</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:250</div></div>
+<div class="ttc" id="aclassECPdo_html_a4350b167fd956015194d91fae0f95e9a"><div class="ttname"><a href="../../d7/d0e/classECPdo.html#a4350b167fd956015194d91fae0f95e9a">ECPdo::name</a></div><div class="ttdeci">QString name</div><div class="ttdoc">name PDO名词，一般用来显示</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:162</div></div>
+<div class="ttc" id="aclassECSync_html_a5fee4685105227f06155550f82ff0a0c"><div class="ttname"><a href="../../dc/d0d/classECSync.html#a5fee4685105227f06155550f82ff0a0c">ECSync::ECSync</a></div><div class="ttdeci">ECSync(ECSync const &amp;a_data)</div><div class="ttdoc">ECSync 拷贝构造函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:190</div></div>
+<div class="ttc" id="aclassECNetCfg_html_adfc49b9ffc97fe515854988f7bf248b4"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html#adfc49b9ffc97fe515854988f7bf248b4">ECNetCfg::readIghXmlSlave</a></div><div class="ttdeci">ECSync readIghXmlSlave(QXmlStreamReader &amp;a_xml)</div><div class="ttdoc">readIghXmlSlave 读取XML文件中的Slave描述段</div><div class="ttdef"><b>Definition:</b> ecnetcfg.cpp:90</div></div>
+<div class="ttc" id="aclassECODObj_html_a55c043dc40fcea57cf3abba642bc8296"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a55c043dc40fcea57cf3abba642bc8296">ECODObj::value</a></div><div class="ttdeci">QVariant value</div><div class="ttdoc">value 当前对象值缓存，一般不使用</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:128</div></div>
+<div class="ttc" id="aclassECPdo_html_aeafd5b54d42a7cc9efa1b98effaf7438"><div class="ttname"><a href="../../d7/d0e/classECPdo.html#aeafd5b54d42a7cc9efa1b98effaf7438">ECPdo::objs</a></div><div class="ttdeci">QVector&lt; ECODObj &gt; objs</div><div class="ttdoc">objs PDO包含的对象列表</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:158</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542">ECODObj::U16</a></div><div class="ttdeci">@ U16</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:34</div></div>
+<div class="ttc" id="aclassECSync_html_a4a52d0a32a270288c5cfa77293d54c22"><div class="ttname"><a href="../../dc/d0d/classECSync.html#a4a52d0a32a270288c5cfa77293d54c22">ECSync::~ECSync</a></div><div class="ttdeci">~ECSync()</div><div class="ttdoc">~ECSync 默认析构函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:183</div></div>
+<div class="ttc" id="aclassECPdo_html"><div class="ttname"><a href="../../d7/d0e/classECPdo.html">ECPdo</a></div><div class="ttdoc">ECPdo类描述一条EtherCAT或CANOpen 过程数据对象（PDO)映射</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:134</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42">ECODObj::Unknown</a></div><div class="ttdeci">@ Unknown</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:31</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d">ECODObj::DOUBLE</a></div><div class="ttdeci">@ DOUBLE</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:41</div></div>
+<div class="ttc" id="aclassECODObj_html_a4268da465461a4ec2714ce04e4fd7c33"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a4268da465461a4ec2714ce04e4fd7c33">ECODObj::ECODObj</a></div><div class="ttdeci">ECODObj()</div><div class="ttdoc">ECODObj 默认构造函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:84</div></div>
+<div class="ttc" id="aclassECSync_html_add65e8edafa2d407755622947ca019c5"><div class="ttname"><a href="../../dc/d0d/classECSync.html#add65e8edafa2d407755622947ca019c5">ECSync::position</a></div><div class="ttdeci">uint16_t position</div><div class="ttdoc">position 从站位置，由EtherCAT网络连接顺序确定</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:213</div></div>
+<div class="ttc" id="aclassECPdo_html_af8e6b7a032f15d7d26eb7d24857fe9e5"><div class="ttname"><a href="../../d7/d0e/classECPdo.html#af8e6b7a032f15d7d26eb7d24857fe9e5">ECPdo::index</a></div><div class="ttdeci">uint16_t index</div><div class="ttdoc">index PDO编号，一般TPDO为16XXh，RPDO为1AXXh</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:154</div></div>
+<div class="ttc" id="aclassECODObj_html_a74e71232576f41ddb98dc097ab61b1f2"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a74e71232576f41ddb98dc097ab61b1f2">ECODObj::subIndex</a></div><div class="ttdeci">uint8_t subIndex</div><div class="ttdoc">subIndex 当前对象的Subindex</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:124</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cc"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a></div><div class="ttdeci">Type</div><div class="ttdoc">Type枚举表示此对象的数据类型</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:30</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd">ECODObj::S32</a></div><div class="ttdeci">@ S32</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:37</div></div>
+<div class="ttc" id="aclassECSync_html_a8e5924916d162e9f39a55060e0ff23e0"><div class="ttname"><a href="../../dc/d0d/classECSync.html#a8e5924916d162e9f39a55060e0ff23e0">ECSync::alias</a></div><div class="ttdeci">uint16_t alias</div><div class="ttdoc">alias 别名，可以在连接顺序变化时识别特定的从站</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:209</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289">ECODObj::FLOAT</a></div><div class="ttdeci">@ FLOAT</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:40</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad">ECODObj::S8</a></div><div class="ttdeci">@ S8</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:39</div></div>
+<div class="ttc" id="aclassECODObj_html"><div class="ttname"><a href="../../d6/d11/classECODObj.html">ECODObj</a></div><div class="ttdoc">ECODObj类描述CAN Open对象字典内的单个对象模型</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:25</div></div>
+<div class="ttc" id="aclassECPdo_html_adde396a54604bd72452d659d25d6ae85"><div class="ttname"><a href="../../d7/d0e/classECPdo.html#adde396a54604bd72452d659d25d6ae85">ECPdo::ECPdo</a></div><div class="ttdeci">ECPdo(uint16_t a_index, QVector&lt; ECODObj &gt; a_objs)</div><div class="ttdoc">ECPdo 构造同时写入Index和对象列表的构造函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:147</div></div>
+<div class="ttc" id="aclassECNetCfg_html_a4857af7412d396bf966134756077a91b"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html#a4857af7412d396bf966134756077a91b">ECNetCfg::ECNetCfg</a></div><div class="ttdeci">ECNetCfg()</div><div class="ttdoc">ECNetCfg默认构造函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:242</div></div>
+<div class="ttc" id="aclassECODObj_html_adc74757d15caa09e9cf2912deaa17302"><div class="ttname"><a href="../../d6/d11/classECODObj.html#adc74757d15caa09e9cf2912deaa17302">ECODObj::Str2Type</a></div><div class="ttdeci">static Type Str2Type(const QString &amp;a_str)</div><div class="ttdoc">Str2Type 根据描述字符串返回对应的数据类型a_PdoId</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:68</div></div>
+<div class="ttc" id="aclassECODObj_html_a59692ec60511f77372a021743a0a72ac"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a59692ec60511f77372a021743a0a72ac">ECODObj::ECODObj</a></div><div class="ttdeci">ECODObj(uint16_t a_index, uint8_t a_subIndex, Type a_type)</div><div class="ttdoc">ECODObj 构造同时写入对象Index/Subindex/Type的构造函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:96</div></div>
+<div class="ttc" id="aclassECODObj_html_ab7a857c02ff72f3f3d6ede2d0a96f935"><div class="ttname"><a href="../../d6/d11/classECODObj.html#ab7a857c02ff72f3f3d6ede2d0a96f935">ECODObj::type</a></div><div class="ttdeci">Type type</div><div class="ttdoc">type 数据类型</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:112</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029">ECODObj::U8</a></div><div class="ttdeci">@ U8</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:35</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7">ECODObj::U64</a></div><div class="ttdeci">@ U64</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:32</div></div>
+<div class="ttc" id="aclassECNetCfg_html"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html">ECNetCfg</a></div><div class="ttdoc">ECNetCfg 类描述一个EtherCAT主站对应的网络配置文件。当有多个主站时，每个主站可对应 一份网络配置文件</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:236</div></div>
+<div class="ttc" id="aclassECSync_html_ac4ed3de5e0a9b27ee570bb7e1286b8b9"><div class="ttname"><a href="../../dc/d0d/classECSync.html#ac4ed3de5e0a9b27ee570bb7e1286b8b9">ECSync::OutputEntrys</a></div><div class="ttdeci">QVector&lt; ECPdo &gt; OutputEntrys</div><div class="ttdoc">OutputEntrys 输出接口(一般包含从站的RPDO)</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:229</div></div>
+<div class="ttc" id="aclassECNetCfg_html_a7d76d9b686a0223d7f5a90b35c2e1279"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html#a7d76d9b686a0223d7f5a90b35c2e1279">ECNetCfg::useDC</a></div><div class="ttdeci">bool useDC</div><div class="ttdoc">useDC使用DC同步，目前无效</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:254</div></div>
+<div class="ttc" id="aclassECODObj_html_ae914d5bce6cda2e6cea41ad8c1b95d6b"><div class="ttname"><a href="../../d6/d11/classECODObj.html#ae914d5bce6cda2e6cea41ad8c1b95d6b">ECODObj::Type2Str</a></div><div class="ttdeci">static QString Type2Str(const Type &amp;a_type)</div><div class="ttdoc">Type2Str 根据数据类型返回对应的描述字符串</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:48</div></div>
+<div class="ttc" id="aclassECODObj_html_aa0bface44e8f1cc0606c9c066651f889"><div class="ttname"><a href="../../d6/d11/classECODObj.html#aa0bface44e8f1cc0606c9c066651f889">ECODObj::index</a></div><div class="ttdeci">uint16_t index</div><div class="ttdoc">index 当前对象的Index</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:120</div></div>
+<div class="ttc" id="aclassECNetCfg_html_ad9d2702a41cca1f6ea7b1dd0b615cc83"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html#ad9d2702a41cca1f6ea7b1dd0b615cc83">ECNetCfg::slaves</a></div><div class="ttdeci">QVector&lt; ECSync &gt; slaves</div><div class="ttdoc">slaves总线上各从站的配置</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:260</div></div>
+<div class="ttc" id="aclassECSync_html_a6ed3eadba238159ac6aef0c7b87b2949"><div class="ttname"><a href="../../dc/d0d/classECSync.html#a6ed3eadba238159ac6aef0c7b87b2949">ECSync::VenderID</a></div><div class="ttdeci">uint32_t VenderID</div><div class="ttdoc">VenderID 生产商ID</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:217</div></div>
+<div class="ttc" id="aclassECSync_html_a8a1a624a8aa3a21942905f6288a8af84"><div class="ttname"><a href="../../dc/d0d/classECSync.html#a8a1a624a8aa3a21942905f6288a8af84">ECSync::ECSync</a></div><div class="ttdeci">ECSync()</div><div class="ttdoc">ECSync 默认构造函数</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:174</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221">ECODObj::S16</a></div><div class="ttdeci">@ S16</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:38</div></div>
+<div class="ttc" id="aclassECSync_html_ae64ae166e1a3ca36653df6ca59812533"><div class="ttname"><a href="../../dc/d0d/classECSync.html#ae64ae166e1a3ca36653df6ca59812533">ECSync::ProductorID</a></div><div class="ttdeci">uint32_t ProductorID</div><div class="ttdoc">ProductorID 产品ID，一个生产商可以有多种产品</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:221</div></div>
+<div class="ttc" id="aclassECSync_html"><div class="ttname"><a href="../../dc/d0d/classECSync.html">ECSync</a></div><div class="ttdoc">ECSync 类描述一个EtherCAT从站的所有数据同步信息</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:169</div></div>
+<div class="ttc" id="aclassECODObj_html_a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73"><div class="ttname"><a href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73">ECODObj::U32</a></div><div class="ttdeci">@ U32</div><div class="ttdef"><b>Definition:</b> ecnetcfg.h:33</div></div>
+<div class="ttc" id="aclassECNetCfg_html_a6278e119eda392a9a4083b513cb06494"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html#a6278e119eda392a9a4083b513cb06494">ECNetCfg::readIghXmlDevice</a></div><div class="ttdeci">ECSync readIghXmlDevice(QXmlStreamReader &amp;a_xml)</div><div class="ttdoc">readIghXmlDevice 读取XML文件中的Device描述段</div><div class="ttdef"><b>Definition:</b> ecnetcfg.cpp:139</div></div>
+<div class="ttc" id="aclassECNetCfg_html_a75c3397fd627d514629096c8a5dd5c8c"><div class="ttname"><a href="../../d2/ded/classECNetCfg.html#a75c3397fd627d514629096c8a5dd5c8c">ECNetCfg::loadIghXml</a></div><div class="ttdeci">bool loadIghXml(QString a_fileName)</div><div class="ttdoc">loadIghXml从Igh XML文件加载配置</div><div class="ttdef"><b>Definition:</b> ecnetcfg.cpp:57</div></div>
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

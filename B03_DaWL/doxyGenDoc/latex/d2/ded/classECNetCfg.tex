@@ -1,0 +1,143 @@
+\hypertarget{classECNetCfg}{}\doxysection{E\+C\+Net\+Cfg类 参考}
+\label{classECNetCfg}\index{ECNetCfg@{ECNetCfg}}
+
+
+\mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} 类描述一个\+Ether\+C\+A\+T主站对应的网络配置文件。当有多个主站时，每个主站可对应 一份网络配置文件  
+
+
+
+
+{\ttfamily \#include $<$ecnetcfg.\+h$>$}
+
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classECNetCfg_a4857af7412d396bf966134756077a91b}{E\+C\+Net\+Cfg}} ()
+\begin{DoxyCompactList}\small\item\em E\+C\+Net\+Cfg默认构造函数 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classECNetCfg_a75c3397fd627d514629096c8a5dd5c8c}{load\+Igh\+Xml}} (Q\+String a\+\_\+file\+Name)
+\begin{DoxyCompactList}\small\item\em load\+Igh\+Xml从\+Igh X\+M\+L文件加载配置 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classECSync}{E\+C\+Sync}} \mbox{\hyperlink{classECNetCfg_adfc49b9ffc97fe515854988f7bf248b4}{read\+Igh\+Xml\+Slave}} (Q\+Xml\+Stream\+Reader \&a\+\_\+xml)
+\begin{DoxyCompactList}\small\item\em read\+Igh\+Xml\+Slave 读取\+X\+M\+L文件中的\+Slave描述段 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classECSync}{E\+C\+Sync}} \mbox{\hyperlink{classECNetCfg_a6278e119eda392a9a4083b513cb06494}{read\+Igh\+Xml\+Device}} (Q\+Xml\+Stream\+Reader \&a\+\_\+xml)
+\begin{DoxyCompactList}\small\item\em read\+Igh\+Xml\+Device 读取\+X\+M\+L文件中的\+Device描述段 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+float \mbox{\hyperlink{classECNetCfg_a3723813251805a661ffc1287657c36ca}{looptime}}
+\begin{DoxyCompactList}\small\item\em looptime主站循环周期，目前无效 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classECNetCfg_a7d76d9b686a0223d7f5a90b35c2e1279}{use\+DC}}
+\begin{DoxyCompactList}\small\item\em use\+D\+C使用\+D\+C同步，目前无效 \end{DoxyCompactList}\item 
+Q\+Vector$<$ \mbox{\hyperlink{classECSync}{E\+C\+Sync}} $>$ \mbox{\hyperlink{classECNetCfg_ad9d2702a41cca1f6ea7b1dd0b615cc83}{slaves}}
+\begin{DoxyCompactList}\small\item\em slaves总线上各从站的配置 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} 类描述一个\+Ether\+C\+A\+T主站对应的网络配置文件。当有多个主站时，每个主站可对应 一份网络配置文件 
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classECNetCfg_a4857af7412d396bf966134756077a91b}\label{classECNetCfg_a4857af7412d396bf966134756077a91b}} 
+\index{ECNetCfg@{ECNetCfg}!ECNetCfg@{ECNetCfg}}
+\index{ECNetCfg@{ECNetCfg}!ECNetCfg@{ECNetCfg}}
+\doxysubsubsection{\texorpdfstring{ECNetCfg()}{ECNetCfg()}}
+{\footnotesize\ttfamily E\+C\+Net\+Cfg\+::\+E\+C\+Net\+Cfg (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+E\+C\+Net\+Cfg默认构造函数 
+
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classECNetCfg_a75c3397fd627d514629096c8a5dd5c8c}\label{classECNetCfg_a75c3397fd627d514629096c8a5dd5c8c}} 
+\index{ECNetCfg@{ECNetCfg}!loadIghXml@{loadIghXml}}
+\index{loadIghXml@{loadIghXml}!ECNetCfg@{ECNetCfg}}
+\doxysubsubsection{\texorpdfstring{loadIghXml()}{loadIghXml()}}
+{\footnotesize\ttfamily bool E\+C\+Net\+Cfg\+::load\+Igh\+Xml (\begin{DoxyParamCaption}\item[{Q\+String}]{a\+\_\+file\+Name }\end{DoxyParamCaption})}
+
+
+
+load\+Igh\+Xml从\+Igh X\+M\+L文件加载配置 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+file\+Name} & 文件名称（含路径） \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 成功， false -\/ 失败 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECNetCfg_a6278e119eda392a9a4083b513cb06494}\label{classECNetCfg_a6278e119eda392a9a4083b513cb06494}} 
+\index{ECNetCfg@{ECNetCfg}!readIghXmlDevice@{readIghXmlDevice}}
+\index{readIghXmlDevice@{readIghXmlDevice}!ECNetCfg@{ECNetCfg}}
+\doxysubsubsection{\texorpdfstring{readIghXmlDevice()}{readIghXmlDevice()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classECSync}{E\+C\+Sync}} E\+C\+Net\+Cfg\+::read\+Igh\+Xml\+Device (\begin{DoxyParamCaption}\item[{Q\+Xml\+Stream\+Reader \&}]{a\+\_\+xml }\end{DoxyParamCaption})}
+
+
+
+read\+Igh\+Xml\+Device 读取\+X\+M\+L文件中的\+Device描述段 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+xml} & 已移动到\+Device描述段的\+Q\+Xml\+Stream\+Reader对象 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+Slave配置信息（未包含\+Slave段的其他信息） 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECNetCfg_adfc49b9ffc97fe515854988f7bf248b4}\label{classECNetCfg_adfc49b9ffc97fe515854988f7bf248b4}} 
+\index{ECNetCfg@{ECNetCfg}!readIghXmlSlave@{readIghXmlSlave}}
+\index{readIghXmlSlave@{readIghXmlSlave}!ECNetCfg@{ECNetCfg}}
+\doxysubsubsection{\texorpdfstring{readIghXmlSlave()}{readIghXmlSlave()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classECSync}{E\+C\+Sync}} E\+C\+Net\+Cfg\+::read\+Igh\+Xml\+Slave (\begin{DoxyParamCaption}\item[{Q\+Xml\+Stream\+Reader \&}]{a\+\_\+xml }\end{DoxyParamCaption})}
+
+
+
+read\+Igh\+Xml\+Slave 读取\+X\+M\+L文件中的\+Slave描述段 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+xml} & 已移动到\+Slave描述段的\+Q\+Xml\+Stream\+Reader对象 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+Slave配置信息 
+\end{DoxyReturn}
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classECNetCfg_a3723813251805a661ffc1287657c36ca}\label{classECNetCfg_a3723813251805a661ffc1287657c36ca}} 
+\index{ECNetCfg@{ECNetCfg}!looptime@{looptime}}
+\index{looptime@{looptime}!ECNetCfg@{ECNetCfg}}
+\doxysubsubsection{\texorpdfstring{looptime}{looptime}}
+{\footnotesize\ttfamily float E\+C\+Net\+Cfg\+::looptime}
+
+
+
+looptime主站循环周期，目前无效 
+
+\mbox{\Hypertarget{classECNetCfg_ad9d2702a41cca1f6ea7b1dd0b615cc83}\label{classECNetCfg_ad9d2702a41cca1f6ea7b1dd0b615cc83}} 
+\index{ECNetCfg@{ECNetCfg}!slaves@{slaves}}
+\index{slaves@{slaves}!ECNetCfg@{ECNetCfg}}
+\doxysubsubsection{\texorpdfstring{slaves}{slaves}}
+{\footnotesize\ttfamily Q\+Vector$<$\mbox{\hyperlink{classECSync}{E\+C\+Sync}}$>$ E\+C\+Net\+Cfg\+::slaves}
+
+
+
+slaves总线上各从站的配置 
+
+\mbox{\Hypertarget{classECNetCfg_a7d76d9b686a0223d7f5a90b35c2e1279}\label{classECNetCfg_a7d76d9b686a0223d7f5a90b35c2e1279}} 
+\index{ECNetCfg@{ECNetCfg}!useDC@{useDC}}
+\index{useDC@{useDC}!ECNetCfg@{ECNetCfg}}
+\doxysubsubsection{\texorpdfstring{useDC}{useDC}}
+{\footnotesize\ttfamily bool E\+C\+Net\+Cfg\+::use\+DC}
+
+
+
+use\+D\+C使用\+D\+C同步，目前无效 
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{ecnetcfg_8h}{ecnetcfg.\+h}}\item 
+devices/\mbox{\hyperlink{ecnetcfg_8cpp}{ecnetcfg.\+cpp}}\end{DoxyCompactItemize}

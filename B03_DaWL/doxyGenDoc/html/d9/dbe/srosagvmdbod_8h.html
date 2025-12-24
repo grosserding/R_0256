@@ -1,0 +1,774 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: devices/srosagvmdbod.h 文件参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../dir_07b86ffc266b39efa5bbdc0e9fdb330a.html">devices</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#enum-members">枚举</a> &#124;
+<a href="#func-members">函数</a>  </div>
+  <div class="headertitle">
+<div class="title">srosagvmdbod.h 文件参考</div>  </div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;QVector&gt;</code><br />
+<code>#include &lt;set&gt;</code><br />
+<code>#include &quot;stdint.h&quot;</code><br />
+</div><div class="textblock"><div class="dynheader">
+srosagvmdbod.h 的引用(Include)关系图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../da/d24/srosagvmdbod_8h__incl.png" border="0" usemap="#devices_2srosagvmdbod_8h" alt=""/></div>
+<map name="devices_2srosagvmdbod_8h" id="devices_2srosagvmdbod_8h">
+<area shape="rect" title=" " alt="" coords="33,5,217,32"/>
+<area shape="rect" title=" " alt="" coords="5,80,80,107"/>
+<area shape="rect" title=" " alt="" coords="104,80,147,107"/>
+<area shape="rect" title=" " alt="" coords="171,80,242,107"/>
+</map>
+</div>
+</div><div class="textblock"><div class="dynheader">
+此图展示该文件直接或间接的被哪些文件引用了:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../df/dda/srosagvmdbod_8h__dep__incl.png" border="0" usemap="#devices_2srosagvmdbod_8hdep" alt=""/></div>
+<map name="devices_2srosagvmdbod_8hdep" id="devices_2srosagvmdbod_8hdep">
+<area shape="rect" title=" " alt="" coords="90,5,274,32"/>
+<area shape="rect" href="../../d9/dc3/srosagv_8h.html" title=" " alt="" coords="113,80,251,107"/>
+<area shape="rect" href="../../da/dc9/b03app_8h.html" title=" " alt="" coords="70,155,153,181"/>
+<area shape="rect" href="../../d5/d2f/srosagv_8cpp.html" title=" " alt="" coords="177,155,331,181"/>
+<area shape="rect" href="../../d7/dc1/b03app_8cpp.html" title=" " alt="" coords="5,229,103,256"/>
+<area shape="rect" href="../../df/d0a/main_8cpp.html" title=" " alt="" coords="127,229,210,256"/>
+</map>
+</div>
+</div>
+<p><a href="../../d9/dbe/srosagvmdbod_8h_source.html">浏览源代码.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/df6/structSrosAgvMdbOd__0xStruct.html">SrosAgvMdbOd_0xStruct</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The <a class="el" href="../../d1/df6/structSrosAgvMdbOd__0xStruct.html" title="The SrosAgvMdbOd_0xStruct struct 按手册实现线圈状态（只写）对象字典">SrosAgvMdbOd_0xStruct</a> struct 按手册实现线圈状态（只写）对象字典  <a href="../../d1/df6/structSrosAgvMdbOd__0xStruct.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/db4/structSrosAgvMdbOd__1xStruct.html">SrosAgvMdbOd_1xStruct</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The <a class="el" href="../../d9/db4/structSrosAgvMdbOd__1xStruct.html" title="The SrosAgvMdbOd_1xStruct struct 按手册离散输入状态（只读）对象字典">SrosAgvMdbOd_1xStruct</a> struct 按手册离散输入状态（只读）对象字典  <a href="../../d9/db4/structSrosAgvMdbOd__1xStruct.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/d01/structB32DataType.html">B32DataType</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/d3a/structSrosAgvMdbOd__3xStruct.html">SrosAgvMdbOd_3xStruct</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The <a class="el" href="../../d7/d3a/structSrosAgvMdbOd__3xStruct.html" title="The SrosAgvMdbOd_3xStruct struct 按手册实现输入寄存器（只读）对象字典">SrosAgvMdbOd_3xStruct</a> struct 按手册实现输入寄存器（只读）对象字典  <a href="../../d7/d3a/structSrosAgvMdbOd__3xStruct.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d35/structSrosAgvMdbOd__4xStruct.html">SrosAgvMdbOd_4xStruct</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">The <a class="el" href="../../d0/d35/structSrosAgvMdbOd__4xStruct.html" title="The SrosAgvMdbOd_4xStruct struct 按手册实现保持寄存器（只写）对象字典">SrosAgvMdbOd_4xStruct</a> struct 按手册实现保持寄存器（只写）对象字典  <a href="../../d0/d35/structSrosAgvMdbOd__4xStruct.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="enum-members"></a>
+枚举</h2></td></tr>
+<tr class="memitem:ad8fcf654f08d0ca133515ec70c25c1a9"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9">SysStaEnum</a> { <br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a07e60ba3c05639e3e4697d0536f4a3f8">SysStaInit</a> = 0x01, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a1f87269f5933dfdf326f4d0a992b8069">SysStaFree</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9acfe7aa5bacf6207201e9c7555ecebf93">SysStaWrong</a> = 0x03, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a832793ace7811b9a014882f612be1e90">SysstaStartPos</a> = 0x04, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9aac44a18bf1c2f7066c5bdf3d655a340a">SysstaNavigationInit</a> = 0x05, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a59a188516688a11292838359fea2e4eb">sysstaNavigationPath</a> = 0x06, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9aad5f79e6d32884a69fe12998162e8d0c">SysstaWaitReachLoca</a> = 0x07, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9ab3457c0d8f62334060da274212292f9f">SysstaObstacleDecele</a> = 0x08, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a1a66c785ce0175a122e6330d71ae88ed">SysStaNavigationRedis</a> = 0x09, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a8e13663ecd53cf2a6b7d5158a199abd8">SysstaObstacleStopMove</a> = 0x0A, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a617099f8afae003c6d6037789d4f5581">SysstaUnableReachLoca</a> =0x0B, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a9648447f954a939b7f964c6c215734b2">SysstaInitExecutionPath</a> = 0x0E, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a7004cda4fbda8dcbdbb3966f4ec936d9">SysstaWaitExecutionEnd</a> = 0x0F, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9aa6713f1e9d997aedf22bb73db827b3e9">SysstaObstaclePathDecele</a> = 0x10, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a8e9d5539addcfbf02c8a12400b101b39">SysstaObstaclePathStopMove</a> = 0x11, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9a08cb9a2efd166a86d8c70438795c8310">SysStaUnaleTargetPos</a> = 0x12
+<br />
+ }</td></tr>
+<tr class="memdesc:ad8fcf654f08d0ca133515ec70c25c1a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">The SysStaEnum Enum 输入寄存器30001的系统状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9">更多...</a><br /></td></tr>
+<tr class="separator:ad8fcf654f08d0ca133515ec70c25c1a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abadac65012ba34d85df288f8fe39fa8b"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#abadac65012ba34d85df288f8fe39fa8b">PosStaEnum</a> { <br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#abadac65012ba34d85df288f8fe39fa8ba22da643e07972b8bed75f305f89bb0e5">PosStaNoStart</a> = 0x01, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#abadac65012ba34d85df288f8fe39fa8ba247f15c0976f9837218dc362be52b15f">PosstaInit</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#abadac65012ba34d85df288f8fe39fa8ba1a9d5ce78b03d7cf060a6513157573ad">PosStaPosSuccess</a> = 0x03, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#abadac65012ba34d85df288f8fe39fa8ba15fbfa45e003ceac96fa71d055686e4a">PosstaReposition</a> = 0x04, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#abadac65012ba34d85df288f8fe39fa8ba4766b2fdfcdb4e5bad7d071991184e2f">PosstaPosWrongRestart</a> = 0x05
+<br />
+ }</td></tr>
+<tr class="memdesc:abadac65012ba34d85df288f8fe39fa8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The PosStaEnum enum 输入寄存器30002的定位状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#abadac65012ba34d85df288f8fe39fa8b">更多...</a><br /></td></tr>
+<tr class="separator:abadac65012ba34d85df288f8fe39fa8b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a156a1046c3eeebc8f96071c662f68180"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180">MotionActStaEnum</a> { <br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180ae9985e5fd8c0cc9a78f49e8fc9e43656">MotionActStaInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180ad479462a3c663bceaab6aa02ba7c121d">MotionActStaNotMotion</a> = 0x01, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180acde9bd060ece52e99abf94a568096b84">MotionActStaRunning</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180a3628a753c3c7f1d258ce391ef2652a33">MotionActStaPause</a> = 0x03, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180a37adbb805379ae0733b0ed2172070146">MotionActStaObstaclesSlow</a> = 0x04, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180a20d4304e7a1f423ea070779ec5b16ad2">MotionActStaobstaclesPause</a> = 0x05
+<br />
+ }</td></tr>
+<tr class="memdesc:a156a1046c3eeebc8f96071c662f68180"><td class="mdescLeft">&#160;</td><td class="mdescRight">The MotionActStaEnum enum 输入寄存器30010的运动状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180">更多...</a><br /></td></tr>
+<tr class="separator:a156a1046c3eeebc8f96071c662f68180"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a14d4a961fdd0bef70098311c483e8723"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723">NavigationStaEnum</a> { <br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723a3a2baa7faa0c911f6079593ba33856dd">NavigationStaInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723a85fc0b7092c2e6f2019d514c48428a09">NavigationStaWaitStart</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723a0f6c5e0d4d18284ddfcf055e2cde7e8b">NavigationStaRunning</a> = 0x03, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723a3618938eab802301cfe3c6f9070baf3d">NavigationStaPause</a> = 0x04, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723a140e2401ba25c1beb5198d4f65cd9df3">NavigationStaEnd</a> = 0x05, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723af11af5a847ec6fb797549a320832dd8c">NavigationStaCancel</a> = 0x06
+<br />
+ }</td></tr>
+<tr class="memdesc:a14d4a961fdd0bef70098311c483e8723"><td class="mdescLeft">&#160;</td><td class="mdescRight">The NavigationStaEnum enum 输入寄存器30011的导航任务状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723">更多...</a><br /></td></tr>
+<tr class="separator:a14d4a961fdd0bef70098311c483e8723"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5984931253ac1e40ceb40d50a5247848"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848">ActionStaEnum</a> { <br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848a3b1b344c0778ecc34be7efda5970bc71">ActionStaInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848aaacdf33b53b3e2f78e6dd2e406689de7">ActionStaWaitStart</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848a621abdc239a4882298943afac8ec7639">ActionStaRunning</a> = 0x03, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848acf6ff7be735621e5a5d6109c84445676">ActionStaPause</a> = 0x04, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848a8167981c0c2324ecbd8be87b026ecb46">ActionStaaEnd</a> = 0x05, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848aba42adc55907fe124c389980c5fff418">ActionStaCancel</a> = 0x06
+<br />
+ }</td></tr>
+<tr class="memdesc:a5984931253ac1e40ceb40d50a5247848"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ActionStaEnum enum 输入寄存器30012的动作任务状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848">更多...</a><br /></td></tr>
+<tr class="separator:a5984931253ac1e40ceb40d50a5247848"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f8d4cfc4ebe14233de0baca8c51a6e6"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a7f8d4cfc4ebe14233de0baca8c51a6e6">OperationStaEnum</a> { <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a7f8d4cfc4ebe14233de0baca8c51a6e6a2a5b3ac112c09f1e97f605552d873637">OperationStaNoUsed</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a7f8d4cfc4ebe14233de0baca8c51a6e6abd3315720a22bf64284f4ca8853ce8f6">OperationstaAuto</a> = 0x01, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a7f8d4cfc4ebe14233de0baca8c51a6e6a29563c2bc053124d1fcebc5885d54365">OperationStaMannul</a> = 0x02
+ }</td></tr>
+<tr class="memdesc:a7f8d4cfc4ebe14233de0baca8c51a6e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">The OperationStaEnum enum 输入寄存器30016的操作状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#a7f8d4cfc4ebe14233de0baca8c51a6e6">更多...</a><br /></td></tr>
+<tr class="separator:a7f8d4cfc4ebe14233de0baca8c51a6e6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a923702138434b74bfbf856114d8b5ff3"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a923702138434b74bfbf856114d8b5ff3">BatteryStaEnum</a> { <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a923702138434b74bfbf856114d8b5ff3a5e1204d275721bf44e5cc4eb48bf8802">BatteryStaInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a923702138434b74bfbf856114d8b5ff3a0e24bc3999fbad4c235e9cc4adab3d20">BatteryStaCharge</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a923702138434b74bfbf856114d8b5ff3a87a23a4ab70364102184c3b97674bc3f">BatteryStaNotCharge</a> = 0x03
+ }</td></tr>
+<tr class="memdesc:a923702138434b74bfbf856114d8b5ff3"><td class="mdescLeft">&#160;</td><td class="mdescRight">The BatteryStaEnum enum 输入寄存器30038的当前电池状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#a923702138434b74bfbf856114d8b5ff3">更多...</a><br /></td></tr>
+<tr class="separator:a923702138434b74bfbf856114d8b5ff3"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0d846f926ec2f6e62bf48c6b13c8e026"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026">MissionRunStaEnum</a> { <br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026a45a2835e5356da9d60b840aba630e576">MissionRunStaInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026a5edce8bf5dbcff3e4a66d97d710e76aa">MissionRunStaNotStart</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026a07d907bee6083e523c718b395e90235a">MissionRunStaExecute</a> = 0x03, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026a81f37da4503c863d95d7c5ac2a7c9d27">MissionRunStaPause</a> = 0x04, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026a0ef21c6c65695f7385af11807dc82d73">MissionRunStaEnd</a> = 0x05, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026a28875f459ea067f400bab575632cc827">MissionRunStaCancel</a> = 0x06
+<br />
+ }</td></tr>
+<tr class="memdesc:a0d846f926ec2f6e62bf48c6b13c8e026"><td class="mdescLeft">&#160;</td><td class="mdescRight">The MissionRunstaEnum enum 输入寄存器30099的Mission运动状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026">更多...</a><br /></td></tr>
+<tr class="separator:a0d846f926ec2f6e62bf48c6b13c8e026"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af557fd1fa541b3f68c106d7f652d8f25"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af557fd1fa541b3f68c106d7f652d8f25">MissionRunResEnum</a> { <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af557fd1fa541b3f68c106d7f652d8f25ae7e636ed1193fe4ffde46df5b9a98dfa">MissionRunResInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af557fd1fa541b3f68c106d7f652d8f25a4f63158ce7f210775ced07acc64b0d3d">MissionRunResSuccess</a> = 0x01, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af557fd1fa541b3f68c106d7f652d8f25a9dcc6243d222990b1e8b252abbb7d231">MissionRunResCancel</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af557fd1fa541b3f68c106d7f652d8f25ad225723352af97560d6bab443f158fca">MissionRunResWrong</a> = 0x03
+ }</td></tr>
+<tr class="memdesc:af557fd1fa541b3f68c106d7f652d8f25"><td class="mdescLeft">&#160;</td><td class="mdescRight">The MissionRunResEnum enum 输入寄存器30100的Mission执行结果  <a href="../../d9/dbe/srosagvmdbod_8h.html#af557fd1fa541b3f68c106d7f652d8f25">更多...</a><br /></td></tr>
+<tr class="separator:af557fd1fa541b3f68c106d7f652d8f25"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a08bf3c4cbdf1a91c4db8254eb641c320"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320">MotionStaEnum</a> { <br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320a17b79c792b7e41c52adc181de68b0ab8">MotionStaInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320a13048c4a903905c201a83930d2140d7d">MotionStaWaitExecute</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320acb5fa5069bf49f67014f16c31775af03">MotionStaExecute</a> = 0x03, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320aefd42d308acdfca11ab7a5b1f89e70dd">MotionStaPause</a> = 0x04, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320a96f3c55ec5901c6f6f415411682e608e">MotionStaRes</a> = 0x05, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320a9af8f289ffcfada81047602fd811a101">MotionStaCancel</a> = 0x06, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320a8a3b807490c2d7e7e7bf7058313c9381">MotionStaControl</a> = 0x08
+<br />
+ }</td></tr>
+<tr class="memdesc:a08bf3c4cbdf1a91c4db8254eb641c320"><td class="mdescLeft">&#160;</td><td class="mdescRight">The MotionstaEnum enum 输入寄存器30113的运动状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320">更多...</a><br /></td></tr>
+<tr class="separator:a08bf3c4cbdf1a91c4db8254eb641c320"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1de0e514985d33e57bae342074bbcc2"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af1de0e514985d33e57bae342074bbcc2">MobTaskResEnum</a> { <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af1de0e514985d33e57bae342074bbcc2a919c95633d7ea518c8450236f0680fd6">MobTaskResInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af1de0e514985d33e57bae342074bbcc2a517352fc7fe680de2ea6a621d17e0465">MobTaskResSuccess</a> = 0x01, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af1de0e514985d33e57bae342074bbcc2a312ef5e9764fdd0376eb139e343c50b5">MobTaskResCancel</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af1de0e514985d33e57bae342074bbcc2a0502acf377873cfbc82a01e1eeb8498d">MobTaskResWrong</a> = 0x03
+ }</td></tr>
+<tr class="memdesc:af1de0e514985d33e57bae342074bbcc2"><td class="mdescLeft">&#160;</td><td class="mdescRight">The MobileTaskResEnum enum 输入寄存器30122的移动任务结果  <a href="../../d9/dbe/srosagvmdbod_8h.html#af1de0e514985d33e57bae342074bbcc2">更多...</a><br /></td></tr>
+<tr class="separator:af1de0e514985d33e57bae342074bbcc2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adef4a421c8b0a8e12b605818c0ba4b18"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18">ActionTaskStaEnum</a> { <br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18a6b10f96e8b7affd64c51112cd18cf52b">ActionTaskStaInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18aac2ff3eac87a3f1f12f2677a183212b4">ActionTaskStaWaitExecute</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18af9ee8284b7c16e7f8ea5c237bd395ace">ActionTaskStaExecute</a> = 0x03, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18a79c5299ab8c804a31320eec93a4fc2a5">ActionTaskStaPause</a> = 0x04, 
+<br />
+&#160;&#160;<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18a12fda0ac9929738862482afcd2798fd4">ActionTaskStaRes</a> = 0x05, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18a305599d9aba9c8fa0e66e8682c2ca61f">ActionTaskStaCancel</a> = 0x06
+<br />
+ }</td></tr>
+<tr class="memdesc:adef4a421c8b0a8e12b605818c0ba4b18"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ActionTaskStaEnum enum 输入寄存器30129的动作任务状态  <a href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18">更多...</a><br /></td></tr>
+<tr class="separator:adef4a421c8b0a8e12b605818c0ba4b18"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab9abc8e82fe008a9bb7687e9f93ed505"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ab9abc8e82fe008a9bb7687e9f93ed505">ActionTaskResEnum</a> { <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ab9abc8e82fe008a9bb7687e9f93ed505aa542d176dd73ae528436984584ad87aa">ActionTaskResInvalid</a> = 0x00, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ab9abc8e82fe008a9bb7687e9f93ed505ae64670e3c25efcc0e18b64b75daf3e79">ActionTaskResSuccess</a> = 0x01, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ab9abc8e82fe008a9bb7687e9f93ed505a7a117574ad11c9be4e251796d013e8e8">ActionTaskResCancel</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ab9abc8e82fe008a9bb7687e9f93ed505abaceb59b78e29c02caa9492c28bda9e1">ActionTaskResWrong</a> = 0x03
+ }</td></tr>
+<tr class="memdesc:ab9abc8e82fe008a9bb7687e9f93ed505"><td class="mdescLeft">&#160;</td><td class="mdescRight">The ActionTaskResEnum enum 输入寄存器30138的动作任务结果  <a href="../../d9/dbe/srosagvmdbod_8h.html#ab9abc8e82fe008a9bb7687e9f93ed505">更多...</a><br /></td></tr>
+<tr class="separator:ab9abc8e82fe008a9bb7687e9f93ed505"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5fd163a8c98fb90e7464cadd7786de0f"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5fd163a8c98fb90e7464cadd7786de0f">SetObsStraEnum</a> { <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5fd163a8c98fb90e7464cadd7786de0fa8457e5a5d216eec47d4c1d47a6b8eced">SetObsStraPauseMove</a> = 0x01, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5fd163a8c98fb90e7464cadd7786de0fa48da47cbe82e19b73a3602d38fbcc958">SetObsStraReplan</a> = 0x02, 
+<a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5fd163a8c98fb90e7464cadd7786de0fad1086fec069f21a18e43f22ce85a6017">SetObsStraNoavoid</a> = 0x10
+ }</td></tr>
+<tr class="memdesc:a5fd163a8c98fb90e7464cadd7786de0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">The SetObsStraEnum enum 保持寄存器40016的设置避障策略 注：设置避障策略只是暂时保存在modbus模块中，所有的移动任务都用这个避障策略。 同理在Matrix上显示的避障策略也只是保存在Matrix上的，所以统一时刻两处的臂章策略可能不一样。  <a href="../../d9/dbe/srosagvmdbod_8h.html#a5fd163a8c98fb90e7464cadd7786de0f">更多...</a><br /></td></tr>
+<tr class="separator:a5fd163a8c98fb90e7464cadd7786de0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="func-members"></a>
+函数</h2></td></tr>
+<tr class="memitem:a0968b915a7f3b3113dda754f4858187c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0968b915a7f3b3113dda754f4858187c">handle32BitSwapFor3xStruct</a> (QVector&lt; uint16_t &gt; &amp;modbusValues, int offset=0)</td></tr>
+<tr class="separator:a0968b915a7f3b3113dda754f4858187c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a675f5e620712b003a451670dab0bd37c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a675f5e620712b003a451670dab0bd37c">handle32BitSwapFor4xStruct</a> (QVector&lt; uint16_t &gt; &amp;modbusValues, int offset=0)</td></tr>
+<tr class="separator:a675f5e620712b003a451670dab0bd37c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">枚举类型说明</h2>
+<a id="a5984931253ac1e40ceb40d50a5247848"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5984931253ac1e40ceb40d50a5247848">&#9670;&nbsp;</a></span>ActionStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5984931253ac1e40ceb40d50a5247848">ActionStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The ActionStaEnum enum 输入寄存器30012的动作任务状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a5984931253ac1e40ceb40d50a5247848a3b1b344c0778ecc34be7efda5970bc71"></a>ActionStaInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5984931253ac1e40ceb40d50a5247848aaacdf33b53b3e2f78e6dd2e406689de7"></a>ActionStaWaitStart&#160;</td><td class="fielddoc"><p>0x02：等待开始执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5984931253ac1e40ceb40d50a5247848a621abdc239a4882298943afac8ec7639"></a>ActionStaRunning&#160;</td><td class="fielddoc"><p>0x03：正在执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5984931253ac1e40ceb40d50a5247848acf6ff7be735621e5a5d6109c84445676"></a>ActionStaPause&#160;</td><td class="fielddoc"><p>0x04：暂停执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5984931253ac1e40ceb40d50a5247848a8167981c0c2324ecbd8be87b026ecb46"></a>ActionStaaEnd&#160;</td><td class="fielddoc"><p>0x05：执行结束 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5984931253ac1e40ceb40d50a5247848aba42adc55907fe124c389980c5fff418"></a>ActionStaCancel&#160;</td><td class="fielddoc"><p>0x06：正在取消 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="ab9abc8e82fe008a9bb7687e9f93ed505"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab9abc8e82fe008a9bb7687e9f93ed505">&#9670;&nbsp;</a></span>ActionTaskResEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ab9abc8e82fe008a9bb7687e9f93ed505">ActionTaskResEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The ActionTaskResEnum enum 输入寄存器30138的动作任务结果 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="ab9abc8e82fe008a9bb7687e9f93ed505aa542d176dd73ae528436984584ad87aa"></a>ActionTaskResInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab9abc8e82fe008a9bb7687e9f93ed505ae64670e3c25efcc0e18b64b75daf3e79"></a>ActionTaskResSuccess&#160;</td><td class="fielddoc"><p>0x01：任务执行成功 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab9abc8e82fe008a9bb7687e9f93ed505a7a117574ad11c9be4e251796d013e8e8"></a>ActionTaskResCancel&#160;</td><td class="fielddoc"><p>0x02：任务取消 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab9abc8e82fe008a9bb7687e9f93ed505abaceb59b78e29c02caa9492c28bda9e1"></a>ActionTaskResWrong&#160;</td><td class="fielddoc"><p>0x03：任务执行出错 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="adef4a421c8b0a8e12b605818c0ba4b18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adef4a421c8b0a8e12b605818c0ba4b18">&#9670;&nbsp;</a></span>ActionTaskStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#adef4a421c8b0a8e12b605818c0ba4b18">ActionTaskStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The ActionTaskStaEnum enum 输入寄存器30129的动作任务状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="adef4a421c8b0a8e12b605818c0ba4b18a6b10f96e8b7affd64c51112cd18cf52b"></a>ActionTaskStaInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adef4a421c8b0a8e12b605818c0ba4b18aac2ff3eac87a3f1f12f2677a183212b4"></a>ActionTaskStaWaitExecute&#160;</td><td class="fielddoc"><p>0x02：等待开始执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adef4a421c8b0a8e12b605818c0ba4b18af9ee8284b7c16e7f8ea5c237bd395ace"></a>ActionTaskStaExecute&#160;</td><td class="fielddoc"><p>0x03：正在执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adef4a421c8b0a8e12b605818c0ba4b18a79c5299ab8c804a31320eec93a4fc2a5"></a>ActionTaskStaPause&#160;</td><td class="fielddoc"><p>0x04：暂停执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adef4a421c8b0a8e12b605818c0ba4b18a12fda0ac9929738862482afcd2798fd4"></a>ActionTaskStaRes&#160;</td><td class="fielddoc"><p>0x05：执行结束 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="adef4a421c8b0a8e12b605818c0ba4b18a305599d9aba9c8fa0e66e8682c2ca61f"></a>ActionTaskStaCancel&#160;</td><td class="fielddoc"><p>0x06：正在取消 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a923702138434b74bfbf856114d8b5ff3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a923702138434b74bfbf856114d8b5ff3">&#9670;&nbsp;</a></span>BatteryStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a923702138434b74bfbf856114d8b5ff3">BatteryStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The BatteryStaEnum enum 输入寄存器30038的当前电池状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a923702138434b74bfbf856114d8b5ff3a5e1204d275721bf44e5cc4eb48bf8802"></a>BatteryStaInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a923702138434b74bfbf856114d8b5ff3a0e24bc3999fbad4c235e9cc4adab3d20"></a>BatteryStaCharge&#160;</td><td class="fielddoc"><p>0x02：正在充电 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a923702138434b74bfbf856114d8b5ff3a87a23a4ab70364102184c3b97674bc3f"></a>BatteryStaNotCharge&#160;</td><td class="fielddoc"><p>0x03：未充电 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="af557fd1fa541b3f68c106d7f652d8f25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af557fd1fa541b3f68c106d7f652d8f25">&#9670;&nbsp;</a></span>MissionRunResEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af557fd1fa541b3f68c106d7f652d8f25">MissionRunResEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The MissionRunResEnum enum 输入寄存器30100的Mission执行结果 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="af557fd1fa541b3f68c106d7f652d8f25ae7e636ed1193fe4ffde46df5b9a98dfa"></a>MissionRunResInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af557fd1fa541b3f68c106d7f652d8f25a4f63158ce7f210775ced07acc64b0d3d"></a>MissionRunResSuccess&#160;</td><td class="fielddoc"><p>0x01：任务执行成功 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af557fd1fa541b3f68c106d7f652d8f25a9dcc6243d222990b1e8b252abbb7d231"></a>MissionRunResCancel&#160;</td><td class="fielddoc"><p>0x02：任务取消 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af557fd1fa541b3f68c106d7f652d8f25ad225723352af97560d6bab443f158fca"></a>MissionRunResWrong&#160;</td><td class="fielddoc"><p>0x03：任务执行出错 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a0d846f926ec2f6e62bf48c6b13c8e026"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0d846f926ec2f6e62bf48c6b13c8e026">&#9670;&nbsp;</a></span>MissionRunStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a0d846f926ec2f6e62bf48c6b13c8e026">MissionRunStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The MissionRunstaEnum enum 输入寄存器30099的Mission运动状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a0d846f926ec2f6e62bf48c6b13c8e026a45a2835e5356da9d60b840aba630e576"></a>MissionRunStaInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0d846f926ec2f6e62bf48c6b13c8e026a5edce8bf5dbcff3e4a66d97d710e76aa"></a>MissionRunStaNotStart&#160;</td><td class="fielddoc"><p>0x02：任务在队列中，但是又还没有启动的状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0d846f926ec2f6e62bf48c6b13c8e026a07d907bee6083e523c718b395e90235a"></a>MissionRunStaExecute&#160;</td><td class="fielddoc"><p>0x03：正在执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0d846f926ec2f6e62bf48c6b13c8e026a81f37da4503c863d95d7c5ac2a7c9d27"></a>MissionRunStaPause&#160;</td><td class="fielddoc"><p>0x04：暂停执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0d846f926ec2f6e62bf48c6b13c8e026a0ef21c6c65695f7385af11807dc82d73"></a>MissionRunStaEnd&#160;</td><td class="fielddoc"><p>0x05：执行结束 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a0d846f926ec2f6e62bf48c6b13c8e026a28875f459ea067f400bab575632cc827"></a>MissionRunStaCancel&#160;</td><td class="fielddoc"><p>0x06：正在取消 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="af1de0e514985d33e57bae342074bbcc2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1de0e514985d33e57bae342074bbcc2">&#9670;&nbsp;</a></span>MobTaskResEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#af1de0e514985d33e57bae342074bbcc2">MobTaskResEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The MobileTaskResEnum enum 输入寄存器30122的移动任务结果 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="af1de0e514985d33e57bae342074bbcc2a919c95633d7ea518c8450236f0680fd6"></a>MobTaskResInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af1de0e514985d33e57bae342074bbcc2a517352fc7fe680de2ea6a621d17e0465"></a>MobTaskResSuccess&#160;</td><td class="fielddoc"><p>0x01：任务执行成功 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af1de0e514985d33e57bae342074bbcc2a312ef5e9764fdd0376eb139e343c50b5"></a>MobTaskResCancel&#160;</td><td class="fielddoc"><p>0x02：任务取消 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="af1de0e514985d33e57bae342074bbcc2a0502acf377873cfbc82a01e1eeb8498d"></a>MobTaskResWrong&#160;</td><td class="fielddoc"><p>0x03：任务执行出错 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a156a1046c3eeebc8f96071c662f68180"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a156a1046c3eeebc8f96071c662f68180">&#9670;&nbsp;</a></span>MotionActStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a156a1046c3eeebc8f96071c662f68180">MotionActStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The MotionActStaEnum enum 输入寄存器30010的运动状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a156a1046c3eeebc8f96071c662f68180ae9985e5fd8c0cc9a78f49e8fc9e43656"></a>MotionActStaInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a156a1046c3eeebc8f96071c662f68180ad479462a3c663bceaab6aa02ba7c121d"></a>MotionActStaNotMotion&#160;</td><td class="fielddoc"><p>0x01：未运动 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a156a1046c3eeebc8f96071c662f68180acde9bd060ece52e99abf94a568096b84"></a>MotionActStaRunning&#160;</td><td class="fielddoc"><p>0x02：正在正常运动中 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a156a1046c3eeebc8f96071c662f68180a3628a753c3c7f1d258ce391ef2652a33"></a>MotionActStaPause&#160;</td><td class="fielddoc"><p>0x03：手动暂停 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a156a1046c3eeebc8f96071c662f68180a37adbb805379ae0733b0ed2172070146"></a>MotionActStaObstaclesSlow&#160;</td><td class="fielddoc"><p>0x04：遇到障碍物减速运行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a156a1046c3eeebc8f96071c662f68180a20d4304e7a1f423ea070779ec5b16ad2"></a>MotionActStaobstaclesPause&#160;</td><td class="fielddoc"><p>0x05：遇到障碍物暂停运动 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a08bf3c4cbdf1a91c4db8254eb641c320"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a08bf3c4cbdf1a91c4db8254eb641c320">&#9670;&nbsp;</a></span>MotionStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a08bf3c4cbdf1a91c4db8254eb641c320">MotionStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The MotionstaEnum enum 输入寄存器30113的运动状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a08bf3c4cbdf1a91c4db8254eb641c320a17b79c792b7e41c52adc181de68b0ab8"></a>MotionStaInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a08bf3c4cbdf1a91c4db8254eb641c320a13048c4a903905c201a83930d2140d7d"></a>MotionStaWaitExecute&#160;</td><td class="fielddoc"><p>0x02：等待开始执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a08bf3c4cbdf1a91c4db8254eb641c320acb5fa5069bf49f67014f16c31775af03"></a>MotionStaExecute&#160;</td><td class="fielddoc"><p>0x03：正在执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a08bf3c4cbdf1a91c4db8254eb641c320aefd42d308acdfca11ab7a5b1f89e70dd"></a>MotionStaPause&#160;</td><td class="fielddoc"><p>0x04：暂停执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a08bf3c4cbdf1a91c4db8254eb641c320a96f3c55ec5901c6f6f415411682e608e"></a>MotionStaRes&#160;</td><td class="fielddoc"><p>0x05：执行结束 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a08bf3c4cbdf1a91c4db8254eb641c320a9af8f289ffcfada81047602fd811a101"></a>MotionStaCancel&#160;</td><td class="fielddoc"><p>0x06：正在取消 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a08bf3c4cbdf1a91c4db8254eb641c320a8a3b807490c2d7e7e7bf7058313c9381"></a>MotionStaControl&#160;</td><td class="fielddoc"><p>0x08：交通管制 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a14d4a961fdd0bef70098311c483e8723"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a14d4a961fdd0bef70098311c483e8723">&#9670;&nbsp;</a></span>NavigationStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a14d4a961fdd0bef70098311c483e8723">NavigationStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The NavigationStaEnum enum 输入寄存器30011的导航任务状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a14d4a961fdd0bef70098311c483e8723a3a2baa7faa0c911f6079593ba33856dd"></a>NavigationStaInvalid&#160;</td><td class="fielddoc"><p>0x00：无效状态 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a14d4a961fdd0bef70098311c483e8723a85fc0b7092c2e6f2019d514c48428a09"></a>NavigationStaWaitStart&#160;</td><td class="fielddoc"><p>0x02：等待开始执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a14d4a961fdd0bef70098311c483e8723a0f6c5e0d4d18284ddfcf055e2cde7e8b"></a>NavigationStaRunning&#160;</td><td class="fielddoc"><p>0x03：正在执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a14d4a961fdd0bef70098311c483e8723a3618938eab802301cfe3c6f9070baf3d"></a>NavigationStaPause&#160;</td><td class="fielddoc"><p>0x04：暂停执行 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a14d4a961fdd0bef70098311c483e8723a140e2401ba25c1beb5198d4f65cd9df3"></a>NavigationStaEnd&#160;</td><td class="fielddoc"><p>0x05：执行结束 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a14d4a961fdd0bef70098311c483e8723af11af5a847ec6fb797549a320832dd8c"></a>NavigationStaCancel&#160;</td><td class="fielddoc"><p>0x06：正在取消 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a7f8d4cfc4ebe14233de0baca8c51a6e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f8d4cfc4ebe14233de0baca8c51a6e6">&#9670;&nbsp;</a></span>OperationStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a7f8d4cfc4ebe14233de0baca8c51a6e6">OperationStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The OperationStaEnum enum 输入寄存器30016的操作状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a7f8d4cfc4ebe14233de0baca8c51a6e6a2a5b3ac112c09f1e97f605552d873637"></a>OperationStaNoUsed&#160;</td><td class="fielddoc"><p>0x00：状态不可用 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a7f8d4cfc4ebe14233de0baca8c51a6e6abd3315720a22bf64284f4ca8853ce8f6"></a>OperationstaAuto&#160;</td><td class="fielddoc"><p>0x01：自动控制模式 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a7f8d4cfc4ebe14233de0baca8c51a6e6a29563c2bc053124d1fcebc5885d54365"></a>OperationStaMannul&#160;</td><td class="fielddoc"><p>0x02：手动控制模式 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="abadac65012ba34d85df288f8fe39fa8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abadac65012ba34d85df288f8fe39fa8b">&#9670;&nbsp;</a></span>PosStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#abadac65012ba34d85df288f8fe39fa8b">PosStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The PosStaEnum enum 输入寄存器30002的定位状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="abadac65012ba34d85df288f8fe39fa8ba22da643e07972b8bed75f305f89bb0e5"></a>PosStaNoStart&#160;</td><td class="fielddoc"><p>0x01：定位未启动 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="abadac65012ba34d85df288f8fe39fa8ba247f15c0976f9837218dc362be52b15f"></a>PosstaInit&#160;</td><td class="fielddoc"><p>0x02：定位正在初始化 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="abadac65012ba34d85df288f8fe39fa8ba1a9d5ce78b03d7cf060a6513157573ad"></a>PosStaPosSuccess&#160;</td><td class="fielddoc"><p>0x03：定位成功 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="abadac65012ba34d85df288f8fe39fa8ba15fbfa45e003ceac96fa71d055686e4a"></a>PosstaReposition&#160;</td><td class="fielddoc"><p>0x04：正在重定位 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="abadac65012ba34d85df288f8fe39fa8ba4766b2fdfcdb4e5bad7d071991184e2f"></a>PosstaPosWrongRestart&#160;</td><td class="fielddoc"><p>0x05：定位错误，需要重新启动定位 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="a5fd163a8c98fb90e7464cadd7786de0f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5fd163a8c98fb90e7464cadd7786de0f">&#9670;&nbsp;</a></span>SetObsStraEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#a5fd163a8c98fb90e7464cadd7786de0f">SetObsStraEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The SetObsStraEnum enum 保持寄存器40016的设置避障策略 注：设置避障策略只是暂时保存在modbus模块中，所有的移动任务都用这个避障策略。 同理在Matrix上显示的避障策略也只是保存在Matrix上的，所以统一时刻两处的臂章策略可能不一样。 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a5fd163a8c98fb90e7464cadd7786de0fa8457e5a5d216eec47d4c1d47a6b8eced"></a>SetObsStraPauseMove&#160;</td><td class="fielddoc"><p>0x01：暂停运动直至障碍消失 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5fd163a8c98fb90e7464cadd7786de0fa48da47cbe82e19b73a3602d38fbcc958"></a>SetObsStraReplan&#160;</td><td class="fielddoc"><p>0x02：重新规划路径绕过障碍 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a5fd163a8c98fb90e7464cadd7786de0fad1086fec069f21a18e43f22ce85a6017"></a>SetObsStraNoavoid&#160;</td><td class="fielddoc"><p>0x10：不避障（可能导致事故，谨慎使用，自由导航有效 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<a id="ad8fcf654f08d0ca133515ec70c25c1a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad8fcf654f08d0ca133515ec70c25c1a9">&#9670;&nbsp;</a></span>SysStaEnum</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../d9/dbe/srosagvmdbod_8h.html#ad8fcf654f08d0ca133515ec70c25c1a9">SysStaEnum</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>The SysStaEnum Enum 输入寄存器30001的系统状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a07e60ba3c05639e3e4697d0536f4a3f8"></a>SysStaInit&#160;</td><td class="fielddoc"><p>0x01：系统正在初始化 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a1f87269f5933dfdf326f4d0a992b8069"></a>SysStaFree&#160;</td><td class="fielddoc"><p>0x02：系统空闲 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9acfe7aa5bacf6207201e9c7555ecebf93"></a>SysStaWrong&#160;</td><td class="fielddoc"><p>0x03：系统出错 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a832793ace7811b9a014882f612be1e90"></a>SysstaStartPos&#160;</td><td class="fielddoc"><p>0x04：正在启动定位 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9aac44a18bf1c2f7066c5bdf3d655a340a"></a>SysstaNavigationInit&#160;</td><td class="fielddoc"><p>0x05：导航正在初始化 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a59a188516688a11292838359fea2e4eb"></a>sysstaNavigationPath&#160;</td><td class="fielddoc"><p>0x06：导航正在寻路 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9aad5f79e6d32884a69fe12998162e8d0c"></a>SysstaWaitReachLoca&#160;</td><td class="fielddoc"><p>0x07：正在等待到达目标位置 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9ab3457c0d8f62334060da274212292f9f"></a>SysstaObstacleDecele&#160;</td><td class="fielddoc"><p>0x08：检测到障碍，减速 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a1a66c785ce0175a122e6330d71ae88ed"></a>SysStaNavigationRedis&#160;</td><td class="fielddoc"><p>0x09：导航正在重新寻路 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a8e13663ecd53cf2a6b7d5158a199abd8"></a>SysstaObstacleStopMove&#160;</td><td class="fielddoc"><p>0x0A：遇到障碍暂停运动 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a617099f8afae003c6d6037789d4f5581"></a>SysstaUnableReachLoca&#160;</td><td class="fielddoc"><p>0x0B：无法抵达目标位置 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a9648447f954a939b7f964c6c215734b2"></a>SysstaInitExecutionPath&#160;</td><td class="fielddoc"><p>0x0E:正在初始化执行固定路径 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a7004cda4fbda8dcbdbb3966f4ec936d9"></a>SysstaWaitExecutionEnd&#160;</td><td class="fielddoc"><p>0x0F:正在等待固定路径执行结束 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9aa6713f1e9d997aedf22bb73db827b3e9"></a>SysstaObstaclePathDecele&#160;</td><td class="fielddoc"><p>0x10:执行固定路径检测到障碍,减速前进 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a8e9d5539addcfbf02c8a12400b101b39"></a>SysstaObstaclePathStopMove&#160;</td><td class="fielddoc"><p>0x11:执行固定路径遇到障碍暂停运动 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ad8fcf654f08d0ca133515ec70c25c1a9a08cb9a2efd166a86d8c70438795c8310"></a>SysStaUnaleTargetPos&#160;</td><td class="fielddoc"><p>0x12:无法检测到目标地点 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">函数说明</h2>
+<a id="a0968b915a7f3b3113dda754f4858187c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0968b915a7f3b3113dda754f4858187c">&#9670;&nbsp;</a></span>handle32BitSwapFor3xStruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void handle32BitSwapFor3xStruct </td>
+          <td>(</td>
+          <td class="paramtype">QVector&lt; uint16_t &gt; &amp;&#160;</td>
+          <td class="paramname"><em>modbusValues</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>offset</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a675f5e620712b003a451670dab0bd37c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a675f5e620712b003a451670dab0bd37c">&#9670;&nbsp;</a></span>handle32BitSwapFor4xStruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void handle32BitSwapFor4xStruct </td>
+          <td>(</td>
+          <td class="paramtype">QVector&lt; uint16_t &gt; &amp;&#160;</td>
+          <td class="paramname"><em>modbusValues</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>offset</em> = <code>0</code>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

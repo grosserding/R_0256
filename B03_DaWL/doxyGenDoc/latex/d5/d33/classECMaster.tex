@@ -1,0 +1,426 @@
+\hypertarget{classECMaster}{}\doxysection{E\+C\+Master类 参考}
+\label{classECMaster}\index{ECMaster@{ECMaster}}
+
+
+\mbox{\hyperlink{classECMaster}{E\+C\+Master}} 定义抽象\+Ether\+C\+A\+T主站提供的接口，以便于进一步通过\+Igh/\+S\+O\+E\+M/\+K\+P\+A等主站 实现对应功能  
+
+
+
+
+{\ttfamily \#include $<$ecmaster.\+h$>$}
+
+
+
+类 E\+C\+Master 继承关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=158pt]{d6/d5d/classECMaster__inherit__graph}
+\end{center}
+\end{figure}
+
+
+E\+C\+Master 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=143pt]{dd/d83/classECMaster__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classECMaster_ab91efb88a5b1b3166c84ae1b7d42168d}{E\+C\+Master}} (Q\+Object $\ast$parent=nullptr)
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{classECMaster}{E\+C\+Master}} Q\+Object默认构造函数 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_aa386a5fc100344dc9f520c0617e7bbdd}{load\+Cfg}} (Q\+String a\+\_\+\+Cfg\+File\+Name, uint8\+\_\+t a\+\_\+dev\+Ind)
+\begin{DoxyCompactList}\small\item\em load\+Cfg 从文件加载配置 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_a4ddf96dec3168607df88f09188958b58}{load\+Cfg}} (\mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} \&a\+\_\+ec\+Net\+Cfg, uint8\+\_\+t a\+\_\+dev\+Ind)
+\begin{DoxyCompactList}\small\item\em load\+Cfg 从配置结构体加载配置 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_a4014248cce532623a617e6951429f0c2}{init}} ()
+\begin{DoxyCompactList}\small\item\em Slave\+State枚举表示从站状态 / enum Slave\+State\{ Slave\+\_\+\+Init, /$\ast$!$<$ 初始化 {\itshape / Slave\+\_\+\+Pre\+OP,/}!$<$ Pre\+OP {\itshape / Slave\+\_\+\+Safe\+OP,/}!$<$ Safe\+OP {\itshape / Slave\+\_\+\+O\+P/}!$<$ OP {\itshape / \}; /}! \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_ae501f31d50dc32c588c1568d11a40b83}{pre\+Loop}} ()
+\begin{DoxyCompactList}\small\item\em pre\+Loop前置轮询 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_abe7628660283e20aabbe57a94d5911b8}{aft\+Loop}} ()
+\begin{DoxyCompactList}\small\item\em aft\+Loop后置轮询 \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classECMaster_a3ca750a906d2be9e91222f12c54bd85f}{stop}} ()
+\begin{DoxyCompactList}\small\item\em stop停止 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_a3b1060c4a513333f9c1076dff359b4ed}{ready}} ()
+\begin{DoxyCompactList}\small\item\em ready主站就绪，已可以输入\+P\+D\+O通讯数据 \end{DoxyCompactList}\item 
+virtual Q\+String \mbox{\hyperlink{classECMaster_a89b8f34e0f350d54739aa7cffa0424e5}{err\+Str}} ()
+\begin{DoxyCompactList}\small\item\em err\+Str获取错误描述文字 \end{DoxyCompactList}\item 
+virtual Q\+Variant \mbox{\hyperlink{classECMaster_a1949fae28b068447397c9cccd4c18189}{read\+Pdo}} (uint8\+\_\+t a\+\_\+master\+Id, uint8\+\_\+t a\+\_\+dev\+Ind, uint16\+\_\+t a\+\_\+obj\+Ind, uint16\+\_\+t a\+\_\+obj\+Sub\+Ind)
+\begin{DoxyCompactList}\small\item\em read\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex获取\+P\+D\+O数据数值 \end{DoxyCompactList}\item 
+virtual Q\+Variant \mbox{\hyperlink{classECMaster_a4eed1d017d0982302776d93dd9422cea}{read\+Pdo}} (uint64\+\_\+t a\+\_\+\+Pdo\+Id)
+\begin{DoxyCompactList}\small\item\em read\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex组合的索引获取\+P\+D\+O数据数值， 索引的16进制表示为：\mbox{[}24位留空\mbox{]}\mbox{[}8位主站序号\mbox{]}\mbox{[}8位从站序号\mbox{]}\mbox{[}16位\+Index\mbox{]}\mbox{[}8位\+Subindex\mbox{]}~\newline
+例如：主站0第0个从站的607\+Ah-\/00h对象索引为0x0000 0000 0060 7A00.~\newline
+例如：主站1第4个从站的6040h-\/00h对象索引为0x0000 0001 0460 4000.~\newline
+\end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_a784b7e73c27c4024fc8ffb33a72f004b}{write\+Pdo}} (uint8\+\_\+t a\+\_\+master\+Id, uint8\+\_\+t a\+\_\+dev\+Ind, uint16\+\_\+t a\+\_\+obj\+Ind, uint16\+\_\+t a\+\_\+obj\+Sub\+Ind, const Q\+Variant \&a\+\_\+val)
+\begin{DoxyCompactList}\small\item\em write\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex写入\+P\+D\+O数据数值 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_aecc295643cc430cded4db64f33db2c80}{write\+Pdo}} (uint64\+\_\+t a\+\_\+\+Pdo\+Id, const Q\+Variant \&a\+\_\+val)
+\begin{DoxyCompactList}\small\item\em write\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex组合的索引写入\+P\+D\+O数据数值， 索引的16进制表示为：\mbox{[}24位留空\mbox{]}\mbox{[}8位主站序号\mbox{]}\mbox{[}8位从站序号\mbox{]}\mbox{[}16位\+Index\mbox{]}\mbox{[}8位\+Subindex\mbox{]}~\newline
+例如：主站0第0个从站的607\+Ah-\/00h对象索引为0x0000 0000 0060 7A00.~\newline
+例如：主站1第4个从站的6040h-\/00h对象索引为0x0000 0001 0460 4000.~\newline
+\end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_a13fb53109d785c1144bdc90d5f312da9}{write\+Sdo}} (uint8\+\_\+t a\+\_\+master\+Id, uint16\+\_\+t a\+\_\+slave\+Ind, uint16\+\_\+t a\+\_\+\+Index, uint16\+\_\+t a\+\_\+\+Sub\+Index, \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}} a\+\_\+type, Q\+Variant a\+\_\+val)
+\begin{DoxyCompactList}\small\item\em write\+Sdo 根据主站序号、从站序号、\+Index和\+Subindex、数据类型写入\+S\+D\+O数据数值， 阻塞函数，建议仅在初始化和\+P\+R\+E\+O\+P阶段调用 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECMaster_a68c232f90e01380ecd4063c967aedb9d}{read\+Sdo}} (uint8\+\_\+t a\+\_\+master\+Id, uint16\+\_\+t a\+\_\+slave\+Ind, uint16\+\_\+t a\+\_\+\+Index, uint16\+\_\+t a\+\_\+\+Sub\+Index, \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}} a\+\_\+type, Q\+Variant $\ast$a\+\_\+dest\+Val)
+\begin{DoxyCompactList}\small\item\em read\+Sdo 根据主站序号、从站序号、\+Index和\+Subindex、数据类型读出\+S\+D\+O数据数值， 阻塞函数，建议仅在初始化和\+P\+R\+E\+O\+P阶段调用 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Protected 属性}
+\begin{DoxyCompactItemize}
+\item 
+Q\+String \mbox{\hyperlink{classECMaster_ada9960a44ea2ee6e39541b9b0662a349}{m\+\_\+err\+Str}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{classECMaster}{E\+C\+Master}} 定义抽象\+Ether\+C\+A\+T主站提供的接口，以便于进一步通过\+Igh/\+S\+O\+E\+M/\+K\+P\+A等主站 实现对应功能 
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classECMaster_ab91efb88a5b1b3166c84ae1b7d42168d}\label{classECMaster_ab91efb88a5b1b3166c84ae1b7d42168d}} 
+\index{ECMaster@{ECMaster}!ECMaster@{ECMaster}}
+\index{ECMaster@{ECMaster}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{ECMaster()}{ECMaster()}}
+{\footnotesize\ttfamily E\+C\+Master\+::\+E\+C\+Master (\begin{DoxyParamCaption}\item[{Q\+Object $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+\mbox{\hyperlink{classECMaster}{E\+C\+Master}} Q\+Object默认构造函数 
+
+
+\begin{DoxyParams}{参数}
+{\em parent} & Q\+Object的父节点对象 \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classECMaster_abe7628660283e20aabbe57a94d5911b8}\label{classECMaster_abe7628660283e20aabbe57a94d5911b8}} 
+\index{ECMaster@{ECMaster}!aftLoop@{aftLoop}}
+\index{aftLoop@{aftLoop}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{aftLoop()}{aftLoop()}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::aft\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+aft\+Loop后置轮询 
+
+\begin{DoxyReturn}{返回}
+true -\/ 正常工作， false -\/ 报错 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_ad6923760b3746834ce0785843adf1e59}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_a89b8f34e0f350d54739aa7cffa0424e5}\label{classECMaster_a89b8f34e0f350d54739aa7cffa0424e5}} 
+\index{ECMaster@{ECMaster}!errStr@{errStr}}
+\index{errStr@{errStr}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{errStr()}{errStr()}}
+{\footnotesize\ttfamily virtual Q\+String E\+C\+Master\+::err\+Str (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [virtual]}}
+
+
+
+err\+Str获取错误描述文字 
+
+\begin{DoxyReturn}{返回}
+错误描述文字 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECMaster_a4014248cce532623a617e6951429f0c2}\label{classECMaster_a4014248cce532623a617e6951429f0c2}} 
+\index{ECMaster@{ECMaster}!init@{init}}
+\index{init@{init}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+Slave\+State枚举表示从站状态 / enum Slave\+State\{ Slave\+\_\+\+Init, /$\ast$!$<$ 初始化 {\itshape / Slave\+\_\+\+Pre\+OP,/}!$<$ Pre\+OP {\itshape / Slave\+\_\+\+Safe\+OP,/}!$<$ Safe\+OP {\itshape / Slave\+\_\+\+O\+P/}!$<$ OP {\itshape / \}; /}! 
+
+\begin{DoxyVerb}     \brief The MasterState enum
+    &zwj;/
+\end{DoxyVerb}
+ enum Master\+State\{ //\+Temply not use \}; /$\ast$!
+
+Slave\+IO struct / struct Slave\+IO\{ Slave\+State state; \}; /$\ast$!
+
+init初始化 \begin{DoxyReturn}{返回}
+true -\/ 成功 , false -\/ 失败 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_a51f6e3cb58b9db108e0495ec12fa4b07}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_a4ddf96dec3168607df88f09188958b58}\label{classECMaster_a4ddf96dec3168607df88f09188958b58}} 
+\index{ECMaster@{ECMaster}!loadCfg@{loadCfg}}
+\index{loadCfg@{loadCfg}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{loadCfg()}{loadCfg()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::load\+Cfg (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} \&}]{a\+\_\+ec\+Net\+Cfg,  }\item[{uint8\+\_\+t}]{a\+\_\+dev\+Ind }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+load\+Cfg 从配置结构体加载配置 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+ec\+Net\+Cfg} & 包含配置信息的结构体 \\
+\hline
+{\em a\+\_\+dev\+Ind} & 对应的主站设备序号 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 成功 ，false -\/ 失败 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_a425823e6a32c0a8e837f5befe2c84c7a}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_aa386a5fc100344dc9f520c0617e7bbdd}\label{classECMaster_aa386a5fc100344dc9f520c0617e7bbdd}} 
+\index{ECMaster@{ECMaster}!loadCfg@{loadCfg}}
+\index{loadCfg@{loadCfg}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{loadCfg()}{loadCfg()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::load\+Cfg (\begin{DoxyParamCaption}\item[{Q\+String}]{a\+\_\+\+Cfg\+File\+Name,  }\item[{uint8\+\_\+t}]{a\+\_\+dev\+Ind }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+load\+Cfg 从文件加载配置 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+\+Cfg\+File\+Name} & 配置文件名称（含路径） \\
+\hline
+{\em a\+\_\+dev\+Ind} & 对应的主站设备序号 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 成功 ，false -\/ 失败 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECMaster_ae501f31d50dc32c588c1568d11a40b83}\label{classECMaster_ae501f31d50dc32c588c1568d11a40b83}} 
+\index{ECMaster@{ECMaster}!preLoop@{preLoop}}
+\index{preLoop@{preLoop}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{preLoop()}{preLoop()}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::pre\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+pre\+Loop前置轮询 
+
+\begin{DoxyReturn}{返回}
+true -\/ 正常工作， false -\/ 报错 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_aa302946de39a0836993dd3550d08bbf8}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_a4eed1d017d0982302776d93dd9422cea}\label{classECMaster_a4eed1d017d0982302776d93dd9422cea}} 
+\index{ECMaster@{ECMaster}!readPdo@{readPdo}}
+\index{readPdo@{readPdo}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{readPdo()}{readPdo()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Q\+Variant E\+C\+Master\+::read\+Pdo (\begin{DoxyParamCaption}\item[{uint64\+\_\+t}]{a\+\_\+\+Pdo\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+read\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex组合的索引获取\+P\+D\+O数据数值， 索引的16进制表示为：\mbox{[}24位留空\mbox{]}\mbox{[}8位主站序号\mbox{]}\mbox{[}8位从站序号\mbox{]}\mbox{[}16位\+Index\mbox{]}\mbox{[}8位\+Subindex\mbox{]}~\newline
+例如：主站0第0个从站的607\+Ah-\/00h对象索引为0x0000 0000 0060 7A00.~\newline
+例如：主站1第4个从站的6040h-\/00h对象索引为0x0000 0001 0460 4000.~\newline
+
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+\+Pdo\+Id} & 索引值 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+Q\+Variant类型表示的数据值 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_ab40c38c2d253a5babda4fcc59055c012}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_a1949fae28b068447397c9cccd4c18189}\label{classECMaster_a1949fae28b068447397c9cccd4c18189}} 
+\index{ECMaster@{ECMaster}!readPdo@{readPdo}}
+\index{readPdo@{readPdo}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{readPdo()}{readPdo()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Q\+Variant E\+C\+Master\+::read\+Pdo (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{a\+\_\+master\+Id,  }\item[{uint8\+\_\+t}]{a\+\_\+dev\+Ind,  }\item[{uint16\+\_\+t}]{a\+\_\+obj\+Ind,  }\item[{uint16\+\_\+t}]{a\+\_\+obj\+Sub\+Ind }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+read\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex获取\+P\+D\+O数据数值 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+master\+Id} & 主站序号，0～9 \\
+\hline
+{\em a\+\_\+dev\+Ind} & 从站序号 \\
+\hline
+{\em a\+\_\+obj\+Ind} & Index \\
+\hline
+{\em a\+\_\+obj\+Sub\+Ind} & Subindex \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+Q\+Variant类型表示的数据值 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECMaster_a68c232f90e01380ecd4063c967aedb9d}\label{classECMaster_a68c232f90e01380ecd4063c967aedb9d}} 
+\index{ECMaster@{ECMaster}!readSdo@{readSdo}}
+\index{readSdo@{readSdo}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{readSdo()}{readSdo()}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::read\+Sdo (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{a\+\_\+master\+Id,  }\item[{uint16\+\_\+t}]{a\+\_\+slave\+Ind,  }\item[{uint16\+\_\+t}]{a\+\_\+\+Index,  }\item[{uint16\+\_\+t}]{a\+\_\+\+Sub\+Index,  }\item[{\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}}}]{a\+\_\+type,  }\item[{Q\+Variant $\ast$}]{a\+\_\+dest\+Val }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+read\+Sdo 根据主站序号、从站序号、\+Index和\+Subindex、数据类型读出\+S\+D\+O数据数值， 阻塞函数，建议仅在初始化和\+P\+R\+E\+O\+P阶段调用 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+master\+Id} & 主站序号，0～9 \\
+\hline
+{\em a\+\_\+slave\+Ind} & 从站序号 \\
+\hline
+{\em a\+\_\+\+Index} & Index \\
+\hline
+{\em a\+\_\+\+Sub\+Index} & Subindex \\
+\hline
+{\em a\+\_\+type} & 数据类型 \\
+\hline
+{\em a\+\_\+dest\+Val} & 指向读取后数据存储位置的\+Q\+Variant类型指针 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 读出成功 , false -\/ 读出失败 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_a245c6b5d2b0a6f033fbd226599f3cfdb}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_a3b1060c4a513333f9c1076dff359b4ed}\label{classECMaster_a3b1060c4a513333f9c1076dff359b4ed}} 
+\index{ECMaster@{ECMaster}!ready@{ready}}
+\index{ready@{ready}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{ready()}{ready()}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::ready (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+ready主站就绪，已可以输入\+P\+D\+O通讯数据 
+
+\begin{DoxyReturn}{返回}
+true -\/ 就绪 ， false -\/ 未就绪 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_ab3584c317cddd9b051397562f386c5da}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_a3ca750a906d2be9e91222f12c54bd85f}\label{classECMaster_a3ca750a906d2be9e91222f12c54bd85f}} 
+\index{ECMaster@{ECMaster}!stop@{stop}}
+\index{stop@{stop}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{stop()}{stop()}}
+{\footnotesize\ttfamily void E\+C\+Master\+::stop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+stop停止 
+
+
+
+被 \mbox{\hyperlink{classECIghMaster_a7cdad4866ed0c40bfa788c5369b8771f}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_aecc295643cc430cded4db64f33db2c80}\label{classECMaster_aecc295643cc430cded4db64f33db2c80}} 
+\index{ECMaster@{ECMaster}!writePdo@{writePdo}}
+\index{writePdo@{writePdo}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{writePdo()}{writePdo()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::write\+Pdo (\begin{DoxyParamCaption}\item[{uint64\+\_\+t}]{a\+\_\+\+Pdo\+Id,  }\item[{const Q\+Variant \&}]{a\+\_\+val }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+write\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex组合的索引写入\+P\+D\+O数据数值， 索引的16进制表示为：\mbox{[}24位留空\mbox{]}\mbox{[}8位主站序号\mbox{]}\mbox{[}8位从站序号\mbox{]}\mbox{[}16位\+Index\mbox{]}\mbox{[}8位\+Subindex\mbox{]}~\newline
+例如：主站0第0个从站的607\+Ah-\/00h对象索引为0x0000 0000 0060 7A00.~\newline
+例如：主站1第4个从站的6040h-\/00h对象索引为0x0000 0001 0460 4000.~\newline
+
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+\+Pdo\+Id} & 索引值 \\
+\hline
+{\em a\+\_\+val} & Q\+Variant类型表示的数据值 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 写入成功 , false -\/ 写入失败 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_a4d0dfb06ebf7a5f4bbcff89f6160130f}{E\+C\+Igh\+Master}} 重载.
+
+\mbox{\Hypertarget{classECMaster_a784b7e73c27c4024fc8ffb33a72f004b}\label{classECMaster_a784b7e73c27c4024fc8ffb33a72f004b}} 
+\index{ECMaster@{ECMaster}!writePdo@{writePdo}}
+\index{writePdo@{writePdo}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{writePdo()}{writePdo()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::write\+Pdo (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{a\+\_\+master\+Id,  }\item[{uint8\+\_\+t}]{a\+\_\+dev\+Ind,  }\item[{uint16\+\_\+t}]{a\+\_\+obj\+Ind,  }\item[{uint16\+\_\+t}]{a\+\_\+obj\+Sub\+Ind,  }\item[{const Q\+Variant \&}]{a\+\_\+val }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+write\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex写入\+P\+D\+O数据数值 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+master\+Id} & 主站序号，0～9 \\
+\hline
+{\em a\+\_\+dev\+Ind} & 从站序号 \\
+\hline
+{\em a\+\_\+obj\+Ind} & Index \\
+\hline
+{\em a\+\_\+obj\+Sub\+Ind} & Subindex \\
+\hline
+{\em a\+\_\+val} & Q\+Variant类型表示的数据值 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 写入成功 , false -\/ 写入失败 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECMaster_a13fb53109d785c1144bdc90d5f312da9}\label{classECMaster_a13fb53109d785c1144bdc90d5f312da9}} 
+\index{ECMaster@{ECMaster}!writeSdo@{writeSdo}}
+\index{writeSdo@{writeSdo}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{writeSdo()}{writeSdo()}}
+{\footnotesize\ttfamily bool E\+C\+Master\+::write\+Sdo (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{a\+\_\+master\+Id,  }\item[{uint16\+\_\+t}]{a\+\_\+slave\+Ind,  }\item[{uint16\+\_\+t}]{a\+\_\+\+Index,  }\item[{uint16\+\_\+t}]{a\+\_\+\+Sub\+Index,  }\item[{\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}}}]{a\+\_\+type,  }\item[{Q\+Variant}]{a\+\_\+val }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+write\+Sdo 根据主站序号、从站序号、\+Index和\+Subindex、数据类型写入\+S\+D\+O数据数值， 阻塞函数，建议仅在初始化和\+P\+R\+E\+O\+P阶段调用 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+master\+Id} & 主站序号，0～9 \\
+\hline
+{\em a\+\_\+slave\+Ind} & 从站序号 \\
+\hline
+{\em a\+\_\+\+Index} & Index \\
+\hline
+{\em a\+\_\+\+Sub\+Index} & Subindex \\
+\hline
+{\em a\+\_\+type} & 数据类型 \\
+\hline
+{\em a\+\_\+val} & Q\+Variant类型表示的数据值 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 写入成功 , false -\/ 写入失败 
+\end{DoxyReturn}
+
+
+被 \mbox{\hyperlink{classECIghMaster_a148aab6de3d9bc0ed390dce00d29dd50}{E\+C\+Igh\+Master}} 重载.
+
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classECMaster_ada9960a44ea2ee6e39541b9b0662a349}\label{classECMaster_ada9960a44ea2ee6e39541b9b0662a349}} 
+\index{ECMaster@{ECMaster}!m\_errStr@{m\_errStr}}
+\index{m\_errStr@{m\_errStr}!ECMaster@{ECMaster}}
+\doxysubsubsection{\texorpdfstring{m\_errStr}{m\_errStr}}
+{\footnotesize\ttfamily Q\+String E\+C\+Master\+::m\+\_\+err\+Str\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{ecmaster_8h}{ecmaster.\+h}}\item 
+devices/\mbox{\hyperlink{ecmaster_8cpp}{ecmaster.\+cpp}}\end{DoxyCompactItemize}

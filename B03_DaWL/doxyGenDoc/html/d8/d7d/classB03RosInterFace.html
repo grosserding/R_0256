@@ -1,0 +1,909 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: B03RosInterFace类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#pri-methods">Private 成员函数</a> &#124;
+<a href="#pri-attribs">Private 属性</a> &#124;
+<a href="../../dc/de0/classB03RosInterFace-members.html">所有成员列表</a>  </div>
+  <div class="headertitle">
+<div class="title">B03RosInterFace类 参考</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="../../d8/d7d/classB03RosInterFace.html" title="B03RosInterFace 类实现外部ROS接口">B03RosInterFace</a> 类实现外部ROS接口  
+ <a href="../../d8/d7d/classB03RosInterFace.html#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="../../d7/da5/b03__dawl__rosinterface_8h_source.html">b03_dawl_rosinterface.h</a>&gt;</code></p>
+<div class="dynheader">
+类 B03RosInterFace 继承关系图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d1/d83/classB03RosInterFace__inherit__graph.png" border="0" usemap="#B03RosInterFace_inherit__map" alt="Inheritance graph"/></div>
+<map name="B03RosInterFace_inherit__map" id="B03RosInterFace_inherit__map">
+<area shape="rect" title="B03RosInterFace 类实现外部ROS接口" alt="" coords="5,80,136,107"/>
+<area shape="rect" title=" " alt="" coords="33,5,108,32"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<div class="dynheader">
+B03RosInterFace 的协作图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../de/da6/classB03RosInterFace__coll__graph.png" border="0" usemap="#B03RosInterFace_coll__map" alt="Collaboration graph"/></div>
+<map name="B03RosInterFace_coll__map" id="B03RosInterFace_coll__map">
+<area shape="rect" title="B03RosInterFace 类实现外部ROS接口" alt="" coords="56,95,187,121"/>
+<area shape="rect" title=" " alt="" coords="5,5,80,32"/>
+<area shape="rect" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html" title="JointDat 关节数据" alt="" coords="105,5,295,32"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html">JointDat</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html" title="JointDat 关节数据">JointDat</a> 关节数据  <a href="../../d2/d03/structB03RosInterFace_1_1JointDat.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:a9530afc5a2eff0862a5f9f65e1ff94e5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a9530afc5a2eff0862a5f9f65e1ff94e5">B03RosInterFace</a> (QObject *parent=nullptr)</td></tr>
+<tr class="separator:a9530afc5a2eff0862a5f9f65e1ff94e5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8bf964dbb2d603f30134351a7350eb7c"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a8bf964dbb2d603f30134351a7350eb7c">~B03RosInterFace</a> ()</td></tr>
+<tr class="separator:a8bf964dbb2d603f30134351a7350eb7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1639263c42ae5aabab54e794f92310a7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a1639263c42ae5aabab54e794f92310a7">init</a> ()</td></tr>
+<tr class="memdesc:a1639263c42ae5aabab54e794f92310a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">init初始化  <a href="../../d8/d7d/classB03RosInterFace.html#a1639263c42ae5aabab54e794f92310a7">更多...</a><br /></td></tr>
+<tr class="separator:a1639263c42ae5aabab54e794f92310a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:add2c3a580800c5d745a0f9ee777f7fcb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#add2c3a580800c5d745a0f9ee777f7fcb">loop</a> ()</td></tr>
+<tr class="memdesc:add2c3a580800c5d745a0f9ee777f7fcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">loop轮询  <a href="../../d8/d7d/classB03RosInterFace.html#add2c3a580800c5d745a0f9ee777f7fcb">更多...</a><br /></td></tr>
+<tr class="separator:add2c3a580800c5d745a0f9ee777f7fcb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad913955c65550417ffb4642ce0e1579f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#ad913955c65550417ffb4642ce0e1579f">rosMsgTxIF023</a> ()</td></tr>
+<tr class="memdesc:ad913955c65550417ffb4642ce0e1579f"><td class="mdescLeft">&#160;</td><td class="mdescRight">i_ftSenL 输入，右足六维力传感器数值，单位为N和Nm<br  />
+ 下标0 - Fx ,单位N<br  />
+ 下标1 - Fy ,单位N<br  />
+ 下标2 - Fz ,单位N<br  />
+ 下标3 - Mx ,单位Nm<br  />
+ 下标4 - My ,单位Nm<br  />
+ 下标5 - Mz ,单位Nm &zwj;/ float i_ftSenR[6];  <a href="../../d8/d7d/classB03RosInterFace.html#ad913955c65550417ffb4642ce0e1579f">更多...</a><br /></td></tr>
+<tr class="separator:ad913955c65550417ffb4642ce0e1579f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afdd607868175cab21ea4f071c28e52db"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#afdd607868175cab21ea4f071c28e52db">rosMsgTxIF021</a> ()</td></tr>
+<tr class="memdesc:afdd607868175cab21ea4f071c28e52db"><td class="mdescLeft">&#160;</td><td class="mdescRight">rosMsgTxIF021 R/RH170G003 IF021接口发送ROS消息  <a href="../../d8/d7d/classB03RosInterFace.html#afdd607868175cab21ea4f071c28e52db">更多...</a><br /></td></tr>
+<tr class="separator:afdd607868175cab21ea4f071c28e52db"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d057c3e8bf8504012ae86a1497d88da"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a9d057c3e8bf8504012ae86a1497d88da">msg022online</a> ()</td></tr>
+<tr class="memdesc:a9d057c3e8bf8504012ae86a1497d88da"><td class="mdescLeft">&#160;</td><td class="mdescRight">msg022online R/RH170G003 IF022接口消息在线标记  <a href="../../d8/d7d/classB03RosInterFace.html#a9d057c3e8bf8504012ae86a1497d88da">更多...</a><br /></td></tr>
+<tr class="separator:a9d057c3e8bf8504012ae86a1497d88da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0e4c3a6d2a067e8e223217d54fce8e21"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a0e4c3a6d2a067e8e223217d54fce8e21">rosMsgRxCallbackDualArm</a> (const R_RH170G001::DualArmWheelLiftTgt::ConstPtr &amp;msg)</td></tr>
+<tr class="memdesc:a0e4c3a6d2a067e8e223217d54fce8e21"><td class="mdescLeft">&#160;</td><td class="mdescRight">rosMsgRxCallbackIF022 R/RH170G003 IF022接口消息接收回调  <a href="../../d8/d7d/classB03RosInterFace.html#a0e4c3a6d2a067e8e223217d54fce8e21">更多...</a><br /></td></tr>
+<tr class="separator:a0e4c3a6d2a067e8e223217d54fce8e21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1a0320c68b39a43b0cd181ba34c015e2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a1a0320c68b39a43b0cd181ba34c015e2">msg013online</a> ()</td></tr>
+<tr class="memdesc:a1a0320c68b39a43b0cd181ba34c015e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">msg013online R/RH170G003 IF013消息在线标记  <a href="../../d8/d7d/classB03RosInterFace.html#a1a0320c68b39a43b0cd181ba34c015e2">更多...</a><br /></td></tr>
+<tr class="separator:a1a0320c68b39a43b0cd181ba34c015e2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:af33e416ca438614efff3887dc31d19a9"><td class="memItemLeft" align="right" valign="top">int8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#af33e416ca438614efff3887dc31d19a9">o_motor_mode</a></td></tr>
+<tr class="memdesc:af33e416ca438614efff3887dc31d19a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">o_motor_mode 输出，关节目标工作模式  <a href="../../d8/d7d/classB03RosInterFace.html#af33e416ca438614efff3887dc31d19a9">更多...</a><br /></td></tr>
+<tr class="separator:af33e416ca438614efff3887dc31d19a9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aca514731b7f49a8046fdf45980395ac0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html">JointDat</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#aca514731b7f49a8046fdf45980395ac0">o_joint</a> [TOTAL_JOINTCNT]</td></tr>
+<tr class="memdesc:aca514731b7f49a8046fdf45980395ac0"><td class="mdescLeft">&#160;</td><td class="mdescRight">o_joint 输出，关节目标位置/速度/力矩/KP/KD等值  <a href="../../d8/d7d/classB03RosInterFace.html#aca514731b7f49a8046fdf45980395ac0">更多...</a><br /></td></tr>
+<tr class="separator:aca514731b7f49a8046fdf45980395ac0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5c8c22062ad6b650b654ec08b5d91e1e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a5c8c22062ad6b650b654ec08b5d91e1e">o_req_init_shot</a></td></tr>
+<tr class="memdesc:a5c8c22062ad6b650b654ec08b5d91e1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">o_req_init_shot 输出，请求初始化标记  <a href="../../d8/d7d/classB03RosInterFace.html#a5c8c22062ad6b650b654ec08b5d91e1e">更多...</a><br /></td></tr>
+<tr class="separator:a5c8c22062ad6b650b654ec08b5d91e1e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a628f4ba4af33d7a2d19143ae343a6853"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a628f4ba4af33d7a2d19143ae343a6853">o_req_selfCheck_shot</a></td></tr>
+<tr class="memdesc:a628f4ba4af33d7a2d19143ae343a6853"><td class="mdescLeft">&#160;</td><td class="mdescRight">o_req_selfCheck_shot 输出，请求自检标记  <a href="../../d8/d7d/classB03RosInterFace.html#a628f4ba4af33d7a2d19143ae343a6853">更多...</a><br /></td></tr>
+<tr class="separator:a628f4ba4af33d7a2d19143ae343a6853"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a00cc4b19d36aa3cf82c08279a8d80c98"><td class="memItemLeft" align="right" valign="top">int8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a00cc4b19d36aa3cf82c08279a8d80c98">o_leg_drv_mode</a></td></tr>
+<tr class="memdesc:a00cc4b19d36aa3cf82c08279a8d80c98"><td class="mdescLeft">&#160;</td><td class="mdescRight">o_leg_drv_mode 输出，腿部驱动器目标工作模式  <a href="../../d8/d7d/classB03RosInterFace.html#a00cc4b19d36aa3cf82c08279a8d80c98">更多...</a><br /></td></tr>
+<tr class="separator:a00cc4b19d36aa3cf82c08279a8d80c98"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af48768505da33a18a5c9dd4ff0564530"><td class="memItemLeft" align="right" valign="top">int8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#af48768505da33a18a5c9dd4ff0564530">o_arm_drv_mode</a></td></tr>
+<tr class="memdesc:af48768505da33a18a5c9dd4ff0564530"><td class="mdescLeft">&#160;</td><td class="mdescRight">o_arm_drv_mode 输出，手部驱动器目标工作模式  <a href="../../d8/d7d/classB03RosInterFace.html#af48768505da33a18a5c9dd4ff0564530">更多...</a><br /></td></tr>
+<tr class="separator:af48768505da33a18a5c9dd4ff0564530"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad39e977f2db72d7ceb778c1084a323e4"><td class="memItemLeft" align="right" valign="top">int8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#ad39e977f2db72d7ceb778c1084a323e4">o_arm_drv_follow</a></td></tr>
+<tr class="memdesc:ad39e977f2db72d7ceb778c1084a323e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">o_arm_drv_follow 输出，手部驱动器跟随源选择  <a href="../../d8/d7d/classB03RosInterFace.html#ad39e977f2db72d7ceb778c1084a323e4">更多...</a><br /></td></tr>
+<tr class="separator:ad39e977f2db72d7ceb778c1084a323e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad12d636ef2da356251c8bac85218f7b5"><td class="memItemLeft" align="right" valign="top">int8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#ad12d636ef2da356251c8bac85218f7b5">o_leg_drv_follow</a></td></tr>
+<tr class="memdesc:ad12d636ef2da356251c8bac85218f7b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">o_leg_drv_follow 输出，腿部驱动器跟随源选择  <a href="../../d8/d7d/classB03RosInterFace.html#ad12d636ef2da356251c8bac85218f7b5">更多...</a><br /></td></tr>
+<tr class="separator:ad12d636ef2da356251c8bac85218f7b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24bc16f6bfecef666aa3fa157892f947"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a24bc16f6bfecef666aa3fa157892f947">logFName</a> =&quot;./rosiflog.csv&quot;</td></tr>
+<tr class="memdesc:a24bc16f6bfecef666aa3fa157892f947"><td class="mdescLeft">&#160;</td><td class="mdescRight">rosMsgRxCallbackIF013 R/RH170G003 IF013 ROS消息接收回调  <a href="../../d8/d7d/classB03RosInterFace.html#a24bc16f6bfecef666aa3fa157892f947">更多...</a><br /></td></tr>
+<tr class="separator:a24bc16f6bfecef666aa3fa157892f947"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1114e99776d60810967955753b1a96cf"><td class="memItemLeft" align="right" valign="top">QFile *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a1114e99776d60810967955753b1a96cf">pLogFile</a> =nullptr</td></tr>
+<tr class="separator:a1114e99776d60810967955753b1a96cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad3232f94bc1452a4b5c0de7d8b160bef"><td class="memItemLeft" align="right" valign="top">QByteArray&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#ad3232f94bc1452a4b5c0de7d8b160bef">logBuf</a></td></tr>
+<tr class="separator:ad3232f94bc1452a4b5c0de7d8b160bef"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-methods"></a>
+Private 成员函数</h2></td></tr>
+<tr class="memitem:a1d2afaaac69bd5000f6eb68790244e92"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a1d2afaaac69bd5000f6eb68790244e92">rosMsgUpdate</a> ()</td></tr>
+<tr class="memdesc:a1d2afaaac69bd5000f6eb68790244e92"><td class="mdescLeft">&#160;</td><td class="mdescRight">rosMsgUpdate 刷新所有发布消息  <a href="../../d8/d7d/classB03RosInterFace.html#a1d2afaaac69bd5000f6eb68790244e92">更多...</a><br /></td></tr>
+<tr class="separator:a1d2afaaac69bd5000f6eb68790244e92"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3aa95ed5f8b4574e60a98366bb41590a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a3aa95ed5f8b4574e60a98366bb41590a">timerEvent</a> (QTimerEvent *event) override</td></tr>
+<tr class="memdesc:a3aa95ed5f8b4574e60a98366bb41590a"><td class="mdescLeft">&#160;</td><td class="mdescRight">timerEvent QObject内置定时器事件回调函数，通过startTimer()启动定时器  <a href="../../d8/d7d/classB03RosInterFace.html#a3aa95ed5f8b4574e60a98366bb41590a">更多...</a><br /></td></tr>
+<tr class="separator:a3aa95ed5f8b4574e60a98366bb41590a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
+Private 属性</h2></td></tr>
+<tr class="memitem:a2fa1bb4d09da29a86e6a6ea5ca36e3f6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a2fa1bb4d09da29a86e6a6ea5ca36e3f6">m_msg022offlineCnt</a> =0</td></tr>
+<tr class="memdesc:a2fa1bb4d09da29a86e6a6ea5ca36e3f6"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_msg022offlineCnt R/RH170G003 IF022 消息离线计数器  <a href="../../d8/d7d/classB03RosInterFace.html#a2fa1bb4d09da29a86e6a6ea5ca36e3f6">更多...</a><br /></td></tr>
+<tr class="separator:a2fa1bb4d09da29a86e6a6ea5ca36e3f6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c6e260482da7ef89441fcec1ae60878"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a1c6e260482da7ef89441fcec1ae60878">m_msg013offlineCnt</a> =0</td></tr>
+<tr class="memdesc:a1c6e260482da7ef89441fcec1ae60878"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_msg013offlineCnt R/RH170G003 IF013 消息离线计数器  <a href="../../d8/d7d/classB03RosInterFace.html#a1c6e260482da7ef89441fcec1ae60878">更多...</a><br /></td></tr>
+<tr class="separator:a1c6e260482da7ef89441fcec1ae60878"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae976f2cf04a85c1a01ea817730f44c27"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#ae976f2cf04a85c1a01ea817730f44c27">m_maxofflineCnt</a> =100</td></tr>
+<tr class="memdesc:ae976f2cf04a85c1a01ea817730f44c27"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_maxofflineCnt ROS消息离线判定时间  <a href="../../d8/d7d/classB03RosInterFace.html#ae976f2cf04a85c1a01ea817730f44c27">更多...</a><br /></td></tr>
+<tr class="separator:ae976f2cf04a85c1a01ea817730f44c27"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb8acd9e2e4281df00c143eed7bdec0e"><td class="memItemLeft" align="right" valign="top">ros::Publisher&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#aeb8acd9e2e4281df00c143eed7bdec0e">m_PublisherIF023</a></td></tr>
+<tr class="memdesc:aeb8acd9e2e4281df00c143eed7bdec0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_PublisherIF023 R/RH170G003 IF023 ROS消息发布实例  <a href="../../d8/d7d/classB03RosInterFace.html#aeb8acd9e2e4281df00c143eed7bdec0e">更多...</a><br /></td></tr>
+<tr class="separator:aeb8acd9e2e4281df00c143eed7bdec0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7526d31179595ce57f6ebcdbf893312e"><td class="memItemLeft" align="right" valign="top">ros::Publisher&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a7526d31179595ce57f6ebcdbf893312e">m_PublisherIF021</a></td></tr>
+<tr class="separator:a7526d31179595ce57f6ebcdbf893312e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4ce7dc13e236dae6d2adaa524cf85e1d"><td class="memItemLeft" align="right" valign="top">ros::Publisher&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a4ce7dc13e236dae6d2adaa524cf85e1d">m_PublisherDualArm</a></td></tr>
+<tr class="separator:a4ce7dc13e236dae6d2adaa524cf85e1d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a48e1c05b3ac79ae8f6e2e1e2820c31e0"><td class="memItemLeft" align="right" valign="top">ros::Subscriber&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a48e1c05b3ac79ae8f6e2e1e2820c31e0">m_SubscriberIF022</a></td></tr>
+<tr class="memdesc:a48e1c05b3ac79ae8f6e2e1e2820c31e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_SubscriberIF022，m_SubscriberIF013 ROS消息订阅实例  <a href="../../d8/d7d/classB03RosInterFace.html#a48e1c05b3ac79ae8f6e2e1e2820c31e0">更多...</a><br /></td></tr>
+<tr class="separator:a48e1c05b3ac79ae8f6e2e1e2820c31e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4eb12ec2707a04df09f4b0ebbfc39ffc"><td class="memItemLeft" align="right" valign="top">ros::Subscriber&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a4eb12ec2707a04df09f4b0ebbfc39ffc">m_SubscriberIF013</a></td></tr>
+<tr class="separator:a4eb12ec2707a04df09f4b0ebbfc39ffc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a2bb47dacfac68398ccb7d976f380b8dd"><td class="memItemLeft" align="right" valign="top">ros::Subscriber&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a2bb47dacfac68398ccb7d976f380b8dd">m_SubscriberIF020</a></td></tr>
+<tr class="separator:a2bb47dacfac68398ccb7d976f380b8dd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0bcb266a78cd99b6e47c95b5a386587c"><td class="memItemLeft" align="right" valign="top">ros::Subscriber&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d8/d7d/classB03RosInterFace.html#a0bcb266a78cd99b6e47c95b5a386587c">m_SubscriberDualArm</a></td></tr>
+<tr class="separator:a0bcb266a78cd99b6e47c95b5a386587c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p><a class="el" href="../../d8/d7d/classB03RosInterFace.html" title="B03RosInterFace 类实现外部ROS接口">B03RosInterFace</a> 类实现外部ROS接口 </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="a9530afc5a2eff0862a5f9f65e1ff94e5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9530afc5a2eff0862a5f9f65e1ff94e5">&#9670;&nbsp;</a></span>B03RosInterFace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">B03RosInterFace::B03RosInterFace </td>
+          <td>(</td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>parent</em> = <code>nullptr</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8bf964dbb2d603f30134351a7350eb7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8bf964dbb2d603f30134351a7350eb7c">&#9670;&nbsp;</a></span>~B03RosInterFace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">B03RosInterFace::~B03RosInterFace </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a1639263c42ae5aabab54e794f92310a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1639263c42ae5aabab54e794f92310a7">&#9670;&nbsp;</a></span>init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03RosInterFace::init </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>init初始化 </p>
+
+</div>
+</div>
+<a id="add2c3a580800c5d745a0f9ee777f7fcb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add2c3a580800c5d745a0f9ee777f7fcb">&#9670;&nbsp;</a></span>loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03RosInterFace::loop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>loop轮询 </p>
+
+</div>
+</div>
+<a id="a1a0320c68b39a43b0cd181ba34c015e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a0320c68b39a43b0cd181ba34c015e2">&#9670;&nbsp;</a></span>msg013online()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool B03RosInterFace::msg013online </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>msg013online R/RH170G003 IF013消息在线标记 </p>
+<dl class="section return"><dt>返回</dt><dd>true - 在线， flase - 离线 </dd></dl>
+
+</div>
+</div>
+<a id="a9d057c3e8bf8504012ae86a1497d88da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d057c3e8bf8504012ae86a1497d88da">&#9670;&nbsp;</a></span>msg022online()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool B03RosInterFace::msg022online </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>msg022online R/RH170G003 IF022接口消息在线标记 </p>
+<dl class="section return"><dt>返回</dt><dd>true - 在线 ，false - 离线 </dd></dl>
+
+</div>
+</div>
+<a id="a0e4c3a6d2a067e8e223217d54fce8e21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e4c3a6d2a067e8e223217d54fce8e21">&#9670;&nbsp;</a></span>rosMsgRxCallbackDualArm()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03RosInterFace::rosMsgRxCallbackDualArm </td>
+          <td>(</td>
+          <td class="paramtype">const R_RH170G001::DualArmWheelLiftTgt::ConstPtr &amp;&#160;</td>
+          <td class="paramname"><em>msg</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>rosMsgRxCallbackIF022 R/RH170G003 IF022接口消息接收回调 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">msg</td><td>接收到的ROS消息</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>rosMsgRxCallbackIF020 R/RH170G003 IF020接口消息接收回调 </p><dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">msg</td><td>接收到的ROS消息 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afdd607868175cab21ea4f071c28e52db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afdd607868175cab21ea4f071c28e52db">&#9670;&nbsp;</a></span>rosMsgTxIF021()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03RosInterFace::rosMsgTxIF021 </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>rosMsgTxIF021 R/RH170G003 IF021接口发送ROS消息 </p>
+
+</div>
+</div>
+<a id="ad913955c65550417ffb4642ce0e1579f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad913955c65550417ffb4642ce0e1579f">&#9670;&nbsp;</a></span>rosMsgTxIF023()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03RosInterFace::rosMsgTxIF023 </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>i_ftSenL 输入，右足六维力传感器数值，单位为N和Nm<br  />
+ 下标0 - Fx ,单位N<br  />
+ 下标1 - Fy ,单位N<br  />
+ 下标2 - Fz ,单位N<br  />
+ 下标3 - Mx ,单位Nm<br  />
+ 下标4 - My ,单位Nm<br  />
+ 下标5 - Mz ,单位Nm &zwj;/ float i_ftSenR[6]; </p>
+<pre class="fragment">     \brief i_ftSenL 输入，左足六维力传感器数值，单位为N和Nm\n
+     下标0 - Fx ,单位N\n
+     下标1 - Fy ,单位N\n
+     下标2 - Fz ,单位N\n
+     下标3 - Mx ,单位Nm\n
+     下标4 - My ,单位Nm\n
+     下标5 - Mz ,单位Nm
+    &amp;zwj;/
+</pre><p> float i_ftSenL[6]; /*! </p><pre class="fragment">R_RH170G001::DualArmWheelLiftSta i_staMsg;
+R_RH170G001::DualArmWheelLiftTgt o_tgtMsg;
+
+/* B03RosInterFace 的外部数据接口 end
+</pre><p>rosMsgTxIF023 R/RH170G003 IF023接口发送ROS消息 </p>
+
+</div>
+</div>
+<a id="a1d2afaaac69bd5000f6eb68790244e92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d2afaaac69bd5000f6eb68790244e92">&#9670;&nbsp;</a></span>rosMsgUpdate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03RosInterFace::rosMsgUpdate </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>rosMsgUpdate 刷新所有发布消息 </p>
+
+</div>
+</div>
+<a id="a3aa95ed5f8b4574e60a98366bb41590a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3aa95ed5f8b4574e60a98366bb41590a">&#9670;&nbsp;</a></span>timerEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03RosInterFace::timerEvent </td>
+          <td>(</td>
+          <td class="paramtype">QTimerEvent *&#160;</td>
+          <td class="paramname"><em>event</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>timerEvent QObject内置定时器事件回调函数，通过startTimer()启动定时器 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>事件信息 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="ad3232f94bc1452a4b5c0de7d8b160bef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3232f94bc1452a4b5c0de7d8b160bef">&#9670;&nbsp;</a></span>logBuf</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QByteArray B03RosInterFace::logBuf</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a24bc16f6bfecef666aa3fa157892f947"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24bc16f6bfecef666aa3fa157892f947">&#9670;&nbsp;</a></span>logFName</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QString B03RosInterFace::logFName =&quot;./rosiflog.csv&quot;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>rosMsgRxCallbackIF013 R/RH170G003 IF013 ROS消息接收回调 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">msg</td><td>ROS消息 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ae976f2cf04a85c1a01ea817730f44c27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae976f2cf04a85c1a01ea817730f44c27">&#9670;&nbsp;</a></span>m_maxofflineCnt</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int B03RosInterFace::m_maxofflineCnt =100</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_maxofflineCnt ROS消息离线判定时间 </p>
+
+</div>
+</div>
+<a id="a1c6e260482da7ef89441fcec1ae60878"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c6e260482da7ef89441fcec1ae60878">&#9670;&nbsp;</a></span>m_msg013offlineCnt</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int B03RosInterFace::m_msg013offlineCnt =0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_msg013offlineCnt R/RH170G003 IF013 消息离线计数器 </p>
+
+</div>
+</div>
+<a id="a2fa1bb4d09da29a86e6a6ea5ca36e3f6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fa1bb4d09da29a86e6a6ea5ca36e3f6">&#9670;&nbsp;</a></span>m_msg022offlineCnt</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int B03RosInterFace::m_msg022offlineCnt =0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_msg022offlineCnt R/RH170G003 IF022 消息离线计数器 </p>
+
+</div>
+</div>
+<a id="a4ce7dc13e236dae6d2adaa524cf85e1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ce7dc13e236dae6d2adaa524cf85e1d">&#9670;&nbsp;</a></span>m_PublisherDualArm</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ros::Publisher B03RosInterFace::m_PublisherDualArm</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7526d31179595ce57f6ebcdbf893312e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7526d31179595ce57f6ebcdbf893312e">&#9670;&nbsp;</a></span>m_PublisherIF021</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ros::Publisher B03RosInterFace::m_PublisherIF021</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aeb8acd9e2e4281df00c143eed7bdec0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb8acd9e2e4281df00c143eed7bdec0e">&#9670;&nbsp;</a></span>m_PublisherIF023</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ros::Publisher B03RosInterFace::m_PublisherIF023</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_PublisherIF023 R/RH170G003 IF023 ROS消息发布实例 </p>
+
+</div>
+</div>
+<a id="a0bcb266a78cd99b6e47c95b5a386587c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0bcb266a78cd99b6e47c95b5a386587c">&#9670;&nbsp;</a></span>m_SubscriberDualArm</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ros::Subscriber B03RosInterFace::m_SubscriberDualArm</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4eb12ec2707a04df09f4b0ebbfc39ffc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4eb12ec2707a04df09f4b0ebbfc39ffc">&#9670;&nbsp;</a></span>m_SubscriberIF013</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ros::Subscriber B03RosInterFace::m_SubscriberIF013</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a2bb47dacfac68398ccb7d976f380b8dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2bb47dacfac68398ccb7d976f380b8dd">&#9670;&nbsp;</a></span>m_SubscriberIF020</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ros::Subscriber B03RosInterFace::m_SubscriberIF020</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a48e1c05b3ac79ae8f6e2e1e2820c31e0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48e1c05b3ac79ae8f6e2e1e2820c31e0">&#9670;&nbsp;</a></span>m_SubscriberIF022</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ros::Subscriber B03RosInterFace::m_SubscriberIF022</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_SubscriberIF022，m_SubscriberIF013 ROS消息订阅实例 </p>
+
+</div>
+</div>
+<a id="ad39e977f2db72d7ceb778c1084a323e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad39e977f2db72d7ceb778c1084a323e4">&#9670;&nbsp;</a></span>o_arm_drv_follow</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8_t B03RosInterFace::o_arm_drv_follow</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>o_arm_drv_follow 输出，手部驱动器跟随源选择 </p>
+
+</div>
+</div>
+<a id="af48768505da33a18a5c9dd4ff0564530"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af48768505da33a18a5c9dd4ff0564530">&#9670;&nbsp;</a></span>o_arm_drv_mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8_t B03RosInterFace::o_arm_drv_mode</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>o_arm_drv_mode 输出，手部驱动器目标工作模式 </p>
+
+</div>
+</div>
+<a id="aca514731b7f49a8046fdf45980395ac0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca514731b7f49a8046fdf45980395ac0">&#9670;&nbsp;</a></span>o_joint</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html">JointDat</a> B03RosInterFace::o_joint[TOTAL_JOINTCNT]</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>o_joint 输出，关节目标位置/速度/力矩/KP/KD等值 </p>
+
+</div>
+</div>
+<a id="ad12d636ef2da356251c8bac85218f7b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad12d636ef2da356251c8bac85218f7b5">&#9670;&nbsp;</a></span>o_leg_drv_follow</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8_t B03RosInterFace::o_leg_drv_follow</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>o_leg_drv_follow 输出，腿部驱动器跟随源选择 </p>
+
+</div>
+</div>
+<a id="a00cc4b19d36aa3cf82c08279a8d80c98"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00cc4b19d36aa3cf82c08279a8d80c98">&#9670;&nbsp;</a></span>o_leg_drv_mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8_t B03RosInterFace::o_leg_drv_mode</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>o_leg_drv_mode 输出，腿部驱动器目标工作模式 </p>
+
+</div>
+</div>
+<a id="af33e416ca438614efff3887dc31d19a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af33e416ca438614efff3887dc31d19a9">&#9670;&nbsp;</a></span>o_motor_mode</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int8_t B03RosInterFace::o_motor_mode</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>o_motor_mode 输出，关节目标工作模式 </p>
+
+</div>
+</div>
+<a id="a5c8c22062ad6b650b654ec08b5d91e1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c8c22062ad6b650b654ec08b5d91e1e">&#9670;&nbsp;</a></span>o_req_init_shot</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool B03RosInterFace::o_req_init_shot</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>o_req_init_shot 输出，请求初始化标记 </p>
+
+</div>
+</div>
+<a id="a628f4ba4af33d7a2d19143ae343a6853"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a628f4ba4af33d7a2d19143ae343a6853">&#9670;&nbsp;</a></span>o_req_selfCheck_shot</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool B03RosInterFace::o_req_selfCheck_shot</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>o_req_selfCheck_shot 输出，请求自检标记 </p>
+
+</div>
+</div>
+<a id="a1114e99776d60810967955753b1a96cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1114e99776d60810967955753b1a96cf">&#9670;&nbsp;</a></span>pLogFile</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QFile* B03RosInterFace::pLogFile =nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li><a class="el" href="../../d7/da5/b03__dawl__rosinterface_8h_source.html">b03_dawl_rosinterface.h</a></li>
+<li><a class="el" href="../../d1/d09/b03__dawl__rosinterface_8cpp.html">b03_dawl_rosinterface.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

@@ -1,0 +1,167 @@
+\hypertarget{classECSync}{}\doxysection{E\+C\+Sync类 参考}
+\label{classECSync}\index{ECSync@{ECSync}}
+
+
+\mbox{\hyperlink{classECSync}{E\+C\+Sync}} 类描述一个\+Ether\+C\+A\+T从站的所有数据同步信息  
+
+
+
+
+{\ttfamily \#include $<$ecnetcfg.\+h$>$}
+
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classECSync_a8a1a624a8aa3a21942905f6288a8af84}{E\+C\+Sync}} ()
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{classECSync}{E\+C\+Sync}} 默认构造函数 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classECSync_a4a52d0a32a270288c5cfa77293d54c22}{$\sim$\+E\+C\+Sync}} ()
+\begin{DoxyCompactList}\small\item\em $\sim$\+E\+C\+Sync 默认析构函数 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classECSync_a5fee4685105227f06155550f82ff0a0c}{E\+C\+Sync}} (\mbox{\hyperlink{classECSync}{E\+C\+Sync}} const \&a\+\_\+data)
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{classECSync}{E\+C\+Sync}} 拷贝构造函数 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classECSync}{E\+C\+Sync}} \mbox{\hyperlink{classECSync_a439b84bab342f25501663d10412b3d97}{operator=}} (\mbox{\hyperlink{classECSync}{E\+C\+Sync}} const \&a\+\_\+data)
+\begin{DoxyCompactList}\small\item\em operator = 拷贝构造函数 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+uint16\+\_\+t \mbox{\hyperlink{classECSync_a8e5924916d162e9f39a55060e0ff23e0}{alias}}
+\begin{DoxyCompactList}\small\item\em alias 别名，可以在连接顺序变化时识别特定的从站 \end{DoxyCompactList}\item 
+uint16\+\_\+t \mbox{\hyperlink{classECSync_add65e8edafa2d407755622947ca019c5}{position}}
+\begin{DoxyCompactList}\small\item\em position 从站位置，由\+Ether\+C\+A\+T网络连接顺序确定 \end{DoxyCompactList}\item 
+uint32\+\_\+t \mbox{\hyperlink{classECSync_a6ed3eadba238159ac6aef0c7b87b2949}{Vender\+ID}}
+\begin{DoxyCompactList}\small\item\em Vender\+ID 生产商\+ID \end{DoxyCompactList}\item 
+uint32\+\_\+t \mbox{\hyperlink{classECSync_ae64ae166e1a3ca36653df6ca59812533}{Productor\+ID}}
+\begin{DoxyCompactList}\small\item\em Productor\+ID 产品\+I\+D，一个生产商可以有多种产品 \end{DoxyCompactList}\item 
+Q\+Vector$<$ \mbox{\hyperlink{classECPdo}{E\+C\+Pdo}} $>$ \mbox{\hyperlink{classECSync_a1eef47f9b55730d28fe3074173105e1e}{Input\+Entrys}}
+\begin{DoxyCompactList}\small\item\em Input\+Entrys 输入接口(一般包含从站的\+T\+P\+DO) \end{DoxyCompactList}\item 
+Q\+Vector$<$ \mbox{\hyperlink{classECPdo}{E\+C\+Pdo}} $>$ \mbox{\hyperlink{classECSync_ac4ed3de5e0a9b27ee570bb7e1286b8b9}{Output\+Entrys}}
+\begin{DoxyCompactList}\small\item\em Output\+Entrys 输出接口(一般包含从站的\+R\+P\+DO) \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{classECSync}{E\+C\+Sync}} 类描述一个\+Ether\+C\+A\+T从站的所有数据同步信息 
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classECSync_a8a1a624a8aa3a21942905f6288a8af84}\label{classECSync_a8a1a624a8aa3a21942905f6288a8af84}} 
+\index{ECSync@{ECSync}!ECSync@{ECSync}}
+\index{ECSync@{ECSync}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{ECSync()}{ECSync()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily E\+C\+Sync\+::\+E\+C\+Sync (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+\mbox{\hyperlink{classECSync}{E\+C\+Sync}} 默认构造函数 
+
+\mbox{\Hypertarget{classECSync_a4a52d0a32a270288c5cfa77293d54c22}\label{classECSync_a4a52d0a32a270288c5cfa77293d54c22}} 
+\index{ECSync@{ECSync}!````~ECSync@{$\sim$ECSync}}
+\index{````~ECSync@{$\sim$ECSync}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{$\sim$ECSync()}{~ECSync()}}
+{\footnotesize\ttfamily E\+C\+Sync\+::$\sim$\+E\+C\+Sync (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+$\sim$\+E\+C\+Sync 默认析构函数 
+
+\mbox{\Hypertarget{classECSync_a5fee4685105227f06155550f82ff0a0c}\label{classECSync_a5fee4685105227f06155550f82ff0a0c}} 
+\index{ECSync@{ECSync}!ECSync@{ECSync}}
+\index{ECSync@{ECSync}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{ECSync()}{ECSync()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily E\+C\+Sync\+::\+E\+C\+Sync (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECSync}{E\+C\+Sync}} const \&}]{a\+\_\+data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+\mbox{\hyperlink{classECSync}{E\+C\+Sync}} 拷贝构造函数 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+data} & 被拷贝的对象 \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classECSync_a439b84bab342f25501663d10412b3d97}\label{classECSync_a439b84bab342f25501663d10412b3d97}} 
+\index{ECSync@{ECSync}!operator=@{operator=}}
+\index{operator=@{operator=}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{operator=()}{operator=()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classECSync}{E\+C\+Sync}} E\+C\+Sync\+::operator= (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECSync}{E\+C\+Sync}} const \&}]{a\+\_\+data }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+operator = 拷贝构造函数 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+data} & 被拷贝的对象 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+拷贝后的对象 
+\end{DoxyReturn}
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classECSync_a8e5924916d162e9f39a55060e0ff23e0}\label{classECSync_a8e5924916d162e9f39a55060e0ff23e0}} 
+\index{ECSync@{ECSync}!alias@{alias}}
+\index{alias@{alias}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{alias}{alias}}
+{\footnotesize\ttfamily uint16\+\_\+t E\+C\+Sync\+::alias}
+
+
+
+alias 别名，可以在连接顺序变化时识别特定的从站 
+
+\mbox{\Hypertarget{classECSync_a1eef47f9b55730d28fe3074173105e1e}\label{classECSync_a1eef47f9b55730d28fe3074173105e1e}} 
+\index{ECSync@{ECSync}!InputEntrys@{InputEntrys}}
+\index{InputEntrys@{InputEntrys}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{InputEntrys}{InputEntrys}}
+{\footnotesize\ttfamily Q\+Vector$<$\mbox{\hyperlink{classECPdo}{E\+C\+Pdo}}$>$ E\+C\+Sync\+::\+Input\+Entrys}
+
+
+
+Input\+Entrys 输入接口(一般包含从站的\+T\+P\+DO) 
+
+\mbox{\Hypertarget{classECSync_ac4ed3de5e0a9b27ee570bb7e1286b8b9}\label{classECSync_ac4ed3de5e0a9b27ee570bb7e1286b8b9}} 
+\index{ECSync@{ECSync}!OutputEntrys@{OutputEntrys}}
+\index{OutputEntrys@{OutputEntrys}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{OutputEntrys}{OutputEntrys}}
+{\footnotesize\ttfamily Q\+Vector$<$\mbox{\hyperlink{classECPdo}{E\+C\+Pdo}}$>$ E\+C\+Sync\+::\+Output\+Entrys}
+
+
+
+Output\+Entrys 输出接口(一般包含从站的\+R\+P\+DO) 
+
+\mbox{\Hypertarget{classECSync_add65e8edafa2d407755622947ca019c5}\label{classECSync_add65e8edafa2d407755622947ca019c5}} 
+\index{ECSync@{ECSync}!position@{position}}
+\index{position@{position}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{position}{position}}
+{\footnotesize\ttfamily uint16\+\_\+t E\+C\+Sync\+::position}
+
+
+
+position 从站位置，由\+Ether\+C\+A\+T网络连接顺序确定 
+
+\mbox{\Hypertarget{classECSync_ae64ae166e1a3ca36653df6ca59812533}\label{classECSync_ae64ae166e1a3ca36653df6ca59812533}} 
+\index{ECSync@{ECSync}!ProductorID@{ProductorID}}
+\index{ProductorID@{ProductorID}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{ProductorID}{ProductorID}}
+{\footnotesize\ttfamily uint32\+\_\+t E\+C\+Sync\+::\+Productor\+ID}
+
+
+
+Productor\+ID 产品\+I\+D，一个生产商可以有多种产品 
+
+\mbox{\Hypertarget{classECSync_a6ed3eadba238159ac6aef0c7b87b2949}\label{classECSync_a6ed3eadba238159ac6aef0c7b87b2949}} 
+\index{ECSync@{ECSync}!VenderID@{VenderID}}
+\index{VenderID@{VenderID}!ECSync@{ECSync}}
+\doxysubsubsection{\texorpdfstring{VenderID}{VenderID}}
+{\footnotesize\ttfamily uint32\+\_\+t E\+C\+Sync\+::\+Vender\+ID}
+
+
+
+Vender\+ID 生产商\+ID 
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{ecnetcfg_8h}{ecnetcfg.\+h}}\end{DoxyCompactItemize}

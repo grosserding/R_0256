@@ -1,0 +1,503 @@
+\hypertarget{classDS402Joint}{}\doxysection{D\+S402\+Joint类 参考}
+\label{classDS402Joint}\index{DS402Joint@{DS402Joint}}
+
+
+\mbox{\hyperlink{classDS402Joint}{D\+S402\+Joint}} 类抽象表示\+CiA D\+S402类型驱动器  
+
+
+
+
+{\ttfamily \#include $<$ds402joint.\+h$>$}
+
+
+
+D\+S402\+Joint 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{de/dbb/classDS402Joint__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}}
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} 结构体表示配置信息 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structDS402Joint_1_1DS402JointInput}{D\+S402\+Joint\+Input}}
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{structDS402Joint_1_1DS402JointInput}{D\+S402\+Joint\+Input}} 结构体表示输入变量 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput}{D\+S402\+Joint\+Output}}
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput}{D\+S402\+Joint\+Output}} 结构体表示输出变量 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionDS402Joint_1_1Obj6040Ctrlword}{Obj6040\+Ctrlword}}
+\item 
+union \mbox{\hyperlink{unionDS402Joint_1_1Obj6041Staword}{Obj6041\+Staword}}
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{unionDS402Joint_1_1Obj6041Staword}{Obj6041\+Staword}} 联合体表示\+CiA D\+S402中的状态字结构，地址6041h-\/00h \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 类型}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}{D\+S402\+Joint\+Work\+Mode}} \{ \newline
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}{Encoder}} =-\/3, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}{Cyclic\+Sync\+Position}} =8, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}{Profile\+Position}} =1, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}{Profile\+Torque}} =4, 
+\newline
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}{Mit\+Mix\+Mode}} =50, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}{No\+Interplor\+Cyclic\+Sync\+Position}} =56, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}{Encoder}} =-\/3, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}{Cyclic\+Sync\+Position}} =8, 
+\newline
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}{Profile\+Position}} =1, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}{Profile\+Torque}} =4, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}{Mit\+Mix\+Mode}} =50, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}{No\+Interplor\+Cyclic\+Sync\+Position}} =56
+ \}
+\item 
+enum \mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}{D\+S402\+Joint\+Work\+Mode}} \{ \newline
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}{Encoder}} =-\/3, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}{Cyclic\+Sync\+Position}} =8, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}{Profile\+Position}} =1, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}{Profile\+Torque}} =4, 
+\newline
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}{Mit\+Mix\+Mode}} =50, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}{No\+Interplor\+Cyclic\+Sync\+Position}} =56, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}{Encoder}} =-\/3, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}{Cyclic\+Sync\+Position}} =8, 
+\newline
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}{Profile\+Position}} =1, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}{Profile\+Torque}} =4, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}{Mit\+Mix\+Mode}} =50, 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}{No\+Interplor\+Cyclic\+Sync\+Position}} =56
+ \}
+\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classDS402Joint_a23c18926e7198e31c3913fb67d06c05d}{D\+S402\+Joint}} ()
+\item 
+void \mbox{\hyperlink{classDS402Joint_a7eec7aa83b1f494a03e834ce4ed1f426}{init}} ()
+\begin{DoxyCompactList}\small\item\em init初始化 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDS402Joint_a268850c33298e26b3e10e29021eaffbb}{aft\+Loop}} ()
+\begin{DoxyCompactList}\small\item\em aft\+Loop后置轮询 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDS402Joint_aa91da3c7eeca7948754c2c8263acdffb}{pre\+Loop}} ()
+\begin{DoxyCompactList}\small\item\em pre\+Loop 前置轮询 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDS402Joint_a7cf889b36bc6297a3c30703a3d8e2adb}{load\+Cfg}} (\mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} \&a\+\_\+cfg)
+\begin{DoxyCompactList}\small\item\em load\+Cfg加载配置 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classDS402Joint_a23c18926e7198e31c3913fb67d06c05d}{D\+S402\+Joint}} ()
+\item 
+void \mbox{\hyperlink{classDS402Joint_a7eec7aa83b1f494a03e834ce4ed1f426}{init}} ()
+\begin{DoxyCompactList}\small\item\em init初始化 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDS402Joint_a268850c33298e26b3e10e29021eaffbb}{aft\+Loop}} ()
+\begin{DoxyCompactList}\small\item\em aft\+Loop后置轮询 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDS402Joint_aa91da3c7eeca7948754c2c8263acdffb}{pre\+Loop}} ()
+\begin{DoxyCompactList}\small\item\em pre\+Loop 前置轮询 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classDS402Joint_a7cf889b36bc6297a3c30703a3d8e2adb}{load\+Cfg}} (\mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} \&a\+\_\+cfg)
+\begin{DoxyCompactList}\small\item\em load\+Cfg加载配置 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classDS402Joint_a594136ecf9019ad76221358cd8a50762}{m\+\_\+has\+Been\+Enabled}} =false
+\begin{DoxyCompactList}\small\item\em m\+\_\+has\+Been\+Enabled 已被使能过一次的标记，用来防止不停重复使能电机 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structDS402Joint_1_1DS402JointInput}{D\+S402\+Joint\+Input}} \mbox{\hyperlink{classDS402Joint_ab8e4cd0835b0949ace1ba376838e7542}{input}}
+\begin{DoxyCompactList}\small\item\em input 输入变量实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput}{D\+S402\+Joint\+Output}} \mbox{\hyperlink{classDS402Joint_ae7f42fcbd97c0a1cf82911abae83a7ef}{output}}
+\begin{DoxyCompactList}\small\item\em output 输出变量实例 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classDS402Joint_a2ea7d7c00e08ded3fe844c1236007d3f}{m\+\_\+set\+Point}} =false
+\begin{DoxyCompactList}\small\item\em m\+\_\+set\+Point 轮廓位置模式下用于反复反转set\+Point的变量 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Protected 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{unionDS402Joint_1_1Obj6040Ctrlword}{Obj6040\+Ctrlword}} \mbox{\hyperlink{classDS402Joint_a17c18bfee4f56eac553b03f02363a7d1}{m\+\_\+ctrlword}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+ctrlword 控制字实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{unionDS402Joint_1_1Obj6041Staword}{Obj6041\+Staword}} \mbox{\hyperlink{classDS402Joint_a1ea5a2ddf5a8fb90adfe27caa305d9df}{m\+\_\+staword}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+staword 状态字实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} \mbox{\hyperlink{classDS402Joint_a4249a565bf9fa6bc8aea6ac2ea758a61}{m\+\_\+cfg}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+cfg 配置实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structDS402Joint_1_1DS402JointInput}{D\+S402\+Joint\+Input}} \mbox{\hyperlink{classDS402Joint_aefb450f4ee360c793ec038160373eda1}{m\+\_\+last\+Input}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+last\+Input 上周期输入内容镜像 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}{D\+S402\+Joint\+Work\+Mode}} \mbox{\hyperlink{classDS402Joint_a5396bf640095202d8cc40f09130cfec4}{m\+\_\+work\+Mode}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+work\+Mode 当前工作模式（状态机状态） \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classDS402Joint_a086ea2b136c807d9899f988d02efb0fe}{m\+\_\+last\+Output\+Pos}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+last\+Output\+Pos 上周期输出的位置 \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classDS402Joint_a212cb37ce6ac19ede6ed7b5c2fb20072}{m\+\_\+last\+Vel\+Plan}} =0.\+0f
+\begin{DoxyCompactList}\small\item\em m\+\_\+last\+Vel\+Plan 上周期的速度规划 \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classDS402Joint_a63bfaa72f648b05b3291289064f0ed3d}{m\+\_\+dt}} =0.\+0005f
+\begin{DoxyCompactList}\small\item\em m\+\_\+dt 轮询时间间隔 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{classDS402Joint}{D\+S402\+Joint}} 类抽象表示\+CiA D\+S402类型驱动器 
+
+\doxysubsection{成员枚举类型说明}
+\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}} 
+\index{DS402Joint@{DS402Joint}!DS402JointWorkMode@{DS402JointWorkMode}}
+\index{DS402JointWorkMode@{DS402JointWorkMode}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{DS402JointWorkMode}{DS402JointWorkMode}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}{D\+S402\+Joint\+::\+D\+S402\+Joint\+Work\+Mode}}}
+
+枚举表示关节工作模式 \begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Encoder@{Encoder}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!Encoder@{Encoder}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}} 
+Encoder&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{CyclicSyncPosition@{CyclicSyncPosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!CyclicSyncPosition@{CyclicSyncPosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}} 
+Cyclic\+Sync\+Position&周期位置同步模式（上位主控做运行轨迹规划），默认打开\+S规划插补 ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ProfilePosition@{ProfilePosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!ProfilePosition@{ProfilePosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}} 
+Profile\+Position&轮廓位置模式（驱动器作运行轨迹规划） ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ProfileTorque@{ProfileTorque}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!ProfileTorque@{ProfileTorque}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}} 
+Profile\+Torque&力矩模式 ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MitMixMode@{MitMixMode}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!MitMixMode@{MitMixMode}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}} 
+Mit\+Mix\+Mode&仿\+Mit四足机器人力位混合控制 ~\newline
+
+
+仿\+Mit四足机器人力位混合控制 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NoInterplorCyclicSyncPosition@{NoInterplorCyclicSyncPosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!NoInterplorCyclicSyncPosition@{NoInterplorCyclicSyncPosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}} 
+No\+Interplor\+Cyclic\+Sync\+Position&去除\+S规划的周期位置同步模式（上位主控做运行轨迹规划） \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Encoder@{Encoder}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!Encoder@{Encoder}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}} 
+Encoder&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{CyclicSyncPosition@{CyclicSyncPosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!CyclicSyncPosition@{CyclicSyncPosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}} 
+Cyclic\+Sync\+Position&周期位置同步模式（上位主控做运行轨迹规划），默认打开\+S规划插补 ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ProfilePosition@{ProfilePosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!ProfilePosition@{ProfilePosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}} 
+Profile\+Position&轮廓位置模式（驱动器作运行轨迹规划） ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ProfileTorque@{ProfileTorque}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!ProfileTorque@{ProfileTorque}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}} 
+Profile\+Torque&力矩模式 ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MitMixMode@{MitMixMode}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!MitMixMode@{MitMixMode}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}} 
+Mit\+Mix\+Mode&仿\+Mit四足机器人力位混合控制 ~\newline
+
+
+仿\+Mit四足机器人力位混合控制 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NoInterplorCyclicSyncPosition@{NoInterplorCyclicSyncPosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!NoInterplorCyclicSyncPosition@{NoInterplorCyclicSyncPosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}} 
+No\+Interplor\+Cyclic\+Sync\+Position&去除\+S规划的周期位置同步模式（上位主控做运行轨迹规划） \\
+\hline
+
+\end{DoxyEnumFields}
+\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}} 
+\index{DS402Joint@{DS402Joint}!DS402JointWorkMode@{DS402JointWorkMode}}
+\index{DS402JointWorkMode@{DS402JointWorkMode}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{DS402JointWorkMode}{DS402JointWorkMode}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}{D\+S402\+Joint\+::\+D\+S402\+Joint\+Work\+Mode}}}
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Encoder@{Encoder}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!Encoder@{Encoder}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}} 
+Encoder&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{CyclicSyncPosition@{CyclicSyncPosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!CyclicSyncPosition@{CyclicSyncPosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}} 
+Cyclic\+Sync\+Position&周期位置同步模式（上位主控做运行轨迹规划），默认打开\+S规划插补 ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ProfilePosition@{ProfilePosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!ProfilePosition@{ProfilePosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}} 
+Profile\+Position&轮廓位置模式（驱动器作运行轨迹规划） ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ProfileTorque@{ProfileTorque}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!ProfileTorque@{ProfileTorque}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}} 
+Profile\+Torque&力矩模式 ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MitMixMode@{MitMixMode}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!MitMixMode@{MitMixMode}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}} 
+Mit\+Mix\+Mode&仿\+Mit四足机器人力位混合控制 ~\newline
+
+
+仿\+Mit四足机器人力位混合控制 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NoInterplorCyclicSyncPosition@{NoInterplorCyclicSyncPosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!NoInterplorCyclicSyncPosition@{NoInterplorCyclicSyncPosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}} 
+No\+Interplor\+Cyclic\+Sync\+Position&去除\+S规划的周期位置同步模式（上位主控做运行轨迹规划） \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Encoder@{Encoder}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!Encoder@{Encoder}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a9fbf52ac9fe490b56ceeae8ef4852ebb}} 
+Encoder&\\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{CyclicSyncPosition@{CyclicSyncPosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!CyclicSyncPosition@{CyclicSyncPosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aa3a041fc827ceb3560038fe2ade66a01}} 
+Cyclic\+Sync\+Position&周期位置同步模式（上位主控做运行轨迹规划），默认打开\+S规划插补 ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ProfilePosition@{ProfilePosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!ProfilePosition@{ProfilePosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527ad0d4674385a1037cd3dfb9eefb3de2b8}} 
+Profile\+Position&轮廓位置模式（驱动器作运行轨迹规划） ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{ProfileTorque@{ProfileTorque}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!ProfileTorque@{ProfileTorque}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527aec9f21cb20620b2bade7585c5862fbce}} 
+Profile\+Torque&力矩模式 ~\newline
+ \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{MitMixMode@{MitMixMode}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!MitMixMode@{MitMixMode}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a449db40f2d7329ad7fe5fb741ad7d490}} 
+Mit\+Mix\+Mode&仿\+Mit四足机器人力位混合控制 ~\newline
+
+
+仿\+Mit四足机器人力位混合控制 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{NoInterplorCyclicSyncPosition@{NoInterplorCyclicSyncPosition}!DS402Joint@{DS402Joint}}\index{DS402Joint@{DS402Joint}!NoInterplorCyclicSyncPosition@{NoInterplorCyclicSyncPosition}}}\mbox{\Hypertarget{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}\label{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527a18a34b9f18760e91643a85f4e1d5ca09}} 
+No\+Interplor\+Cyclic\+Sync\+Position&去除\+S规划的周期位置同步模式（上位主控做运行轨迹规划） \\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classDS402Joint_a23c18926e7198e31c3913fb67d06c05d}\label{classDS402Joint_a23c18926e7198e31c3913fb67d06c05d}} 
+\index{DS402Joint@{DS402Joint}!DS402Joint@{DS402Joint}}
+\index{DS402Joint@{DS402Joint}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{DS402Joint()}{DS402Joint()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily D\+S402\+Joint\+::\+D\+S402\+Joint (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classDS402Joint_a23c18926e7198e31c3913fb67d06c05d}\label{classDS402Joint_a23c18926e7198e31c3913fb67d06c05d}} 
+\index{DS402Joint@{DS402Joint}!DS402Joint@{DS402Joint}}
+\index{DS402Joint@{DS402Joint}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{DS402Joint()}{DS402Joint()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily D\+S402\+Joint\+::\+D\+S402\+Joint (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classDS402Joint_a268850c33298e26b3e10e29021eaffbb}\label{classDS402Joint_a268850c33298e26b3e10e29021eaffbb}} 
+\index{DS402Joint@{DS402Joint}!aftLoop@{aftLoop}}
+\index{aftLoop@{aftLoop}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{aftLoop()}{aftLoop()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily void D\+S402\+Joint\+::aft\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+aft\+Loop后置轮询 
+
+\mbox{\Hypertarget{classDS402Joint_a268850c33298e26b3e10e29021eaffbb}\label{classDS402Joint_a268850c33298e26b3e10e29021eaffbb}} 
+\index{DS402Joint@{DS402Joint}!aftLoop@{aftLoop}}
+\index{aftLoop@{aftLoop}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{aftLoop()}{aftLoop()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily void D\+S402\+Joint\+::aft\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+aft\+Loop后置轮询 
+
+\mbox{\Hypertarget{classDS402Joint_a7eec7aa83b1f494a03e834ce4ed1f426}\label{classDS402Joint_a7eec7aa83b1f494a03e834ce4ed1f426}} 
+\index{DS402Joint@{DS402Joint}!init@{init}}
+\index{init@{init}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily void D\+S402\+Joint\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+init初始化 
+
+\mbox{\Hypertarget{classDS402Joint_a7eec7aa83b1f494a03e834ce4ed1f426}\label{classDS402Joint_a7eec7aa83b1f494a03e834ce4ed1f426}} 
+\index{DS402Joint@{DS402Joint}!init@{init}}
+\index{init@{init}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily void D\+S402\+Joint\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+init初始化 
+
+\mbox{\Hypertarget{classDS402Joint_a7cf889b36bc6297a3c30703a3d8e2adb}\label{classDS402Joint_a7cf889b36bc6297a3c30703a3d8e2adb}} 
+\index{DS402Joint@{DS402Joint}!loadCfg@{loadCfg}}
+\index{loadCfg@{loadCfg}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{loadCfg()}{loadCfg()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily void D\+S402\+Joint\+::load\+Cfg (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} \&}]{a\+\_\+cfg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+load\+Cfg加载配置 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+cfg配置内容} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classDS402Joint_a7cf889b36bc6297a3c30703a3d8e2adb}\label{classDS402Joint_a7cf889b36bc6297a3c30703a3d8e2adb}} 
+\index{DS402Joint@{DS402Joint}!loadCfg@{loadCfg}}
+\index{loadCfg@{loadCfg}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{loadCfg()}{loadCfg()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily void D\+S402\+Joint\+::load\+Cfg (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} \&}]{a\+\_\+cfg }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+load\+Cfg加载配置 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+cfg配置内容} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classDS402Joint_aa91da3c7eeca7948754c2c8263acdffb}\label{classDS402Joint_aa91da3c7eeca7948754c2c8263acdffb}} 
+\index{DS402Joint@{DS402Joint}!preLoop@{preLoop}}
+\index{preLoop@{preLoop}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{preLoop()}{preLoop()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily void D\+S402\+Joint\+::pre\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+pre\+Loop 前置轮询 
+
+\mbox{\Hypertarget{classDS402Joint_aa91da3c7eeca7948754c2c8263acdffb}\label{classDS402Joint_aa91da3c7eeca7948754c2c8263acdffb}} 
+\index{DS402Joint@{DS402Joint}!preLoop@{preLoop}}
+\index{preLoop@{preLoop}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{preLoop()}{preLoop()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily void D\+S402\+Joint\+::pre\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+pre\+Loop 前置轮询 
+
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classDS402Joint_ab8e4cd0835b0949ace1ba376838e7542}\label{classDS402Joint_ab8e4cd0835b0949ace1ba376838e7542}} 
+\index{DS402Joint@{DS402Joint}!input@{input}}
+\index{input@{input}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{input}{input}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structDS402Joint_1_1DS402JointInput}{D\+S402\+Joint\+Input}} D\+S402\+Joint\+::input}
+
+
+
+input 输入变量实例 
+
+\mbox{\Hypertarget{classDS402Joint_a4249a565bf9fa6bc8aea6ac2ea758a61}\label{classDS402Joint_a4249a565bf9fa6bc8aea6ac2ea758a61}} 
+\index{DS402Joint@{DS402Joint}!m\_cfg@{m\_cfg}}
+\index{m\_cfg@{m\_cfg}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_cfg}{m\_cfg}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} D\+S402\+Joint\+::m\+\_\+cfg\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+m\+\_\+cfg 配置实例 
+
+\mbox{\Hypertarget{classDS402Joint_a17c18bfee4f56eac553b03f02363a7d1}\label{classDS402Joint_a17c18bfee4f56eac553b03f02363a7d1}} 
+\index{DS402Joint@{DS402Joint}!m\_ctrlword@{m\_ctrlword}}
+\index{m\_ctrlword@{m\_ctrlword}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_ctrlword}{m\_ctrlword}}
+{\footnotesize\ttfamily \mbox{\hyperlink{unionDS402Joint_1_1Obj6040Ctrlword}{Obj6040\+Ctrlword}} D\+S402\+Joint\+::m\+\_\+ctrlword\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+m\+\_\+ctrlword 控制字实例 
+
+\mbox{\Hypertarget{classDS402Joint_a63bfaa72f648b05b3291289064f0ed3d}\label{classDS402Joint_a63bfaa72f648b05b3291289064f0ed3d}} 
+\index{DS402Joint@{DS402Joint}!m\_dt@{m\_dt}}
+\index{m\_dt@{m\_dt}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_dt}{m\_dt}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::m\+\_\+dt =0.\+0005f\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+m\+\_\+dt 轮询时间间隔 
+
+\mbox{\Hypertarget{classDS402Joint_a594136ecf9019ad76221358cd8a50762}\label{classDS402Joint_a594136ecf9019ad76221358cd8a50762}} 
+\index{DS402Joint@{DS402Joint}!m\_hasBeenEnabled@{m\_hasBeenEnabled}}
+\index{m\_hasBeenEnabled@{m\_hasBeenEnabled}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_hasBeenEnabled}{m\_hasBeenEnabled}}
+{\footnotesize\ttfamily bool D\+S402\+Joint\+::m\+\_\+has\+Been\+Enabled =false}
+
+
+
+m\+\_\+has\+Been\+Enabled 已被使能过一次的标记，用来防止不停重复使能电机 
+
+\mbox{\Hypertarget{classDS402Joint_aefb450f4ee360c793ec038160373eda1}\label{classDS402Joint_aefb450f4ee360c793ec038160373eda1}} 
+\index{DS402Joint@{DS402Joint}!m\_lastInput@{m\_lastInput}}
+\index{m\_lastInput@{m\_lastInput}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_lastInput}{m\_lastInput}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structDS402Joint_1_1DS402JointInput}{D\+S402\+Joint\+Input}} D\+S402\+Joint\+::m\+\_\+last\+Input\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+m\+\_\+last\+Input 上周期输入内容镜像 
+
+\mbox{\Hypertarget{classDS402Joint_a086ea2b136c807d9899f988d02efb0fe}\label{classDS402Joint_a086ea2b136c807d9899f988d02efb0fe}} 
+\index{DS402Joint@{DS402Joint}!m\_lastOutputPos@{m\_lastOutputPos}}
+\index{m\_lastOutputPos@{m\_lastOutputPos}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_lastOutputPos}{m\_lastOutputPos}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::m\+\_\+last\+Output\+Pos\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+m\+\_\+last\+Output\+Pos 上周期输出的位置 
+
+\mbox{\Hypertarget{classDS402Joint_a212cb37ce6ac19ede6ed7b5c2fb20072}\label{classDS402Joint_a212cb37ce6ac19ede6ed7b5c2fb20072}} 
+\index{DS402Joint@{DS402Joint}!m\_lastVelPlan@{m\_lastVelPlan}}
+\index{m\_lastVelPlan@{m\_lastVelPlan}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_lastVelPlan}{m\_lastVelPlan}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::m\+\_\+last\+Vel\+Plan =0.\+0f\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+m\+\_\+last\+Vel\+Plan 上周期的速度规划 
+
+\mbox{\Hypertarget{classDS402Joint_a2ea7d7c00e08ded3fe844c1236007d3f}\label{classDS402Joint_a2ea7d7c00e08ded3fe844c1236007d3f}} 
+\index{DS402Joint@{DS402Joint}!m\_setPoint@{m\_setPoint}}
+\index{m\_setPoint@{m\_setPoint}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_setPoint}{m\_setPoint}}
+{\footnotesize\ttfamily bool D\+S402\+Joint\+::m\+\_\+set\+Point =false}
+
+
+
+m\+\_\+set\+Point 轮廓位置模式下用于反复反转set\+Point的变量 
+
+\mbox{\Hypertarget{classDS402Joint_a1ea5a2ddf5a8fb90adfe27caa305d9df}\label{classDS402Joint_a1ea5a2ddf5a8fb90adfe27caa305d9df}} 
+\index{DS402Joint@{DS402Joint}!m\_staword@{m\_staword}}
+\index{m\_staword@{m\_staword}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_staword}{m\_staword}}
+{\footnotesize\ttfamily \mbox{\hyperlink{unionDS402Joint_1_1Obj6041Staword}{Obj6041\+Staword}} D\+S402\+Joint\+::m\+\_\+staword\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+m\+\_\+staword 状态字实例 
+
+\mbox{\Hypertarget{classDS402Joint_a5396bf640095202d8cc40f09130cfec4}\label{classDS402Joint_a5396bf640095202d8cc40f09130cfec4}} 
+\index{DS402Joint@{DS402Joint}!m\_workMode@{m\_workMode}}
+\index{m\_workMode@{m\_workMode}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{m\_workMode}{m\_workMode}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classDS402Joint_a72c4f07fee43ab3d8cfb1fd677c28527}{D\+S402\+Joint\+Work\+Mode}} D\+S402\+Joint\+::m\+\_\+work\+Mode\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+m\+\_\+work\+Mode 当前工作模式（状态机状态） 
+
+\mbox{\Hypertarget{classDS402Joint_ae7f42fcbd97c0a1cf82911abae83a7ef}\label{classDS402Joint_ae7f42fcbd97c0a1cf82911abae83a7ef}} 
+\index{DS402Joint@{DS402Joint}!output@{output}}
+\index{output@{output}!DS402Joint@{DS402Joint}}
+\doxysubsubsection{\texorpdfstring{output}{output}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structDS402Joint_1_1DS402JointOutput}{D\+S402\+Joint\+Output}} D\+S402\+Joint\+::output}
+
+
+
+output 输出变量实例 
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{devices_2ds402joint_8h}{ds402joint.\+h}}\item 
+devices/\mbox{\hyperlink{devices_2ds402joint_8cpp}{ds402joint.\+cpp}}\end{DoxyCompactItemize}

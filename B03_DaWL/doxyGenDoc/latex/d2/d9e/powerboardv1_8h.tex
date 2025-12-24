@@ -1,0 +1,42 @@
+\hypertarget{powerboardv1_8h}{}\doxysection{devices/powerboardv1.h 文件参考}
+\label{powerboardv1_8h}\index{devices/powerboardv1.h@{devices/powerboardv1.h}}
+{\ttfamily \#include $<$Q\+Object$>$}\newline
+{\ttfamily \#include $<$Q\+Modbus\+Rtu\+Serial\+Master$>$}\newline
+{\ttfamily \#include $<$Q\+String$>$}\newline
+powerboardv1.\+h 的引用(Include)关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{d7/d0c/powerboardv1_8h__incl}
+\end{center}
+\end{figure}
+此图展示该文件直接或间接的被哪些文件引用了\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{dd/d05/powerboardv1_8h__dep__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{classPowerBoardV1}{Power\+Board\+V1}}
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{classPowerBoardV1}{Power\+Board\+V1}} 类实现电源版通讯接口，通过\+M\+O\+D\+B\+U\+S-\/\+R\+T\+U主站协议与电源板串口通讯 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1}{Power\+Board\+V1\+::\+Sta\+Reg1}}
+\begin{DoxyCompactList}\small\item\em Sta\+Reg1是从站对象字典内容，按位表示当前状态值 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg2}{Power\+Board\+V1\+::\+Sta\+Reg2}}
+\begin{DoxyCompactList}\small\item\em Sta\+Reg2是从站对象字典内容，按位表示当前状态值,预留不用 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1BitReg}{Power\+Board\+V1\+::\+Bit\+Reg}}
+\begin{DoxyCompactList}\small\item\em Bit\+Reg按位表示\+I\+O内容 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1}{Power\+Board\+V1\+::\+Cmd\+Reg1}}
+\begin{DoxyCompactList}\small\item\em Cmd\+Reg1是从站对象字典内容，按位表示指令 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardInput}{Power\+Board\+V1\+::\+Power\+Board\+Input}}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+Input结构体表示该类的输入结构 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardOutput}{Power\+Board\+V1\+::\+Power\+Board\+Output}}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+Output结构体表示该类的输出结构 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structPowerBoardV1_1_1PowerBoardCfg}{Power\+Board\+V1\+::\+Power\+Board\+Cfg}}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+Cfg结构体表示该类的配置结构 \end{DoxyCompactList}\item 
+union \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD}{Power\+Board\+V1\+::\+Power\+Board\+OD}}
+\begin{DoxyCompactList}\small\item\em Power\+Board\+O\+D联合体表示\+M\+O\+D\+B\+U\+S通讯对象字典 \end{DoxyCompactList}\end{DoxyCompactItemize}

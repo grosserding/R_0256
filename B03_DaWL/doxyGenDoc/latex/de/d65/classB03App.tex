@@ -1,0 +1,522 @@
+\hypertarget{classB03App}{}\doxysection{B03\+App类 参考}
+\label{classB03App}\index{B03App@{B03App}}
+
+
+\mbox{\hyperlink{classB03App}{B03\+App}} 类集成\+Ether\+C\+A\+T通讯、\+R\+O\+S通讯、关节状态控制、\+I\+M\+U通讯、电源版通讯等功能， 通过\+R\+O\+S接口提供整机硬件访问接口  
+
+
+
+
+{\ttfamily \#include $<$b03app.\+h$>$}
+
+
+
+类 B03\+App 继承关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=136pt]{da/da0/classB03App__inherit__graph}
+\end{center}
+\end{figure}
+
+
+B03\+App 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{dc/d77/classB03App__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public 类型}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491}{B03\+App\+State}} \{ \newline
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27}{Uninitalized}} =0, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a06245942b29f29542f7906b5c9f5692b}{Self\+Checking}} =1, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a17512f8268275754942efcdcd9ff516a}{Error}} =2, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491abde00f5a2bad8e3ff7ababaa614c81da}{Running}} =0x10, 
+\newline
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a3b60baec820142dbd9e9164a9e17f40f}{Running\+\_\+\+Init}} =0x10, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491af6173e9ebdae0fb047b7a7bcb4b7bf72}{Running\+\_\+\+Idle}} =0x11, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a6312c508f0ef66aad5aaeb60580c70cc}{Running\+\_\+\+Torq\+Mode}} =0x12, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a9528b60a32b8e4e4bb2a59412701e243}{Running\+\_\+\+Vel\+Mode}} =0x13, 
+\newline
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a1b16c61d82ea766d2b66cccc694adf20}{Running\+\_\+\+Pos\+Pre\+Move}} =0x18, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a21c7ecb351d7b1b4b66c54da1675fa58}{Running\+\_\+\+Pos\+Mode}} =0x14, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491adb5fe9a2077bab31f1951ffb3f08d990}{Running\+\_\+\+Mit\+Mode}} =0x15, 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a533d195e2a3b0e7951b8ff5467db662f}{Disabled}} =-\/1
+ \}
+\begin{DoxyCompactList}\small\item\em B03\+App\+State 枚举表示硬件的运行模式状态 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 槽}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classB03App_a7c4bc78c672000b75a6bb787000027bf}{on\+\_\+loop\+Thread3rd}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classB03App_acb971c810546178b8dbc5c77d755b519}{B03\+App}} (Q\+Object $\ast$parent=nullptr)
+\item 
+virtual \mbox{\hyperlink{classB03App_a4a1c0a3dbf562adfc25c74d4d2d78093}{$\sim$\+B03\+App}} ()
+\item 
+bool \mbox{\hyperlink{classB03App_a742be178f826fda5ff1999c127cea2ac}{init}} ()
+\begin{DoxyCompactList}\small\item\em init 初始化 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03App_a84fabc0229f24981281a13cc849ff400}{timer\+Event}} (Q\+Timer\+Event $\ast$event) override
+\begin{DoxyCompactList}\small\item\em timer\+Event Q\+Object定时器事件回调函数，通过start\+Timer()启动定时器 \end{DoxyCompactList}\item 
+Q\+Vector$<$ \mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} $>$ \mbox{\hyperlink{classB03App_a8d6a2e88c161a3061d489ca282fdbcbd}{ether\+Cat\+Cfg}} ()
+\begin{DoxyCompactList}\small\item\em ether\+Cat\+Cfg 获得默认的\+Ether\+C\+A\+T网络配置 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03App_a22f59b05bb110b9d3c7e736b7b7e0220}{start\+Thread}} ()
+\begin{DoxyCompactList}\small\item\em start\+Thread启动所有工作线程 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03App_a729b0e5426d94ebbc9240db0909263d6}{stop\+Thread}} ()
+\begin{DoxyCompactList}\small\item\em stop\+Thread停止所有工作线程 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{静态 Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+static void $\ast$ \mbox{\hyperlink{classB03App_aa98c1eb537ff4f6df0db0edabcb9e5bf}{Thread1st}} (void $\ast$a\+\_\+param)
+\begin{DoxyCompactList}\small\item\em Thread1st 第一工作线程，包含电机模式控制、\+Ether\+C\+A\+T主站通讯 \end{DoxyCompactList}\item 
+static void $\ast$ \mbox{\hyperlink{classB03App_ae7baba534d9cbe9dfa8aba904f220062}{Thread2nd}} (void $\ast$a\+\_\+param)
+\begin{DoxyCompactList}\small\item\em Thread2nd 第二工作线程，包含\+R\+O\+S通讯、电源板通讯、\+I\+M\+U通讯、其他\+C\+A\+N设备通讯 \end{DoxyCompactList}\item 
+static void $\ast$ \mbox{\hyperlink{classB03App_acfe7e3efbac1b25df731d86ec73fb362}{Regist\+App}} (\mbox{\hyperlink{classB03App}{B03\+App}} $\ast$a\+\_\+ptr)
+\begin{DoxyCompactList}\small\item\em Regist\+App 注册实时工作实例 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classECIghMaster}{E\+C\+Igh\+Master}} \mbox{\hyperlink{classB03App_aa0048eea569bc0c9aafe79f5f850384c}{m\+\_\+\+Igh\+Master}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+\+Igh\+Master 基于\+Igh的\+Ether\+C\+A\+T主站 \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classB03App_a948acddd3e1d3bedf50aafb737ef7830}{m\+\_\+joint\+Pdo\+Config\+Step}} =0
+\item 
+\mbox{\hyperlink{classB03RosInterFace}{B03\+Ros\+Inter\+Face}} \mbox{\hyperlink{classB03App_a1ee6cbf6a01bc4949f4ba32c88c1d5ec}{m\+\_\+ros\+If}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+imu Xsense Mti-\/300 A\+R\+HS 姿态传感器接口实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classUsbCanDevs}{Usb\+Can\+Devs}} \mbox{\hyperlink{classB03App_ae7c7b3f3435982392316446e25d4925a}{m\+\_\+usb\+Can\+Dev}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+pwr\+Brd 电源板通讯接口实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classSrosAgv}{Sros\+Agv}} $\ast$ \mbox{\hyperlink{classB03App_af7d7ad16a0ed5174389d4bbd93b2af7c}{m\+\_\+p\+Agv}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+p\+Agv \end{DoxyCompactList}\item 
+Q\+Gamepad $\ast$ \mbox{\hyperlink{classB03App_a3bfde4ae909340090a5ad397307227d8}{m\+\_\+p\+Game\+Pad}}
+\item 
+Q\+Timer $\ast$ \mbox{\hyperlink{classB03App_abe4bbcd681e5ff79f1d4b01a9dab02ba}{m\+\_\+p\+Thread3\+Timer}}
+\item 
+\mbox{\hyperlink{classHandTools}{Hand\+Tools}} $\ast$ \mbox{\hyperlink{classB03App_a29486bdb1c88577d7b3997584bebca9e}{m\+\_\+p\+L\+Hand\+Tool}}
+\item 
+\mbox{\hyperlink{classHandTools}{Hand\+Tools}} $\ast$ \mbox{\hyperlink{classB03App_a8a0cc4289c3eaa4646e9e49d89834392}{m\+\_\+p\+R\+Hand\+Tool}}
+\item 
+Q\+Modbus\+Rtu\+Serial\+Master $\ast$ \mbox{\hyperlink{classB03App_a6f4dfe3d19491cea750f134dc629a22a}{m\+\_\+l\+Hand\+Mdb\+Master}}
+\item 
+Q\+Modbus\+Rtu\+Serial\+Master $\ast$ \mbox{\hyperlink{classB03App_abf4b600e93a65bdba7717707572d46e1}{m\+\_\+r\+Hand\+Mdb\+Master}}
+\item 
+Q\+Thread $\ast$ \mbox{\hyperlink{classB03App_ae1376df5a47c508e6bd8ce4d1eb8848e}{p\+Thread3rd}} =nullptr
+\begin{DoxyCompactList}\small\item\em p\+Thread3rd 指向第三工作线程的指针，包括电源版通讯。~\newline
+其他需要\+Q\+Object/\+Q\+Thread上下文环境的内容也可以放在这个线程运行 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{静态 Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+static \mbox{\hyperlink{classB03App}{B03\+App}} $\ast$ \mbox{\hyperlink{classB03App_a45d7f56b778c66ba26547333467aa48f}{p\+Reg\+App}} =nullptr
+\begin{DoxyCompactList}\small\item\em p\+Reg\+App 已注册的实时工作实例 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{静态 Protected 属性}
+\begin{DoxyCompactItemize}
+\item 
+static bool \mbox{\hyperlink{classB03App_ae6eaf869a876fa2f312e6d3535545d60}{m\+\_\+thread\+Run\+Flag}} =false
+\begin{DoxyCompactList}\small\item\em m\+\_\+thread\+Run\+Flag 工作线程运行标记，当此位为false时，工作线程退出运行 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classB03App_a03bf788af0783d381bcdec815ef4bf9a}{loop}} ()
+\begin{DoxyCompactList}\small\item\em loop 轮询函数 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03App_aee2273f303addabb38f90a1b2b3f088a}{loop\+SM}} ()
+\begin{DoxyCompactList}\small\item\em loop\+SM 状态机轮询函数 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03App_af469e8261e3babb82565e228f38d0527}{swit2\+State}} (\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491}{B03\+App\+State}} a\+\_\+dest\+State)
+\begin{DoxyCompactList}\small\item\em swit2\+State 状态机状态转换函数 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491}{B03\+App\+State}} \mbox{\hyperlink{classB03App_a1eae59269242d2c5a2855a3bb3e21d59}{m\+\_\+app\+State}} =\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27}{Uninitalized}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+app\+State 当前硬件运行模式实例 \end{DoxyCompactList}\item 
+float\+\_\+t \mbox{\hyperlink{classB03App_aff8f94377e00754ba1dfb714c01f778d}{m\+\_\+c\+Joint\+Offset}} \mbox{[}T\+O\+T\+A\+L\+\_\+\+J\+O\+I\+N\+T\+C\+NT\mbox{]} =\{\}
+\item 
+float\+\_\+t \mbox{\hyperlink{classB03App_a7313c8d2a559faaca91385212e8b0dd4}{m\+\_\+c\+Force\+Offset}} \mbox{[}2\mbox{]}\mbox{[}6\mbox{]} =\{\}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{classB03App}{B03\+App}} 类集成\+Ether\+C\+A\+T通讯、\+R\+O\+S通讯、关节状态控制、\+I\+M\+U通讯、电源版通讯等功能， 通过\+R\+O\+S接口提供整机硬件访问接口 
+
+\doxysubsection{成员枚举类型说明}
+\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491}} 
+\index{B03App@{B03App}!B03AppState@{B03AppState}}
+\index{B03AppState@{B03AppState}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{B03AppState}{B03AppState}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491}{B03\+App\+::\+B03\+App\+State}}}
+
+
+
+B03\+App\+State 枚举表示硬件的运行模式状态 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Uninitalized@{Uninitalized}!B03App@{B03App}}\index{B03App@{B03App}!Uninitalized@{Uninitalized}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27}} 
+Uninitalized&尚未初始化 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{SelfChecking@{SelfChecking}!B03App@{B03App}}\index{B03App@{B03App}!SelfChecking@{SelfChecking}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a06245942b29f29542f7906b5c9f5692b}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a06245942b29f29542f7906b5c9f5692b}} 
+Self\+Checking&正在自检 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Error@{Error}!B03App@{B03App}}\index{B03App@{B03App}!Error@{Error}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a17512f8268275754942efcdcd9ff516a}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a17512f8268275754942efcdcd9ff516a}} 
+Error&发生错误 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running@{Running}!B03App@{B03App}}\index{B03App@{B03App}!Running@{Running}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491abde00f5a2bad8e3ff7ababaa614c81da}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491abde00f5a2bad8e3ff7ababaa614c81da}} 
+Running&运行中 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running\_Init@{Running\_Init}!B03App@{B03App}}\index{B03App@{B03App}!Running\_Init@{Running\_Init}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a3b60baec820142dbd9e9164a9e17f40f}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a3b60baec820142dbd9e9164a9e17f40f}} 
+Running\+\_\+\+Init&运行中，驱动器初始化 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running\_Idle@{Running\_Idle}!B03App@{B03App}}\index{B03App@{B03App}!Running\_Idle@{Running\_Idle}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491af6173e9ebdae0fb047b7a7bcb4b7bf72}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491af6173e9ebdae0fb047b7a7bcb4b7bf72}} 
+Running\+\_\+\+Idle&运行中，驱动器空闲 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running\_TorqMode@{Running\_TorqMode}!B03App@{B03App}}\index{B03App@{B03App}!Running\_TorqMode@{Running\_TorqMode}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a6312c508f0ef66aad5aaeb60580c70cc}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a6312c508f0ef66aad5aaeb60580c70cc}} 
+Running\+\_\+\+Torq\+Mode&运行中，驱动器工作在力矩模式下 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running\_VelMode@{Running\_VelMode}!B03App@{B03App}}\index{B03App@{B03App}!Running\_VelMode@{Running\_VelMode}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a9528b60a32b8e4e4bb2a59412701e243}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a9528b60a32b8e4e4bb2a59412701e243}} 
+Running\+\_\+\+Vel\+Mode&运行中，驱动器工作在速度模式下 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running\_PosPreMove@{Running\_PosPreMove}!B03App@{B03App}}\index{B03App@{B03App}!Running\_PosPreMove@{Running\_PosPreMove}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a1b16c61d82ea766d2b66cccc694adf20}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a1b16c61d82ea766d2b66cccc694adf20}} 
+Running\+\_\+\+Pos\+Pre\+Move&运行中，驱动器工作在位置模式下，正在预移动到起始点 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running\_PosMode@{Running\_PosMode}!B03App@{B03App}}\index{B03App@{B03App}!Running\_PosMode@{Running\_PosMode}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a21c7ecb351d7b1b4b66c54da1675fa58}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a21c7ecb351d7b1b4b66c54da1675fa58}} 
+Running\+\_\+\+Pos\+Mode&运行中，驱动器工作在位置模式下 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Running\_MitMode@{Running\_MitMode}!B03App@{B03App}}\index{B03App@{B03App}!Running\_MitMode@{Running\_MitMode}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491adb5fe9a2077bab31f1951ffb3f08d990}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491adb5fe9a2077bab31f1951ffb3f08d990}} 
+Running\+\_\+\+Mit\+Mode&运行中，驱动器工作在\+Mit模式下 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Disabled@{Disabled}!B03App@{B03App}}\index{B03App@{B03App}!Disabled@{Disabled}}}\mbox{\Hypertarget{classB03App_a8e27cc14d24cf591c43043abe03bb491a533d195e2a3b0e7951b8ff5467db662f}\label{classB03App_a8e27cc14d24cf591c43043abe03bb491a533d195e2a3b0e7951b8ff5467db662f}} 
+Disabled&已禁用 \\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classB03App_acb971c810546178b8dbc5c77d755b519}\label{classB03App_acb971c810546178b8dbc5c77d755b519}} 
+\index{B03App@{B03App}!B03App@{B03App}}
+\index{B03App@{B03App}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{B03App()}{B03App()}}
+{\footnotesize\ttfamily B03\+App\+::\+B03\+App (\begin{DoxyParamCaption}\item[{Q\+Object $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+\mbox{\Hypertarget{classB03App_a4a1c0a3dbf562adfc25c74d4d2d78093}\label{classB03App_a4a1c0a3dbf562adfc25c74d4d2d78093}} 
+\index{B03App@{B03App}!````~B03App@{$\sim$B03App}}
+\index{````~B03App@{$\sim$B03App}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{$\sim$B03App()}{~B03App()}}
+{\footnotesize\ttfamily B03\+App\+::$\sim$\+B03\+App (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}}
+
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classB03App_a8d6a2e88c161a3061d489ca282fdbcbd}\label{classB03App_a8d6a2e88c161a3061d489ca282fdbcbd}} 
+\index{B03App@{B03App}!etherCatCfg@{etherCatCfg}}
+\index{etherCatCfg@{etherCatCfg}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{etherCatCfg()}{etherCatCfg()}}
+{\footnotesize\ttfamily Q\+Vector$<$ \mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} $>$ B03\+App\+::ether\+Cat\+Cfg (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+ether\+Cat\+Cfg 获得默认的\+Ether\+C\+A\+T网络配置 
+
+\begin{DoxyReturn}{返回}
+默认的\+Ether\+C\+A\+T网络配置 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classB03App_a742be178f826fda5ff1999c127cea2ac}\label{classB03App_a742be178f826fda5ff1999c127cea2ac}} 
+\index{B03App@{B03App}!init@{init}}
+\index{init@{init}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily bool B03\+App\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+init 初始化 
+
+\begin{DoxyReturn}{返回}
+true -\/ 成功， false -\/ 失败 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classB03App_a03bf788af0783d381bcdec815ef4bf9a}\label{classB03App_a03bf788af0783d381bcdec815ef4bf9a}} 
+\index{B03App@{B03App}!loop@{loop}}
+\index{loop@{loop}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{loop()}{loop()}}
+{\footnotesize\ttfamily void B03\+App\+::loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+loop 轮询函数 
+
+\mbox{\Hypertarget{classB03App_aee2273f303addabb38f90a1b2b3f088a}\label{classB03App_aee2273f303addabb38f90a1b2b3f088a}} 
+\index{B03App@{B03App}!loopSM@{loopSM}}
+\index{loopSM@{loopSM}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{loopSM()}{loopSM()}}
+{\footnotesize\ttfamily void B03\+App\+::loop\+SM (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+loop\+SM 状态机轮询函数 
+
+\mbox{\Hypertarget{classB03App_a7c4bc78c672000b75a6bb787000027bf}\label{classB03App_a7c4bc78c672000b75a6bb787000027bf}} 
+\index{B03App@{B03App}!on\_loopThread3rd@{on\_loopThread3rd}}
+\index{on\_loopThread3rd@{on\_loopThread3rd}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{on\_loopThread3rd}{on\_loopThread3rd}}
+{\footnotesize\ttfamily void B03\+App\+::on\+\_\+loop\+Thread3rd (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+\mbox{\Hypertarget{classB03App_acfe7e3efbac1b25df731d86ec73fb362}\label{classB03App_acfe7e3efbac1b25df731d86ec73fb362}} 
+\index{B03App@{B03App}!RegistApp@{RegistApp}}
+\index{RegistApp@{RegistApp}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{RegistApp()}{RegistApp()}}
+{\footnotesize\ttfamily void $\ast$ B03\+App\+::\+Regist\+App (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classB03App}{B03\+App}} $\ast$}]{a\+\_\+ptr }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Regist\+App 注册实时工作实例 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+ptr} & 指向工作实例 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+空指针 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classB03App_a22f59b05bb110b9d3c7e736b7b7e0220}\label{classB03App_a22f59b05bb110b9d3c7e736b7b7e0220}} 
+\index{B03App@{B03App}!startThread@{startThread}}
+\index{startThread@{startThread}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{startThread()}{startThread()}}
+{\footnotesize\ttfamily void B03\+App\+::start\+Thread (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+start\+Thread启动所有工作线程 
+
+\mbox{\Hypertarget{classB03App_a729b0e5426d94ebbc9240db0909263d6}\label{classB03App_a729b0e5426d94ebbc9240db0909263d6}} 
+\index{B03App@{B03App}!stopThread@{stopThread}}
+\index{stopThread@{stopThread}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{stopThread()}{stopThread()}}
+{\footnotesize\ttfamily void B03\+App\+::stop\+Thread (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+stop\+Thread停止所有工作线程 
+
+\mbox{\Hypertarget{classB03App_af469e8261e3babb82565e228f38d0527}\label{classB03App_af469e8261e3babb82565e228f38d0527}} 
+\index{B03App@{B03App}!swit2State@{swit2State}}
+\index{swit2State@{swit2State}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{swit2State()}{swit2State()}}
+{\footnotesize\ttfamily void B03\+App\+::swit2\+State (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491}{B03\+App\+::\+B03\+App\+State}}}]{a\+\_\+dest\+State }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+swit2\+State 状态机状态转换函数 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+dest\+State} & 目标状态 \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classB03App_aa98c1eb537ff4f6df0db0edabcb9e5bf}\label{classB03App_aa98c1eb537ff4f6df0db0edabcb9e5bf}} 
+\index{B03App@{B03App}!Thread1st@{Thread1st}}
+\index{Thread1st@{Thread1st}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{Thread1st()}{Thread1st()}}
+{\footnotesize\ttfamily void $\ast$ B03\+App\+::\+Thread1st (\begin{DoxyParamCaption}\item[{void $\ast$}]{a\+\_\+param }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Thread1st 第一工作线程，包含电机模式控制、\+Ether\+C\+A\+T主站通讯 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+param} & 传入参数，目前为空 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+空指针 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classB03App_ae7baba534d9cbe9dfa8aba904f220062}\label{classB03App_ae7baba534d9cbe9dfa8aba904f220062}} 
+\index{B03App@{B03App}!Thread2nd@{Thread2nd}}
+\index{Thread2nd@{Thread2nd}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{Thread2nd()}{Thread2nd()}}
+{\footnotesize\ttfamily void $\ast$ B03\+App\+::\+Thread2nd (\begin{DoxyParamCaption}\item[{void $\ast$}]{a\+\_\+param }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Thread2nd 第二工作线程，包含\+R\+O\+S通讯、电源板通讯、\+I\+M\+U通讯、其他\+C\+A\+N设备通讯 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+param} & 传入参数，目前为空 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+空指针 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classB03App_a84fabc0229f24981281a13cc849ff400}\label{classB03App_a84fabc0229f24981281a13cc849ff400}} 
+\index{B03App@{B03App}!timerEvent@{timerEvent}}
+\index{timerEvent@{timerEvent}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{timerEvent()}{timerEvent()}}
+{\footnotesize\ttfamily void B03\+App\+::timer\+Event (\begin{DoxyParamCaption}\item[{Q\+Timer\+Event $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}}
+
+
+
+timer\+Event Q\+Object定时器事件回调函数，通过start\+Timer()启动定时器 
+
+
+\begin{DoxyParams}{参数}
+{\em event} & 事件信息 \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classB03App_a1eae59269242d2c5a2855a3bb3e21d59}\label{classB03App_a1eae59269242d2c5a2855a3bb3e21d59}} 
+\index{B03App@{B03App}!m\_appState@{m\_appState}}
+\index{m\_appState@{m\_appState}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_appState}{m\_appState}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491}{B03\+App\+State}} B03\+App\+::m\+\_\+app\+State =\mbox{\hyperlink{classB03App_a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27}{Uninitalized}}\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+app\+State 当前硬件运行模式实例 
+
+\mbox{\Hypertarget{classB03App_a7313c8d2a559faaca91385212e8b0dd4}\label{classB03App_a7313c8d2a559faaca91385212e8b0dd4}} 
+\index{B03App@{B03App}!m\_cForceOffset@{m\_cForceOffset}}
+\index{m\_cForceOffset@{m\_cForceOffset}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_cForceOffset}{m\_cForceOffset}}
+{\footnotesize\ttfamily float\+\_\+t B03\+App\+::m\+\_\+c\+Force\+Offset\mbox{[}2\mbox{]}\mbox{[}6\mbox{]} =\{\}\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classB03App_aff8f94377e00754ba1dfb714c01f778d}\label{classB03App_aff8f94377e00754ba1dfb714c01f778d}} 
+\index{B03App@{B03App}!m\_cJointOffset@{m\_cJointOffset}}
+\index{m\_cJointOffset@{m\_cJointOffset}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_cJointOffset}{m\_cJointOffset}}
+{\footnotesize\ttfamily float\+\_\+t B03\+App\+::m\+\_\+c\+Joint\+Offset\mbox{[}T\+O\+T\+A\+L\+\_\+\+J\+O\+I\+N\+T\+C\+NT\mbox{]} =\{\}\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classB03App_aa0048eea569bc0c9aafe79f5f850384c}\label{classB03App_aa0048eea569bc0c9aafe79f5f850384c}} 
+\index{B03App@{B03App}!m\_IghMaster@{m\_IghMaster}}
+\index{m\_IghMaster@{m\_IghMaster}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_IghMaster}{m\_IghMaster}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classECIghMaster}{E\+C\+Igh\+Master}} B03\+App\+::m\+\_\+\+Igh\+Master}
+
+
+
+m\+\_\+\+Igh\+Master 基于\+Igh的\+Ether\+C\+A\+T主站 
+
+\mbox{\Hypertarget{classB03App_a948acddd3e1d3bedf50aafb737ef7830}\label{classB03App_a948acddd3e1d3bedf50aafb737ef7830}} 
+\index{B03App@{B03App}!m\_jointPdoConfigStep@{m\_jointPdoConfigStep}}
+\index{m\_jointPdoConfigStep@{m\_jointPdoConfigStep}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_jointPdoConfigStep}{m\_jointPdoConfigStep}}
+{\footnotesize\ttfamily int B03\+App\+::m\+\_\+joint\+Pdo\+Config\+Step =0}
+
+\mbox{\Hypertarget{classB03App_a6f4dfe3d19491cea750f134dc629a22a}\label{classB03App_a6f4dfe3d19491cea750f134dc629a22a}} 
+\index{B03App@{B03App}!m\_lHandMdbMaster@{m\_lHandMdbMaster}}
+\index{m\_lHandMdbMaster@{m\_lHandMdbMaster}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_lHandMdbMaster}{m\_lHandMdbMaster}}
+{\footnotesize\ttfamily Q\+Modbus\+Rtu\+Serial\+Master$\ast$ B03\+App\+::m\+\_\+l\+Hand\+Mdb\+Master}
+
+\mbox{\Hypertarget{classB03App_af7d7ad16a0ed5174389d4bbd93b2af7c}\label{classB03App_af7d7ad16a0ed5174389d4bbd93b2af7c}} 
+\index{B03App@{B03App}!m\_pAgv@{m\_pAgv}}
+\index{m\_pAgv@{m\_pAgv}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_pAgv}{m\_pAgv}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classSrosAgv}{Sros\+Agv}}$\ast$ B03\+App\+::m\+\_\+p\+Agv}
+
+
+
+m\+\_\+p\+Agv 
+
+\mbox{\Hypertarget{classB03App_a3bfde4ae909340090a5ad397307227d8}\label{classB03App_a3bfde4ae909340090a5ad397307227d8}} 
+\index{B03App@{B03App}!m\_pGamePad@{m\_pGamePad}}
+\index{m\_pGamePad@{m\_pGamePad}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_pGamePad}{m\_pGamePad}}
+{\footnotesize\ttfamily Q\+Gamepad$\ast$ B03\+App\+::m\+\_\+p\+Game\+Pad}
+
+\mbox{\Hypertarget{classB03App_a29486bdb1c88577d7b3997584bebca9e}\label{classB03App_a29486bdb1c88577d7b3997584bebca9e}} 
+\index{B03App@{B03App}!m\_pLHandTool@{m\_pLHandTool}}
+\index{m\_pLHandTool@{m\_pLHandTool}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_pLHandTool}{m\_pLHandTool}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classHandTools}{Hand\+Tools}}$\ast$ B03\+App\+::m\+\_\+p\+L\+Hand\+Tool}
+
+\mbox{\Hypertarget{classB03App_a8a0cc4289c3eaa4646e9e49d89834392}\label{classB03App_a8a0cc4289c3eaa4646e9e49d89834392}} 
+\index{B03App@{B03App}!m\_pRHandTool@{m\_pRHandTool}}
+\index{m\_pRHandTool@{m\_pRHandTool}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_pRHandTool}{m\_pRHandTool}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classHandTools}{Hand\+Tools}}$\ast$ B03\+App\+::m\+\_\+p\+R\+Hand\+Tool}
+
+\mbox{\Hypertarget{classB03App_abe4bbcd681e5ff79f1d4b01a9dab02ba}\label{classB03App_abe4bbcd681e5ff79f1d4b01a9dab02ba}} 
+\index{B03App@{B03App}!m\_pThread3Timer@{m\_pThread3Timer}}
+\index{m\_pThread3Timer@{m\_pThread3Timer}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_pThread3Timer}{m\_pThread3Timer}}
+{\footnotesize\ttfamily Q\+Timer$\ast$ B03\+App\+::m\+\_\+p\+Thread3\+Timer}
+
+\mbox{\Hypertarget{classB03App_abf4b600e93a65bdba7717707572d46e1}\label{classB03App_abf4b600e93a65bdba7717707572d46e1}} 
+\index{B03App@{B03App}!m\_rHandMdbMaster@{m\_rHandMdbMaster}}
+\index{m\_rHandMdbMaster@{m\_rHandMdbMaster}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_rHandMdbMaster}{m\_rHandMdbMaster}}
+{\footnotesize\ttfamily Q\+Modbus\+Rtu\+Serial\+Master$\ast$ B03\+App\+::m\+\_\+r\+Hand\+Mdb\+Master}
+
+\mbox{\Hypertarget{classB03App_a1ee6cbf6a01bc4949f4ba32c88c1d5ec}\label{classB03App_a1ee6cbf6a01bc4949f4ba32c88c1d5ec}} 
+\index{B03App@{B03App}!m\_rosIf@{m\_rosIf}}
+\index{m\_rosIf@{m\_rosIf}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_rosIf}{m\_rosIf}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classB03RosInterFace}{B03\+Ros\+Inter\+Face}} B03\+App\+::m\+\_\+ros\+If}
+
+
+
+m\+\_\+imu Xsense Mti-\/300 A\+R\+HS 姿态传感器接口实例 
+
+m\+\_\+ros\+If R\+O\+S通讯接口实例 \mbox{\Hypertarget{classB03App_ae6eaf869a876fa2f312e6d3535545d60}\label{classB03App_ae6eaf869a876fa2f312e6d3535545d60}} 
+\index{B03App@{B03App}!m\_threadRunFlag@{m\_threadRunFlag}}
+\index{m\_threadRunFlag@{m\_threadRunFlag}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_threadRunFlag}{m\_threadRunFlag}}
+{\footnotesize\ttfamily bool B03\+App\+::m\+\_\+thread\+Run\+Flag =false\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [protected]}}
+
+
+
+m\+\_\+thread\+Run\+Flag 工作线程运行标记，当此位为false时，工作线程退出运行 
+
+\mbox{\Hypertarget{classB03App_ae7c7b3f3435982392316446e25d4925a}\label{classB03App_ae7c7b3f3435982392316446e25d4925a}} 
+\index{B03App@{B03App}!m\_usbCanDev@{m\_usbCanDev}}
+\index{m\_usbCanDev@{m\_usbCanDev}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{m\_usbCanDev}{m\_usbCanDev}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classUsbCanDevs}{Usb\+Can\+Devs}} B03\+App\+::m\+\_\+usb\+Can\+Dev}
+
+
+
+m\+\_\+pwr\+Brd 电源板通讯接口实例 
+
+m\+\_\+usb\+Can\+Dev U\+S\+B\+C\+A\+N设备接口实例 \mbox{\Hypertarget{classB03App_a45d7f56b778c66ba26547333467aa48f}\label{classB03App_a45d7f56b778c66ba26547333467aa48f}} 
+\index{B03App@{B03App}!pRegApp@{pRegApp}}
+\index{pRegApp@{pRegApp}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{pRegApp}{pRegApp}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classB03App}{B03\+App}} $\ast$ B03\+App\+::p\+Reg\+App =nullptr\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+p\+Reg\+App 已注册的实时工作实例 
+
+\mbox{\Hypertarget{classB03App_ae1376df5a47c508e6bd8ce4d1eb8848e}\label{classB03App_ae1376df5a47c508e6bd8ce4d1eb8848e}} 
+\index{B03App@{B03App}!pThread3rd@{pThread3rd}}
+\index{pThread3rd@{pThread3rd}!B03App@{B03App}}
+\doxysubsubsection{\texorpdfstring{pThread3rd}{pThread3rd}}
+{\footnotesize\ttfamily Q\+Thread$\ast$ B03\+App\+::p\+Thread3rd =nullptr}
+
+
+
+p\+Thread3rd 指向第三工作线程的指针，包括电源版通讯。~\newline
+其他需要\+Q\+Object/\+Q\+Thread上下文环境的内容也可以放在这个线程运行 
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{b03app_8h}{b03app.\+h}}\item 
+\mbox{\hyperlink{b03app_8cpp}{b03app.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,7 @@
+<map id="PowerBoardV1::PowerBoardOD" name="PowerBoardV1::PowerBoardOD">
+<area shape="rect" id="node1" title="PowerBoardOD联合体表示MODBUS通讯对象字典" alt="" coords="300,81,523,108"/>
+<area shape="rect" id="node2" href="$da/d38/unionPowerBoardV1_1_1StaReg1.html" title="StaReg1是从站对象字典内容，按位表示当前状态值" alt="" coords="10,5,189,32"/>
+<area shape="rect" id="node3" href="$d8/d28/unionPowerBoardV1_1_1StaReg2.html" title="StaReg2是从站对象字典内容，按位表示当前状态值,预留不用" alt="" coords="10,56,189,83"/>
+<area shape="rect" id="node4" href="$d5/d4c/unionPowerBoardV1_1_1CmdReg1.html" title="CmdReg1是从站对象字典内容，按位表示指令" alt="" coords="5,107,193,133"/>
+<area shape="rect" id="node5" href="$d0/d3a/unionPowerBoardV1_1_1BitReg.html" title="BitReg按位表示IO内容" alt="" coords="15,164,183,191"/>
+</map>

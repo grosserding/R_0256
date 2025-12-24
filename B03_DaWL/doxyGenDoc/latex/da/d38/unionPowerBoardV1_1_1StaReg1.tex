@@ -1,0 +1,78 @@
+\hypertarget{unionPowerBoardV1_1_1StaReg1}{}\doxysection{Power\+Board\+V1\+::Sta\+Reg1联合体 参考}
+\label{unionPowerBoardV1_1_1StaReg1}\index{PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}}
+
+
+Sta\+Reg1是从站对象字典内容，按位表示当前状态值  
+
+
+
+
+{\ttfamily \#include $<$powerboardv1.\+h$>$}
+
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+uint16\+\_\+t \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1_a6358a2266004e8517ac3efd185506215}{all}}
+\item 
+\begin{tabbing}
+xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=\kill
+struct \{\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1_a0488ce1ad97b75f3b39674f0632bbccf}{emgs}}:1\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1_ae87a791dc11ec3245a3caadbac4a3f62}{charging}}:1\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1_a664770ff0b51f07bdd0e380bcbac355c}{modeSwitch}}:2\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1_a1a8b80be62ec0a46e72e4b3dd0f76ae3}{err\_overcurrent}}:1\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1_a26ee0e98088b3bbafdb7c97d7121c39d}{resvd0}}:11\\
+\}; \\
+
+\end{tabbing}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+Sta\+Reg1是从站对象字典内容，按位表示当前状态值 
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{unionPowerBoardV1_1_1StaReg1_ae2bc44689f1fd91eaf0ebdb082c321d0}\label{unionPowerBoardV1_1_1StaReg1_ae2bc44689f1fd91eaf0ebdb082c321d0}} 
+\doxysubsubsection{\texorpdfstring{"@5}{@5}}
+{\footnotesize\ttfamily struct \{ ... \} }
+
+\mbox{\Hypertarget{unionPowerBoardV1_1_1StaReg1_a6358a2266004e8517ac3efd185506215}\label{unionPowerBoardV1_1_1StaReg1_a6358a2266004e8517ac3efd185506215}} 
+\index{PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}!all@{all}}
+\index{all@{all}!PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}}
+\doxysubsubsection{\texorpdfstring{all}{all}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Sta\+Reg1\+::all}
+
+\mbox{\Hypertarget{unionPowerBoardV1_1_1StaReg1_ae87a791dc11ec3245a3caadbac4a3f62}\label{unionPowerBoardV1_1_1StaReg1_ae87a791dc11ec3245a3caadbac4a3f62}} 
+\index{PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}!charging@{charging}}
+\index{charging@{charging}!PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}}
+\doxysubsubsection{\texorpdfstring{charging}{charging}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Sta\+Reg1\+::charging}
+
+冲放电状态， 0 -\/ 放电中 ，1 -\/ 充电中 \mbox{\Hypertarget{unionPowerBoardV1_1_1StaReg1_a0488ce1ad97b75f3b39674f0632bbccf}\label{unionPowerBoardV1_1_1StaReg1_a0488ce1ad97b75f3b39674f0632bbccf}} 
+\index{PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}!emgs@{emgs}}
+\index{emgs@{emgs}!PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}}
+\doxysubsubsection{\texorpdfstring{emgs}{emgs}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Sta\+Reg1\+::emgs}
+
+急停按钮状态， 0 -\/ 未按下 ，1 -\/ 已按下 \mbox{\Hypertarget{unionPowerBoardV1_1_1StaReg1_a1a8b80be62ec0a46e72e4b3dd0f76ae3}\label{unionPowerBoardV1_1_1StaReg1_a1a8b80be62ec0a46e72e4b3dd0f76ae3}} 
+\index{PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}!err\_overcurrent@{err\_overcurrent}}
+\index{err\_overcurrent@{err\_overcurrent}!PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}}
+\doxysubsubsection{\texorpdfstring{err\_overcurrent}{err\_overcurrent}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Sta\+Reg1\+::err\+\_\+overcurrent}
+
+电流过大报错 \mbox{\Hypertarget{unionPowerBoardV1_1_1StaReg1_a664770ff0b51f07bdd0e380bcbac355c}\label{unionPowerBoardV1_1_1StaReg1_a664770ff0b51f07bdd0e380bcbac355c}} 
+\index{PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}!modeSwitch@{modeSwitch}}
+\index{modeSwitch@{modeSwitch}!PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}}
+\doxysubsubsection{\texorpdfstring{modeSwitch}{modeSwitch}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Sta\+Reg1\+::mode\+Switch}
+
+工作模式， 0 -\/ 就绪， 1 -\/ 手动， 2-\/ 自动 \mbox{\Hypertarget{unionPowerBoardV1_1_1StaReg1_a26ee0e98088b3bbafdb7c97d7121c39d}\label{unionPowerBoardV1_1_1StaReg1_a26ee0e98088b3bbafdb7c97d7121c39d}} 
+\index{PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}!resvd0@{resvd0}}
+\index{resvd0@{resvd0}!PowerBoardV1::StaReg1@{PowerBoardV1::StaReg1}}
+\doxysubsubsection{\texorpdfstring{resvd0}{resvd0}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Sta\+Reg1\+::resvd0}
+
+
+
+该联合体的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{powerboardv1_8h}{powerboardv1.\+h}}\end{DoxyCompactItemize}

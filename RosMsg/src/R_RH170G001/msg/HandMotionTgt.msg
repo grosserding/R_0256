@@ -1,0 +1,13 @@
+Header head_msg
+float32[7] lJPosRef
+float32[7] rJPosRef
+uint16[7] lJcmd
+uint16[7] rJcmd
+uint16 lHandCmd
+uint16 rHandCmd
+uint16 lCrawCmd
+uint16 rCrawCmd
+uint16 lPumpCmd
+uint16 rPumpCmd
+uint16 lGpout
+uint16 rGpout

@@ -1,0 +1,191 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: devices/usbcandevs.h 源文件</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../dir_07b86ffc266b39efa5bbdc0e9fdb330a.html">devices</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle">
+<div class="title">usbcandevs.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="../../d0/d80/usbcandevs_8h.html">浏览该文件的文档.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160;<span class="comment">/* ****************************************************</span></div>
+<div class="line"><a name="l00002"></a><span class="lineno">    2</span>&#160;<span class="comment"> * \copyright (C)2023,CETC。</span></div>
+<div class="line"><a name="l00003"></a><span class="lineno">    3</span>&#160;<span class="comment"> * \file usbcandevs.h</span></div>
+<div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="comment"> * \brief USB转CAN设备上所挂载设备的接口实现，包含颈部电机、腿部加速度计</span></div>
+<div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160;<span class="comment"> * \see R/RH170G001B03.SSD  软件概要设计说明 V0.0.0</span></div>
+<div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;<span class="comment"> * \author Huanghao</span></div>
+<div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160;<span class="comment"> * \date 2023/12/16</span></div>
+<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="comment"> * \version 0.0.0 尚未正式提交</span></div>
+<div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160;<span class="comment"> * \history1</span></div>
+<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160;<span class="comment"> * ***************************************************/</span></div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;<span class="preprocessor">#ifndef USBCANDEVS_H</span></div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="preprocessor">#define USBCANDEVS_H</span></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160; </div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;<span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="../../d0/dcc/controlcan_8h.html">controlcan.h</a>&quot;</span></div>
+<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;<span class="preprocessor">#include &lt;QCanBusFrame&gt;</span></div>
+<div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160;<span class="preprocessor">#include &lt;QVector&gt;</span></div>
+<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160;<span class="comment">//#include &quot;platformDefine.h&quot;</span></div>
+<div class="line"><a name="l00019"></a><span class="lineno">   19</span>&#160; </div>
+<div class="line"><a name="l00023"></a><span class="lineno"><a class="line" href="../../dc/d90/classUsbCanDevs.html">   23</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../dc/d90/classUsbCanDevs.html">UsbCanDevs</a> : <span class="keyword">public</span> QObject</div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;{</div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160;    Q_OBJECT</div>
+<div class="line"><a name="l00026"></a><span class="lineno">   26</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00027"></a><span class="lineno">   27</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a72c46057ce58333b0e7553b714495d51">UsbCanDevs</a>(QObject *parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160; </div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160; </div>
+<div class="line"><a name="l00034"></a><span class="lineno"><a class="line" href="../../d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html">   34</a></span>&#160;    <span class="keyword">struct </span><a class="code" href="../../d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html">UsbCanDevsInput</a>{</div>
+<div class="line"><a name="l00035"></a><span class="lineno"><a class="line" href="../../d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html#a5a55682764bb36beba862f3e91e29b1b">   35</a></span>&#160;        QVector&lt;QCanBusFrame&gt; <a class="code" href="../../d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html#a5a55682764bb36beba862f3e91e29b1b">frames</a>;</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;<span class="comment">//        float neckMot_p[2]; /*!&lt; 颈部电机目标位置 rad */</span></div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;<span class="comment">//        float neckMot_v[2]; /*!&lt; 颈部电机目标速度 rad/s */</span></div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;<span class="comment">//        float neckMot_t[2]; /*!&lt; 颈部电机目标力矩 Nm */</span></div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;<span class="comment">//        float neckMot_kp[2];/*!&lt; 颈部电机刚度系数 Nm/rad */</span></div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;<span class="comment">//        float neckMot_kd[2];/*!&lt; 颈部电机阻尼系数 Nm/(rad/s) */</span></div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;    };</div>
+<div class="line"><a name="l00046"></a><span class="lineno"><a class="line" href="../../df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html">   46</a></span>&#160;    <span class="keyword">struct </span><a class="code" href="../../df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html">UsbCanDevOutput</a>{</div>
+<div class="line"><a name="l00047"></a><span class="lineno"><a class="line" href="../../df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html#a9902aaaba0da0b8616db6f3c698e256f">   47</a></span>&#160;        QVector&lt;QCanBusFrame&gt; <a class="code" href="../../df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html#a9902aaaba0da0b8616db6f3c698e256f">framse</a>;</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;<span class="comment">//        float neckMot_p[2]; /*!&lt; 颈部电机当前位置 rad */</span></div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;<span class="comment">//        float neckMot_v[2]; /*!&lt; 颈部电机当前速度 rad/s */</span></div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;<span class="comment">//        float neckMot_t[2]; /*!&lt; 颈部电机当前力矩 Nm */</span></div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;<span class="comment">//        bool neckMot_online[2]; /*!&lt; 颈部电机在线标记 */</span></div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;<span class="comment">//        float legAcc[6][3]; /*!&lt; 腿部加速度计数值，第一下标表示加速度计编号，第二下标表示</span></div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;<span class="comment">// 加速度计 X Y Z轴数值 ，单位 m/s^2*/</span></div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;<span class="comment">//        bool legAcc_online[6]; /*!&lt; 腿部加速度计在线标记 */</span></div>
+<div class="line"><a name="l00055"></a><span class="lineno">   55</span>&#160;    };</div>
+<div class="line"><a name="l00059"></a><span class="lineno"><a class="line" href="../../dd/d83/structUsbCanDevs_1_1UsbCanDevConfig.html">   59</a></span>&#160;    <span class="keyword">struct </span><a class="code" href="../../dd/d83/structUsbCanDevs_1_1UsbCanDevConfig.html">UsbCanDevConfig</a>{</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;<span class="comment">//        bool enable_legAcc_Can; /*!&lt; 腿部加速度计CAN总线使能 */</span></div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;<span class="comment">//        bool enable_neckMot_Can; /*!&lt; 颈部关节CAN总线使能 */</span></div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;<span class="comment">//        uint16_t legAcc_CanInd; /*!&lt; 腿部加速度计CAN总线ID */</span></div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;<span class="comment">//        uint16_t neckMot_CanInd; /*!&lt; 颈部关节CAN总线ID */</span></div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;<span class="comment">//        float neckMot_MaxTorq; /*!&lt; 颈部关节最大转距,通讯用 Nm */</span></div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;<span class="comment">//        float neckMot_MaxPos; /*!&lt; 颈部关节最大位置，通讯用 rad */</span></div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;<span class="comment">//        float neckMot_MaxVel; /*!&lt; 颈部关节最大转速，通讯用 rad/s */</span></div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;<span class="comment">//        float neckMot_MaxKp; /*!&lt; 颈部关节最大刚度系数，通讯用 */</span></div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;<span class="comment">//        float neckMOt_MaxKd; /*!&lt; 颈部关节最大阻尼系数，通讯用 */</span></div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    };</div>
+<div class="line"><a name="l00073"></a><span class="lineno"><a class="line" href="../../dc/d90/classUsbCanDevs.html#a3c70c58ec15c12ae7b22070c5571b89e">   73</a></span>&#160;    <a class="code" href="../../d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html">UsbCanDevsInput</a> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a3c70c58ec15c12ae7b22070c5571b89e">input</a>;</div>
+<div class="line"><a name="l00077"></a><span class="lineno"><a class="line" href="../../dc/d90/classUsbCanDevs.html#acc7d31269fbd615ca6fd7ac43b28fa17">   77</a></span>&#160;    <a class="code" href="../../df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html">UsbCanDevOutput</a> <a class="code" href="../../dc/d90/classUsbCanDevs.html#acc7d31269fbd615ca6fd7ac43b28fa17">output</a>;</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a01abadb5efd3d80f23d08d722737d43e">init</a>();</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;<span class="comment">//    void loop();</span></div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a02982c511d9e6abd9dfc35ffd82653c2">preLoop</a>();</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a3698d78b74de9472a08da3262b71a9aa">aftLoop</a>();</div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160; </div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160;<span class="keyword">private</span>:</div>
+<div class="line"><a name="l00094"></a><span class="lineno"><a class="line" href="../../d0/d80/usbcandevs_8h.html#a8acf42f7f75a62a04d1432c6a336c3da">   94</a></span>&#160;<span class="preprocessor">#define MAX_CANRXBUF_SIZE (512)</span></div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160; </div>
+<div class="line"><a name="l00098"></a><span class="lineno"><a class="line" href="../../dc/d90/classUsbCanDevs.html#a9093dddc9faade5d3400c536c6d6bbc1">   98</a></span>&#160;    <a class="code" href="../../d6/d4d/struct__VCI__CAN__OBJ.html">VCI_CAN_OBJ</a> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a9093dddc9faade5d3400c536c6d6bbc1">m_rxLine</a>[2][<a class="code" href="../../d0/d80/usbcandevs_8h.html#a8acf42f7f75a62a04d1432c6a336c3da">MAX_CANRXBUF_SIZE</a>];</div>
+<div class="line"><a name="l00102"></a><span class="lineno"><a class="line" href="../../dc/d90/classUsbCanDevs.html#ac02431dd3c51cd0fd9bb16bb8d7aa193">  102</a></span>&#160;    <a class="code" href="../../d0/dca/struct__VCI__CAN__STATUS.html">VCI_CAN_STATUS</a> <a class="code" href="../../dc/d90/classUsbCanDevs.html#ac02431dd3c51cd0fd9bb16bb8d7aa193">m_legAccCanSta</a>;</div>
+<div class="line"><a name="l00106"></a><span class="lineno"><a class="line" href="../../dc/d90/classUsbCanDevs.html#a196a76c4b0a7112108f4e018d397b436">  106</a></span>&#160;    <a class="code" href="../../d0/dca/struct__VCI__CAN__STATUS.html">VCI_CAN_STATUS</a> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a196a76c4b0a7112108f4e018d397b436">m_neckMotCanSta</a>;</div>
+<div class="line"><a name="l00110"></a><span class="lineno"><a class="line" href="../../dc/d90/classUsbCanDevs.html#a638932f254309a2a67391a4902774e03">  110</a></span>&#160;    <a class="code" href="../../dd/d83/structUsbCanDevs_1_1UsbCanDevConfig.html">UsbCanDevConfig</a> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a638932f254309a2a67391a4902774e03">m_cfg</a>;</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160; </div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;<span class="comment">//    /*!</span></div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;<span class="comment">//     * \brief loopLegAcc轮询腿部加速度计</span></div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;<span class="comment">//     */</span></div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;<span class="comment">//    void loopLegAcc();</span></div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;<span class="comment">//    /*!</span></div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;<span class="comment">//     * \brief loopNeckMot轮询颈部关节</span></div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;<span class="comment">//     */</span></div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;<span class="comment">//    void loopNeckMot();</span></div>
+<div class="line"><a name="l00125"></a><span class="lineno">  125</span>&#160;<span class="comment"></span>    <span class="keywordtype">void</span> <a class="code" href="../../dc/d90/classUsbCanDevs.html#afbcee02645c08417327b266958a187dc">decodeAccData</a>(uint8_t ind,uint8_t *pdata);</div>
+<div class="line"><a name="l00131"></a><span class="lineno">  131</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../dc/d90/classUsbCanDevs.html#a20d5d247e87806423b0ba098faab2b17">decodeMotData</a>(uint8_t ind,uint8_t *pdata);</div>
+<div class="line"><a name="l00135"></a><span class="lineno">  135</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../dc/d90/classUsbCanDevs.html#adf5df6fdcf2e8384540d5b4ed82d1400">transmitMotData</a>();</div>
+<div class="line"><a name="l00136"></a><span class="lineno">  136</span>&#160;signals:</div>
+<div class="line"><a name="l00137"></a><span class="lineno">  137</span>&#160; </div>
+<div class="line"><a name="l00138"></a><span class="lineno">  138</span>&#160;};</div>
+<div class="line"><a name="l00139"></a><span class="lineno">  139</span>&#160; </div>
+<div class="line"><a name="l00140"></a><span class="lineno">  140</span>&#160;<span class="preprocessor">#endif // USBCANDEVS_H</span></div>
+</div><!-- fragment --></div><!-- contents -->
+<div class="ttc" id="aclassUsbCanDevs_html_a196a76c4b0a7112108f4e018d397b436"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a196a76c4b0a7112108f4e018d397b436">UsbCanDevs::m_neckMotCanSta</a></div><div class="ttdeci">VCI_CAN_STATUS m_neckMotCanSta</div><div class="ttdoc">m_neckMotCanSta颈部电机所在CAN总线的状态</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:106</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_afbcee02645c08417327b266958a187dc"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#afbcee02645c08417327b266958a187dc">UsbCanDevs::decodeAccData</a></div><div class="ttdeci">void decodeAccData(uint8_t ind, uint8_t *pdata)</div><div class="ttdoc">loopNeckMot轮询颈部关节 ‍/ void loopNeckMot(); /*!</div><div class="ttdef"><b>Definition:</b> usbcandevs.cpp:172</div></div>
+<div class="ttc" id="astructUsbCanDevs_1_1UsbCanDevsInput_html"><div class="ttname"><a href="../../d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html">UsbCanDevs::UsbCanDevsInput</a></div><div class="ttdoc">UsbCanDevsInput结构体表示该模块的输出信息，下标表示颈部关节编号. 关节编号详见platformDefine.h</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:34</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_a20d5d247e87806423b0ba098faab2b17"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a20d5d247e87806423b0ba098faab2b17">UsbCanDevs::decodeMotData</a></div><div class="ttdeci">void decodeMotData(uint8_t ind, uint8_t *pdata)</div><div class="ttdoc">decodeMotData解析颈部关节数据</div><div class="ttdef"><b>Definition:</b> usbcandevs.cpp:179</div></div>
+<div class="ttc" id="astructUsbCanDevs_1_1UsbCanDevOutput_html"><div class="ttname"><a href="../../df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html">UsbCanDevs::UsbCanDevOutput</a></div><div class="ttdoc">UsbCanDevOutput结构体表示该模块的输出信息，下标表示颈部关节编号. 关节编号详见platformDefine.h</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:46</div></div>
+<div class="ttc" id="astruct__VCI__CAN__STATUS_html"><div class="ttname"><a href="../../d0/dca/struct__VCI__CAN__STATUS.html">_VCI_CAN_STATUS</a></div><div class="ttdef"><b>Definition:</b> controlcan.h:81</div></div>
+<div class="ttc" id="acontrolcan_8h_html"><div class="ttname"><a href="../../d0/dcc/controlcan_8h.html">controlcan.h</a></div></div>
+<div class="ttc" id="aclassUsbCanDevs_html"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html">UsbCanDevs</a></div><div class="ttdoc">UsbCanDevs类实现SB转CAN设备上所挂载设备的接口，包括颈部电机、腿部加速度计</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:23</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_acc7d31269fbd615ca6fd7ac43b28fa17"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#acc7d31269fbd615ca6fd7ac43b28fa17">UsbCanDevs::output</a></div><div class="ttdeci">UsbCanDevOutput output</div><div class="ttdoc">output输出缓冲区实例</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:77</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_a3698d78b74de9472a08da3262b71a9aa"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a3698d78b74de9472a08da3262b71a9aa">UsbCanDevs::aftLoop</a></div><div class="ttdeci">void aftLoop()</div><div class="ttdef"><b>Definition:</b> usbcandevs.cpp:73</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_ac02431dd3c51cd0fd9bb16bb8d7aa193"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#ac02431dd3c51cd0fd9bb16bb8d7aa193">UsbCanDevs::m_legAccCanSta</a></div><div class="ttdeci">VCI_CAN_STATUS m_legAccCanSta</div><div class="ttdoc">m_legAccCanSta腿部加速度计所在CAN总线的状态</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:102</div></div>
+<div class="ttc" id="astructUsbCanDevs_1_1UsbCanDevsInput_html_a5a55682764bb36beba862f3e91e29b1b"><div class="ttname"><a href="../../d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html#a5a55682764bb36beba862f3e91e29b1b">UsbCanDevs::UsbCanDevsInput::frames</a></div><div class="ttdeci">QVector&lt; QCanBusFrame &gt; frames</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:35</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_a9093dddc9faade5d3400c536c6d6bbc1"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a9093dddc9faade5d3400c536c6d6bbc1">UsbCanDevs::m_rxLine</a></div><div class="ttdeci">VCI_CAN_OBJ m_rxLine[2][MAX_CANRXBUF_SIZE]</div><div class="ttdoc">m_rxLine CAN总线接收缓冲区，下标表示不同的序号</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:98</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_a01abadb5efd3d80f23d08d722737d43e"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a01abadb5efd3d80f23d08d722737d43e">UsbCanDevs::init</a></div><div class="ttdeci">bool init()</div><div class="ttdoc">init初始化</div><div class="ttdef"><b>Definition:</b> usbcandevs.cpp:21</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_a02982c511d9e6abd9dfc35ffd82653c2"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a02982c511d9e6abd9dfc35ffd82653c2">UsbCanDevs::preLoop</a></div><div class="ttdeci">void preLoop()</div><div class="ttdoc">loop轮询</div><div class="ttdef"><b>Definition:</b> usbcandevs.cpp:62</div></div>
+<div class="ttc" id="astructUsbCanDevs_1_1UsbCanDevConfig_html"><div class="ttname"><a href="../../dd/d83/structUsbCanDevs_1_1UsbCanDevConfig.html">UsbCanDevs::UsbCanDevConfig</a></div><div class="ttdoc">UsbCanDevConfig结构体表示该模块的配置信息</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:59</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_a3c70c58ec15c12ae7b22070c5571b89e"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a3c70c58ec15c12ae7b22070c5571b89e">UsbCanDevs::input</a></div><div class="ttdeci">UsbCanDevsInput input</div><div class="ttdoc">input输入缓冲区实例</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:73</div></div>
+<div class="ttc" id="astructUsbCanDevs_1_1UsbCanDevOutput_html_a9902aaaba0da0b8616db6f3c698e256f"><div class="ttname"><a href="../../df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html#a9902aaaba0da0b8616db6f3c698e256f">UsbCanDevs::UsbCanDevOutput::framse</a></div><div class="ttdeci">QVector&lt; QCanBusFrame &gt; framse</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:47</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_adf5df6fdcf2e8384540d5b4ed82d1400"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#adf5df6fdcf2e8384540d5b4ed82d1400">UsbCanDevs::transmitMotData</a></div><div class="ttdeci">void transmitMotData()</div><div class="ttdoc">transmitMotData发送颈部关节数据</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_a638932f254309a2a67391a4902774e03"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a638932f254309a2a67391a4902774e03">UsbCanDevs::m_cfg</a></div><div class="ttdeci">UsbCanDevConfig m_cfg</div><div class="ttdoc">m_cfg配置参数实例</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:110</div></div>
+<div class="ttc" id="ausbcandevs_8h_html_a8acf42f7f75a62a04d1432c6a336c3da"><div class="ttname"><a href="../../d0/d80/usbcandevs_8h.html#a8acf42f7f75a62a04d1432c6a336c3da">MAX_CANRXBUF_SIZE</a></div><div class="ttdeci">#define MAX_CANRXBUF_SIZE</div><div class="ttdef"><b>Definition:</b> usbcandevs.h:94</div></div>
+<div class="ttc" id="aclassUsbCanDevs_html_a72c46057ce58333b0e7553b714495d51"><div class="ttname"><a href="../../dc/d90/classUsbCanDevs.html#a72c46057ce58333b0e7553b714495d51">UsbCanDevs::UsbCanDevs</a></div><div class="ttdeci">UsbCanDevs(QObject *parent=nullptr)</div><div class="ttdef"><b>Definition:</b> usbcandevs.cpp:14</div></div>
+<div class="ttc" id="astruct__VCI__CAN__OBJ_html"><div class="ttname"><a href="../../d6/d4d/struct__VCI__CAN__OBJ.html">_VCI_CAN_OBJ</a></div><div class="ttdef"><b>Definition:</b> controlcan.h:68</div></div>
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

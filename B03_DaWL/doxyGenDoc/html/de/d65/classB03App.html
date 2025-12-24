@@ -1,0 +1,988 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: B03App类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#pub-types">Public 类型</a> &#124;
+<a href="#pub-slots">Public 槽</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pub-static-methods">静态 Public 成员函数</a> &#124;
+<a href="#pub-attribs">Public 属性</a> &#124;
+<a href="#pub-static-attribs">静态 Public 属性</a> &#124;
+<a href="#pro-static-attribs">静态 Protected 属性</a> &#124;
+<a href="#pri-methods">Private 成员函数</a> &#124;
+<a href="#pri-attribs">Private 属性</a> &#124;
+<a href="../../d4/d9b/classB03App-members.html">所有成员列表</a>  </div>
+  <div class="headertitle">
+<div class="title">B03App类 参考</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="../../de/d65/classB03App.html" title="B03App 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口">B03App</a> 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口  
+ <a href="../../de/d65/classB03App.html#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="../../da/dc9/b03app_8h_source.html">b03app.h</a>&gt;</code></p>
+<div class="dynheader">
+类 B03App 继承关系图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../da/da0/classB03App__inherit__graph.png" border="0" usemap="#B03App_inherit__map" alt="Inheritance graph"/></div>
+<map name="B03App_inherit__map" id="B03App_inherit__map">
+<area shape="rect" title="B03App 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口" alt="" coords="7,80,79,107"/>
+<area shape="rect" title=" " alt="" coords="5,5,80,32"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<div class="dynheader">
+B03App 的协作图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dc/d77/classB03App__coll__graph.png" border="0" usemap="#B03App_coll__map" alt="Collaboration graph"/></div>
+<map name="B03App_coll__map" id="B03App_coll__map">
+<area shape="rect" title="B03App 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口" alt="" coords="835,167,907,193"/>
+<area shape="rect" title=" " alt="" coords="85,132,159,159"/>
+<area shape="rect" href="../../d5/d33/classECMaster.html" title="ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能" alt="" coords="437,136,521,163"/>
+<area shape="rect" href="../../d8/d7d/classB03RosInterFace.html" title="B03RosInterFace 类实现外部ROS接口" alt="" coords="413,21,544,48"/>
+<area shape="rect" href="../../dd/df8/classSrosAgv.html" title="The SrosAgv class" alt="" coords="441,217,516,244"/>
+<area shape="rect" href="../../d6/d7d/classHandTools.html" title="The HandTools class 手部工具接口" alt="" coords="434,359,523,385"/>
+<area shape="rect" href="../../dc/d90/classUsbCanDevs.html" title="UsbCanDevs类实现SB转CAN设备上所挂载设备的接口，包括颈部电机、腿部加速度计" alt="" coords="426,552,531,579"/>
+<area shape="rect" href="../../d2/d00/classECIghMaster.html" title="ECIghMaster 基于Igh开源主站实现ECMaster抽象主站接口" alt="" coords="593,143,697,169"/>
+<area shape="rect" href="../../d2/d03/structB03RosInterFace_1_1JointDat.html" title="JointDat 关节数据" alt="" coords="27,5,217,32"/>
+<area shape="rect" href="../../d0/d35/structSrosAgvMdbOd__4xStruct.html" title="The SrosAgvMdbOd_4xStruct struct 按手册实现保持寄存器（只写）对象字典" alt="" coords="31,313,213,340"/>
+<area shape="rect" href="../../d7/d3a/structSrosAgvMdbOd__3xStruct.html" title="The SrosAgvMdbOd_3xStruct struct 按手册实现输入寄存器（只读）对象字典" alt="" coords="31,212,213,239"/>
+<area shape="rect" href="../../d1/df6/structSrosAgvMdbOd__0xStruct.html" title="The SrosAgvMdbOd_0xStruct struct 按手册实现线圈状态（只写）对象字典" alt="" coords="31,263,213,289"/>
+<area shape="rect" href="../../d9/dbc/structHandTools_1_1HandToolOutputS.html" title=" " alt="" coords="17,387,227,413"/>
+<area shape="rect" href="../../d2/de3/structHandTools_1_1HandToolInputS.html" title=" " alt="" coords="23,447,221,473"/>
+<area shape="rect" href="../../d6/d4d/struct__VCI__CAN__OBJ.html" title=" " alt="" coords="64,552,180,579"/>
+<area shape="rect" href="../../df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html" title="UsbCanDevOutput结构体表示该模块的输出信息，下标表示颈部关节编号. 关节编号详见platformDefine.h" alt="" coords="5,603,239,629"/>
+<area shape="rect" href="../../dd/d83/structUsbCanDevs_1_1UsbCanDevConfig.html" title="UsbCanDevConfig结构体表示该模块的配置信息" alt="" coords="7,653,237,680"/>
+<area shape="rect" href="../../d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html" title="UsbCanDevsInput结构体表示该模块的输出信息，下标表示颈部关节编号. 关节编号详见platformDefine.h" alt="" coords="7,704,237,731"/>
+<area shape="rect" href="../../d0/dca/struct__VCI__CAN__STATUS.html" title=" " alt="" coords="51,501,193,528"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-types"></a>
+Public 类型</h2></td></tr>
+<tr class="memitem:a8e27cc14d24cf591c43043abe03bb491"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491">B03AppState</a> { <br />
+&#160;&#160;<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27">Uninitalized</a> =0, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a06245942b29f29542f7906b5c9f5692b">SelfChecking</a> =1, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a17512f8268275754942efcdcd9ff516a">Error</a> =2, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491abde00f5a2bad8e3ff7ababaa614c81da">Running</a> =0x10, 
+<br />
+&#160;&#160;<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a3b60baec820142dbd9e9164a9e17f40f">Running_Init</a> =0x10, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491af6173e9ebdae0fb047b7a7bcb4b7bf72">Running_Idle</a> =0x11, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a6312c508f0ef66aad5aaeb60580c70cc">Running_TorqMode</a> =0x12, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a9528b60a32b8e4e4bb2a59412701e243">Running_VelMode</a> =0x13, 
+<br />
+&#160;&#160;<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a1b16c61d82ea766d2b66cccc694adf20">Running_PosPreMove</a> =0x18, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a21c7ecb351d7b1b4b66c54da1675fa58">Running_PosMode</a> =0x14, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491adb5fe9a2077bab31f1951ffb3f08d990">Running_MitMode</a> =0x15, 
+<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a533d195e2a3b0e7951b8ff5467db662f">Disabled</a> =-1
+<br />
+ }</td></tr>
+<tr class="memdesc:a8e27cc14d24cf591c43043abe03bb491"><td class="mdescLeft">&#160;</td><td class="mdescRight">B03AppState 枚举表示硬件的运行模式状态  <a href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491">更多...</a><br /></td></tr>
+<tr class="separator:a8e27cc14d24cf591c43043abe03bb491"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-slots"></a>
+Public 槽</h2></td></tr>
+<tr class="memitem:a7c4bc78c672000b75a6bb787000027bf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a7c4bc78c672000b75a6bb787000027bf">on_loopThread3rd</a> ()</td></tr>
+<tr class="separator:a7c4bc78c672000b75a6bb787000027bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:acb971c810546178b8dbc5c77d755b519"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#acb971c810546178b8dbc5c77d755b519">B03App</a> (QObject *parent=nullptr)</td></tr>
+<tr class="separator:acb971c810546178b8dbc5c77d755b519"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a1c0a3dbf562adfc25c74d4d2d78093"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a4a1c0a3dbf562adfc25c74d4d2d78093">~B03App</a> ()</td></tr>
+<tr class="separator:a4a1c0a3dbf562adfc25c74d4d2d78093"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a742be178f826fda5ff1999c127cea2ac"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a742be178f826fda5ff1999c127cea2ac">init</a> ()</td></tr>
+<tr class="memdesc:a742be178f826fda5ff1999c127cea2ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">init 初始化  <a href="../../de/d65/classB03App.html#a742be178f826fda5ff1999c127cea2ac">更多...</a><br /></td></tr>
+<tr class="separator:a742be178f826fda5ff1999c127cea2ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a84fabc0229f24981281a13cc849ff400"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a84fabc0229f24981281a13cc849ff400">timerEvent</a> (QTimerEvent *event) override</td></tr>
+<tr class="memdesc:a84fabc0229f24981281a13cc849ff400"><td class="mdescLeft">&#160;</td><td class="mdescRight">timerEvent QObject定时器事件回调函数，通过startTimer()启动定时器  <a href="../../de/d65/classB03App.html#a84fabc0229f24981281a13cc849ff400">更多...</a><br /></td></tr>
+<tr class="separator:a84fabc0229f24981281a13cc849ff400"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8d6a2e88c161a3061d489ca282fdbcbd"><td class="memItemLeft" align="right" valign="top">QVector&lt; <a class="el" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a8d6a2e88c161a3061d489ca282fdbcbd">etherCatCfg</a> ()</td></tr>
+<tr class="memdesc:a8d6a2e88c161a3061d489ca282fdbcbd"><td class="mdescLeft">&#160;</td><td class="mdescRight">etherCatCfg 获得默认的EtherCAT网络配置  <a href="../../de/d65/classB03App.html#a8d6a2e88c161a3061d489ca282fdbcbd">更多...</a><br /></td></tr>
+<tr class="separator:a8d6a2e88c161a3061d489ca282fdbcbd"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a22f59b05bb110b9d3c7e736b7b7e0220"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a22f59b05bb110b9d3c7e736b7b7e0220">startThread</a> ()</td></tr>
+<tr class="memdesc:a22f59b05bb110b9d3c7e736b7b7e0220"><td class="mdescLeft">&#160;</td><td class="mdescRight">startThread启动所有工作线程  <a href="../../de/d65/classB03App.html#a22f59b05bb110b9d3c7e736b7b7e0220">更多...</a><br /></td></tr>
+<tr class="separator:a22f59b05bb110b9d3c7e736b7b7e0220"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a729b0e5426d94ebbc9240db0909263d6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a729b0e5426d94ebbc9240db0909263d6">stopThread</a> ()</td></tr>
+<tr class="memdesc:a729b0e5426d94ebbc9240db0909263d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">stopThread停止所有工作线程  <a href="../../de/d65/classB03App.html#a729b0e5426d94ebbc9240db0909263d6">更多...</a><br /></td></tr>
+<tr class="separator:a729b0e5426d94ebbc9240db0909263d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
+静态 Public 成员函数</h2></td></tr>
+<tr class="memitem:aa98c1eb537ff4f6df0db0edabcb9e5bf"><td class="memItemLeft" align="right" valign="top">static void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#aa98c1eb537ff4f6df0db0edabcb9e5bf">Thread1st</a> (void *a_param)</td></tr>
+<tr class="memdesc:aa98c1eb537ff4f6df0db0edabcb9e5bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Thread1st 第一工作线程，包含电机模式控制、EtherCAT主站通讯  <a href="../../de/d65/classB03App.html#aa98c1eb537ff4f6df0db0edabcb9e5bf">更多...</a><br /></td></tr>
+<tr class="separator:aa98c1eb537ff4f6df0db0edabcb9e5bf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7baba534d9cbe9dfa8aba904f220062"><td class="memItemLeft" align="right" valign="top">static void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#ae7baba534d9cbe9dfa8aba904f220062">Thread2nd</a> (void *a_param)</td></tr>
+<tr class="memdesc:ae7baba534d9cbe9dfa8aba904f220062"><td class="mdescLeft">&#160;</td><td class="mdescRight">Thread2nd 第二工作线程，包含ROS通讯、电源板通讯、IMU通讯、其他CAN设备通讯  <a href="../../de/d65/classB03App.html#ae7baba534d9cbe9dfa8aba904f220062">更多...</a><br /></td></tr>
+<tr class="separator:ae7baba534d9cbe9dfa8aba904f220062"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acfe7e3efbac1b25df731d86ec73fb362"><td class="memItemLeft" align="right" valign="top">static void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#acfe7e3efbac1b25df731d86ec73fb362">RegistApp</a> (<a class="el" href="../../de/d65/classB03App.html">B03App</a> *a_ptr)</td></tr>
+<tr class="memdesc:acfe7e3efbac1b25df731d86ec73fb362"><td class="mdescLeft">&#160;</td><td class="mdescRight">RegistApp 注册实时工作实例  <a href="../../de/d65/classB03App.html#acfe7e3efbac1b25df731d86ec73fb362">更多...</a><br /></td></tr>
+<tr class="separator:acfe7e3efbac1b25df731d86ec73fb362"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-attribs"></a>
+Public 属性</h2></td></tr>
+<tr class="memitem:aa0048eea569bc0c9aafe79f5f850384c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d2/d00/classECIghMaster.html">ECIghMaster</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#aa0048eea569bc0c9aafe79f5f850384c">m_IghMaster</a></td></tr>
+<tr class="memdesc:aa0048eea569bc0c9aafe79f5f850384c"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_IghMaster 基于Igh的EtherCAT主站  <a href="../../de/d65/classB03App.html#aa0048eea569bc0c9aafe79f5f850384c">更多...</a><br /></td></tr>
+<tr class="separator:aa0048eea569bc0c9aafe79f5f850384c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a948acddd3e1d3bedf50aafb737ef7830"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a948acddd3e1d3bedf50aafb737ef7830">m_jointPdoConfigStep</a> =0</td></tr>
+<tr class="separator:a948acddd3e1d3bedf50aafb737ef7830"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1ee6cbf6a01bc4949f4ba32c88c1d5ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/d7d/classB03RosInterFace.html">B03RosInterFace</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a1ee6cbf6a01bc4949f4ba32c88c1d5ec">m_rosIf</a></td></tr>
+<tr class="memdesc:a1ee6cbf6a01bc4949f4ba32c88c1d5ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_imu Xsense Mti-300 ARHS 姿态传感器接口实例  <a href="../../de/d65/classB03App.html#a1ee6cbf6a01bc4949f4ba32c88c1d5ec">更多...</a><br /></td></tr>
+<tr class="separator:a1ee6cbf6a01bc4949f4ba32c88c1d5ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae7c7b3f3435982392316446e25d4925a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dc/d90/classUsbCanDevs.html">UsbCanDevs</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#ae7c7b3f3435982392316446e25d4925a">m_usbCanDev</a></td></tr>
+<tr class="memdesc:ae7c7b3f3435982392316446e25d4925a"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_pwrBrd 电源板通讯接口实例  <a href="../../de/d65/classB03App.html#ae7c7b3f3435982392316446e25d4925a">更多...</a><br /></td></tr>
+<tr class="separator:ae7c7b3f3435982392316446e25d4925a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af7d7ad16a0ed5174389d4bbd93b2af7c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../dd/df8/classSrosAgv.html">SrosAgv</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#af7d7ad16a0ed5174389d4bbd93b2af7c">m_pAgv</a></td></tr>
+<tr class="memdesc:af7d7ad16a0ed5174389d4bbd93b2af7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_pAgv  <a href="../../de/d65/classB03App.html#af7d7ad16a0ed5174389d4bbd93b2af7c">更多...</a><br /></td></tr>
+<tr class="separator:af7d7ad16a0ed5174389d4bbd93b2af7c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a3bfde4ae909340090a5ad397307227d8"><td class="memItemLeft" align="right" valign="top">QGamepad *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a3bfde4ae909340090a5ad397307227d8">m_pGamePad</a></td></tr>
+<tr class="separator:a3bfde4ae909340090a5ad397307227d8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe4bbcd681e5ff79f1d4b01a9dab02ba"><td class="memItemLeft" align="right" valign="top">QTimer *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#abe4bbcd681e5ff79f1d4b01a9dab02ba">m_pThread3Timer</a></td></tr>
+<tr class="separator:abe4bbcd681e5ff79f1d4b01a9dab02ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29486bdb1c88577d7b3997584bebca9e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/d7d/classHandTools.html">HandTools</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a29486bdb1c88577d7b3997584bebca9e">m_pLHandTool</a></td></tr>
+<tr class="separator:a29486bdb1c88577d7b3997584bebca9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a0cc4289c3eaa4646e9e49d89834392"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/d7d/classHandTools.html">HandTools</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a8a0cc4289c3eaa4646e9e49d89834392">m_pRHandTool</a></td></tr>
+<tr class="separator:a8a0cc4289c3eaa4646e9e49d89834392"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f4dfe3d19491cea750f134dc629a22a"><td class="memItemLeft" align="right" valign="top">QModbusRtuSerialMaster *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a6f4dfe3d19491cea750f134dc629a22a">m_lHandMdbMaster</a></td></tr>
+<tr class="separator:a6f4dfe3d19491cea750f134dc629a22a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abf4b600e93a65bdba7717707572d46e1"><td class="memItemLeft" align="right" valign="top">QModbusRtuSerialMaster *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#abf4b600e93a65bdba7717707572d46e1">m_rHandMdbMaster</a></td></tr>
+<tr class="separator:abf4b600e93a65bdba7717707572d46e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae1376df5a47c508e6bd8ce4d1eb8848e"><td class="memItemLeft" align="right" valign="top">QThread *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#ae1376df5a47c508e6bd8ce4d1eb8848e">pThread3rd</a> =nullptr</td></tr>
+<tr class="memdesc:ae1376df5a47c508e6bd8ce4d1eb8848e"><td class="mdescLeft">&#160;</td><td class="mdescRight">pThread3rd 指向第三工作线程的指针，包括电源版通讯。<br  />
+其他需要QObject/QThread上下文环境的内容也可以放在这个线程运行  <a href="../../de/d65/classB03App.html#ae1376df5a47c508e6bd8ce4d1eb8848e">更多...</a><br /></td></tr>
+<tr class="separator:ae1376df5a47c508e6bd8ce4d1eb8848e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-attribs"></a>
+静态 Public 属性</h2></td></tr>
+<tr class="memitem:a45d7f56b778c66ba26547333467aa48f"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../de/d65/classB03App.html">B03App</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a45d7f56b778c66ba26547333467aa48f">pRegApp</a> =nullptr</td></tr>
+<tr class="memdesc:a45d7f56b778c66ba26547333467aa48f"><td class="mdescLeft">&#160;</td><td class="mdescRight">pRegApp 已注册的实时工作实例  <a href="../../de/d65/classB03App.html#a45d7f56b778c66ba26547333467aa48f">更多...</a><br /></td></tr>
+<tr class="separator:a45d7f56b778c66ba26547333467aa48f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-static-attribs"></a>
+静态 Protected 属性</h2></td></tr>
+<tr class="memitem:ae6eaf869a876fa2f312e6d3535545d60"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#ae6eaf869a876fa2f312e6d3535545d60">m_threadRunFlag</a> =false</td></tr>
+<tr class="memdesc:ae6eaf869a876fa2f312e6d3535545d60"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_threadRunFlag 工作线程运行标记，当此位为false时，工作线程退出运行  <a href="../../de/d65/classB03App.html#ae6eaf869a876fa2f312e6d3535545d60">更多...</a><br /></td></tr>
+<tr class="separator:ae6eaf869a876fa2f312e6d3535545d60"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-methods"></a>
+Private 成员函数</h2></td></tr>
+<tr class="memitem:a03bf788af0783d381bcdec815ef4bf9a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a03bf788af0783d381bcdec815ef4bf9a">loop</a> ()</td></tr>
+<tr class="memdesc:a03bf788af0783d381bcdec815ef4bf9a"><td class="mdescLeft">&#160;</td><td class="mdescRight">loop 轮询函数  <a href="../../de/d65/classB03App.html#a03bf788af0783d381bcdec815ef4bf9a">更多...</a><br /></td></tr>
+<tr class="separator:a03bf788af0783d381bcdec815ef4bf9a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee2273f303addabb38f90a1b2b3f088a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#aee2273f303addabb38f90a1b2b3f088a">loopSM</a> ()</td></tr>
+<tr class="memdesc:aee2273f303addabb38f90a1b2b3f088a"><td class="mdescLeft">&#160;</td><td class="mdescRight">loopSM 状态机轮询函数  <a href="../../de/d65/classB03App.html#aee2273f303addabb38f90a1b2b3f088a">更多...</a><br /></td></tr>
+<tr class="separator:aee2273f303addabb38f90a1b2b3f088a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af469e8261e3babb82565e228f38d0527"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#af469e8261e3babb82565e228f38d0527">swit2State</a> (<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491">B03AppState</a> a_destState)</td></tr>
+<tr class="memdesc:af469e8261e3babb82565e228f38d0527"><td class="mdescLeft">&#160;</td><td class="mdescRight">swit2State 状态机状态转换函数  <a href="../../de/d65/classB03App.html#af469e8261e3babb82565e228f38d0527">更多...</a><br /></td></tr>
+<tr class="separator:af469e8261e3babb82565e228f38d0527"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
+Private 属性</h2></td></tr>
+<tr class="memitem:a1eae59269242d2c5a2855a3bb3e21d59"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491">B03AppState</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a1eae59269242d2c5a2855a3bb3e21d59">m_appState</a> =<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27">Uninitalized</a></td></tr>
+<tr class="memdesc:a1eae59269242d2c5a2855a3bb3e21d59"><td class="mdescLeft">&#160;</td><td class="mdescRight">m_appState 当前硬件运行模式实例  <a href="../../de/d65/classB03App.html#a1eae59269242d2c5a2855a3bb3e21d59">更多...</a><br /></td></tr>
+<tr class="separator:a1eae59269242d2c5a2855a3bb3e21d59"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aff8f94377e00754ba1dfb714c01f778d"><td class="memItemLeft" align="right" valign="top">float_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#aff8f94377e00754ba1dfb714c01f778d">m_cJointOffset</a> [TOTAL_JOINTCNT] ={}</td></tr>
+<tr class="separator:aff8f94377e00754ba1dfb714c01f778d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7313c8d2a559faaca91385212e8b0dd4"><td class="memItemLeft" align="right" valign="top">float_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../de/d65/classB03App.html#a7313c8d2a559faaca91385212e8b0dd4">m_cForceOffset</a> [2][6] ={}</td></tr>
+<tr class="separator:a7313c8d2a559faaca91385212e8b0dd4"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p><a class="el" href="../../de/d65/classB03App.html" title="B03App 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口">B03App</a> 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口 </p>
+</div><h2 class="groupheader">成员枚举类型说明</h2>
+<a id="a8e27cc14d24cf591c43043abe03bb491"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e27cc14d24cf591c43043abe03bb491">&#9670;&nbsp;</a></span>B03AppState</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum <a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491">B03App::B03AppState</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>B03AppState 枚举表示硬件的运行模式状态 </p>
+<table class="fieldtable">
+<tr><th colspan="2">枚举值</th></tr><tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27"></a>Uninitalized&#160;</td><td class="fielddoc"><p>尚未初始化 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a06245942b29f29542f7906b5c9f5692b"></a>SelfChecking&#160;</td><td class="fielddoc"><p>正在自检 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a17512f8268275754942efcdcd9ff516a"></a>Error&#160;</td><td class="fielddoc"><p>发生错误 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491abde00f5a2bad8e3ff7ababaa614c81da"></a>Running&#160;</td><td class="fielddoc"><p>运行中 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a3b60baec820142dbd9e9164a9e17f40f"></a>Running_Init&#160;</td><td class="fielddoc"><p>运行中，驱动器初始化 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491af6173e9ebdae0fb047b7a7bcb4b7bf72"></a>Running_Idle&#160;</td><td class="fielddoc"><p>运行中，驱动器空闲 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a6312c508f0ef66aad5aaeb60580c70cc"></a>Running_TorqMode&#160;</td><td class="fielddoc"><p>运行中，驱动器工作在力矩模式下 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a9528b60a32b8e4e4bb2a59412701e243"></a>Running_VelMode&#160;</td><td class="fielddoc"><p>运行中，驱动器工作在速度模式下 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a1b16c61d82ea766d2b66cccc694adf20"></a>Running_PosPreMove&#160;</td><td class="fielddoc"><p>运行中，驱动器工作在位置模式下，正在预移动到起始点 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a21c7ecb351d7b1b4b66c54da1675fa58"></a>Running_PosMode&#160;</td><td class="fielddoc"><p>运行中，驱动器工作在位置模式下 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491adb5fe9a2077bab31f1951ffb3f08d990"></a>Running_MitMode&#160;</td><td class="fielddoc"><p>运行中，驱动器工作在Mit模式下 </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a8e27cc14d24cf591c43043abe03bb491a533d195e2a3b0e7951b8ff5467db662f"></a>Disabled&#160;</td><td class="fielddoc"><p>已禁用 </p>
+</td></tr>
+</table>
+
+</div>
+</div>
+<h2 class="groupheader">构造及析构函数说明</h2>
+<a id="acb971c810546178b8dbc5c77d755b519"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb971c810546178b8dbc5c77d755b519">&#9670;&nbsp;</a></span>B03App()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">B03App::B03App </td>
+          <td>(</td>
+          <td class="paramtype">QObject *&#160;</td>
+          <td class="paramname"><em>parent</em> = <code>nullptr</code></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4a1c0a3dbf562adfc25c74d4d2d78093"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a1c0a3dbf562adfc25c74d4d2d78093">&#9670;&nbsp;</a></span>~B03App()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">B03App::~B03App </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="a8d6a2e88c161a3061d489ca282fdbcbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8d6a2e88c161a3061d489ca282fdbcbd">&#9670;&nbsp;</a></span>etherCatCfg()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QVector&lt; <a class="el" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a> &gt; B03App::etherCatCfg </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>etherCatCfg 获得默认的EtherCAT网络配置 </p>
+<dl class="section return"><dt>返回</dt><dd>默认的EtherCAT网络配置 </dd></dl>
+
+</div>
+</div>
+<a id="a742be178f826fda5ff1999c127cea2ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a742be178f826fda5ff1999c127cea2ac">&#9670;&nbsp;</a></span>init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool B03App::init </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>init 初始化 </p>
+<dl class="section return"><dt>返回</dt><dd>true - 成功， false - 失败 </dd></dl>
+
+</div>
+</div>
+<a id="a03bf788af0783d381bcdec815ef4bf9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a03bf788af0783d381bcdec815ef4bf9a">&#9670;&nbsp;</a></span>loop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03App::loop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>loop 轮询函数 </p>
+
+</div>
+</div>
+<a id="aee2273f303addabb38f90a1b2b3f088a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee2273f303addabb38f90a1b2b3f088a">&#9670;&nbsp;</a></span>loopSM()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03App::loopSM </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>loopSM 状态机轮询函数 </p>
+
+</div>
+</div>
+<a id="a7c4bc78c672000b75a6bb787000027bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c4bc78c672000b75a6bb787000027bf">&#9670;&nbsp;</a></span>on_loopThread3rd</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03App::on_loopThread3rd </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">slot</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acfe7e3efbac1b25df731d86ec73fb362"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acfe7e3efbac1b25df731d86ec73fb362">&#9670;&nbsp;</a></span>RegistApp()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * B03App::RegistApp </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d65/classB03App.html">B03App</a> *&#160;</td>
+          <td class="paramname"><em>a_ptr</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>RegistApp 注册实时工作实例 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_ptr</td><td>指向工作实例 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>空指针 </dd></dl>
+
+</div>
+</div>
+<a id="a22f59b05bb110b9d3c7e736b7b7e0220"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22f59b05bb110b9d3c7e736b7b7e0220">&#9670;&nbsp;</a></span>startThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03App::startThread </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>startThread启动所有工作线程 </p>
+
+</div>
+</div>
+<a id="a729b0e5426d94ebbc9240db0909263d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a729b0e5426d94ebbc9240db0909263d6">&#9670;&nbsp;</a></span>stopThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03App::stopThread </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>stopThread停止所有工作线程 </p>
+
+</div>
+</div>
+<a id="af469e8261e3babb82565e228f38d0527"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af469e8261e3babb82565e228f38d0527">&#9670;&nbsp;</a></span>swit2State()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03App::swit2State </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491">B03App::B03AppState</a>&#160;</td>
+          <td class="paramname"><em>a_destState</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>swit2State 状态机状态转换函数 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_destState</td><td>目标状态 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="aa98c1eb537ff4f6df0db0edabcb9e5bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa98c1eb537ff4f6df0db0edabcb9e5bf">&#9670;&nbsp;</a></span>Thread1st()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * B03App::Thread1st </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>a_param</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Thread1st 第一工作线程，包含电机模式控制、EtherCAT主站通讯 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_param</td><td>传入参数，目前为空 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>空指针 </dd></dl>
+
+</div>
+</div>
+<a id="ae7baba534d9cbe9dfa8aba904f220062"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7baba534d9cbe9dfa8aba904f220062">&#9670;&nbsp;</a></span>Thread2nd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void * B03App::Thread2nd </td>
+          <td>(</td>
+          <td class="paramtype">void *&#160;</td>
+          <td class="paramname"><em>a_param</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Thread2nd 第二工作线程，包含ROS通讯、电源板通讯、IMU通讯、其他CAN设备通讯 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_param</td><td>传入参数，目前为空 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>空指针 </dd></dl>
+
+</div>
+</div>
+<a id="a84fabc0229f24981281a13cc849ff400"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84fabc0229f24981281a13cc849ff400">&#9670;&nbsp;</a></span>timerEvent()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void B03App::timerEvent </td>
+          <td>(</td>
+          <td class="paramtype">QTimerEvent *&#160;</td>
+          <td class="paramname"><em>event</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>timerEvent QObject定时器事件回调函数，通过startTimer()启动定时器 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">event</td><td>事件信息 </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a1eae59269242d2c5a2855a3bb3e21d59"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eae59269242d2c5a2855a3bb3e21d59">&#9670;&nbsp;</a></span>m_appState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491">B03AppState</a> B03App::m_appState =<a class="el" href="../../de/d65/classB03App.html#a8e27cc14d24cf591c43043abe03bb491a05e8b88b1188fbfbf75aebbf9abc4e27">Uninitalized</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_appState 当前硬件运行模式实例 </p>
+
+</div>
+</div>
+<a id="a7313c8d2a559faaca91385212e8b0dd4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7313c8d2a559faaca91385212e8b0dd4">&#9670;&nbsp;</a></span>m_cForceOffset</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float_t B03App::m_cForceOffset[2][6] ={}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aff8f94377e00754ba1dfb714c01f778d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff8f94377e00754ba1dfb714c01f778d">&#9670;&nbsp;</a></span>m_cJointOffset</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float_t B03App::m_cJointOffset[TOTAL_JOINTCNT] ={}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa0048eea569bc0c9aafe79f5f850384c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa0048eea569bc0c9aafe79f5f850384c">&#9670;&nbsp;</a></span>m_IghMaster</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d2/d00/classECIghMaster.html">ECIghMaster</a> B03App::m_IghMaster</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>m_IghMaster 基于Igh的EtherCAT主站 </p>
+
+</div>
+</div>
+<a id="a948acddd3e1d3bedf50aafb737ef7830"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a948acddd3e1d3bedf50aafb737ef7830">&#9670;&nbsp;</a></span>m_jointPdoConfigStep</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int B03App::m_jointPdoConfigStep =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6f4dfe3d19491cea750f134dc629a22a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f4dfe3d19491cea750f134dc629a22a">&#9670;&nbsp;</a></span>m_lHandMdbMaster</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QModbusRtuSerialMaster* B03App::m_lHandMdbMaster</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="af7d7ad16a0ed5174389d4bbd93b2af7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7d7ad16a0ed5174389d4bbd93b2af7c">&#9670;&nbsp;</a></span>m_pAgv</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dd/df8/classSrosAgv.html">SrosAgv</a>* B03App::m_pAgv</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>m_pAgv </p>
+
+</div>
+</div>
+<a id="a3bfde4ae909340090a5ad397307227d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3bfde4ae909340090a5ad397307227d8">&#9670;&nbsp;</a></span>m_pGamePad</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QGamepad* B03App::m_pGamePad</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a29486bdb1c88577d7b3997584bebca9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29486bdb1c88577d7b3997584bebca9e">&#9670;&nbsp;</a></span>m_pLHandTool</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d6/d7d/classHandTools.html">HandTools</a>* B03App::m_pLHandTool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8a0cc4289c3eaa4646e9e49d89834392"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a0cc4289c3eaa4646e9e49d89834392">&#9670;&nbsp;</a></span>m_pRHandTool</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d6/d7d/classHandTools.html">HandTools</a>* B03App::m_pRHandTool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abe4bbcd681e5ff79f1d4b01a9dab02ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe4bbcd681e5ff79f1d4b01a9dab02ba">&#9670;&nbsp;</a></span>m_pThread3Timer</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QTimer* B03App::m_pThread3Timer</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abf4b600e93a65bdba7717707572d46e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf4b600e93a65bdba7717707572d46e1">&#9670;&nbsp;</a></span>m_rHandMdbMaster</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QModbusRtuSerialMaster* B03App::m_rHandMdbMaster</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1ee6cbf6a01bc4949f4ba32c88c1d5ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1ee6cbf6a01bc4949f4ba32c88c1d5ec">&#9670;&nbsp;</a></span>m_rosIf</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d8/d7d/classB03RosInterFace.html">B03RosInterFace</a> B03App::m_rosIf</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>m_imu Xsense Mti-300 ARHS 姿态传感器接口实例 </p>
+<p>m_rosIf ROS通讯接口实例 </p>
+
+</div>
+</div>
+<a id="ae6eaf869a876fa2f312e6d3535545d60"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6eaf869a876fa2f312e6d3535545d60">&#9670;&nbsp;</a></span>m_threadRunFlag</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool B03App::m_threadRunFlag =false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>m_threadRunFlag 工作线程运行标记，当此位为false时，工作线程退出运行 </p>
+
+</div>
+</div>
+<a id="ae7c7b3f3435982392316446e25d4925a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7c7b3f3435982392316446e25d4925a">&#9670;&nbsp;</a></span>m_usbCanDev</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../dc/d90/classUsbCanDevs.html">UsbCanDevs</a> B03App::m_usbCanDev</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>m_pwrBrd 电源板通讯接口实例 </p>
+<p>m_usbCanDev USBCAN设备接口实例 </p>
+
+</div>
+</div>
+<a id="a45d7f56b778c66ba26547333467aa48f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45d7f56b778c66ba26547333467aa48f">&#9670;&nbsp;</a></span>pRegApp</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../de/d65/classB03App.html">B03App</a> * B03App::pRegApp =nullptr</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>pRegApp 已注册的实时工作实例 </p>
+
+</div>
+</div>
+<a id="ae1376df5a47c508e6bd8ce4d1eb8848e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1376df5a47c508e6bd8ce4d1eb8848e">&#9670;&nbsp;</a></span>pThread3rd</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">QThread* B03App::pThread3rd =nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>pThread3rd 指向第三工作线程的指针，包括电源版通讯。<br  />
+其他需要QObject/QThread上下文环境的内容也可以放在这个线程运行 </p>
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li><a class="el" href="../../da/dc9/b03app_8h_source.html">b03app.h</a></li>
+<li><a class="el" href="../../d7/dc1/b03app_8cpp.html">b03app.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

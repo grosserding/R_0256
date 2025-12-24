@@ -1,0 +1,217 @@
+\hypertarget{unionPowerBoardV1_1_1PowerBoardOD}{}\doxysection{Power\+Board\+V1\+::Power\+Board\+O\+D联合体 参考}
+\label{unionPowerBoardV1_1_1PowerBoardOD}\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+
+
+Power\+Board\+O\+D联合体表示\+M\+O\+D\+B\+U\+S通讯对象字典  
+
+
+
+
+Power\+Board\+V1\+::Power\+Board\+OD 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{d4/d4a/unionPowerBoardV1_1_1PowerBoardOD__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+uint16\+\_\+t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_ad9ac480e6bfd5aeb83d94e344e88e257}{data}} \mbox{[}128\mbox{]}
+\item 
+\begin{tabbing}
+xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=\kill
+struct \{\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a5db5cf713b40c7cc5b512c574283a96e}{hdw\_verison}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a376e7a955a0a752a45f548f621c3a1ff}{sftw\_version}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_afff6f02dfef231a773f992241b7f1e50}{resvd0}} \mbox{[}6\mbox{]}\\
+\>\mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1}{StaReg1}} \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a72f325627be5c2e8732e9a4aa7a79c97}{sta1}}\\
+\>\mbox{\hyperlink{unionPowerBoardV1_1_1StaReg2}{StaReg2}} \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a66d13b97c61475440c3b957a103a8544}{sta2}}\\
+\>int16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a5a569d9064d1621612dcf4a6adea733e}{bus\_current}}\\
+\>int16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a8a96ed02ae3e6a3a07951e2e4c62ee2c}{bus\_voltage}}\\
+\>\mbox{\hyperlink{unionPowerBoardV1_1_1BitReg}{BitReg}} \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_aa09d284c7e54c302a485f822a485ae2c}{in\_port}}\\
+\>int16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_abede0207a2318f2c41ed8f76f8db8327}{current\_lmt}}\\
+\>int16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_ade417d89188dffeb72eb1edac4f9dca9}{ctrlpwr\_autoon\_time}}\\
+\>int16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a837c3ff3bb0d60fcafad73360a7cf554}{motionpwr\_autoon\_time}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a7c8ca7baf749dc963ad25d719d05c6fb}{resvd1}} \mbox{[}48\mbox{]}\\
+\>\mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1}{CmdReg1}} \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_aff75a8b7b0a5ae8734faaf0fc8312976}{cmd1}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_ad3dbdab1c45adba42124b1064da5a375}{resvd2}}\\
+\>\mbox{\hyperlink{unionPowerBoardV1_1_1BitReg}{BitReg}} \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a5003e139b05949f3e9213f406bb04274}{out\_port}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_adaaa68e69b274aad82c7a85742dcd5df}{resvd3}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a5ac9bb166e188cd1de3536dc85424057}{cfgpswd\_0}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a03f1f270c3a71b478a7f58de9f0daf0e}{cfgpswd\_1}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_af2f1d42dc0f07437c1fb3611d6af9e2d}{cfgpswd\_2}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a5d4b937cd3459c8d85e1d5d03a915bc5}{cfgpswd\_3}}\\
+\>int16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a64c0c062c08705a841804553a4e12086}{tgt\_current\_lmt}}\\
+\>int16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_aa70c57e21eb3a97f96b4b43fa1f24c90}{tgt\_ctrlpwr\_autoon\_time}}\\
+\>int16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a7eb170bd48f46722040d6d8d60156962}{tgt\_motionpwo\_autoon\_time}}\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1PowerBoardOD_a8aa1fc166c5ec06269d4738250d1483c}{resvd4}} \mbox{[}53\mbox{]}\\
+\}; \\
+
+\end{tabbing}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+Power\+Board\+O\+D联合体表示\+M\+O\+D\+B\+U\+S通讯对象字典 
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a56f70cd3d732767d72cdf854b58dbd77}\label{unionPowerBoardV1_1_1PowerBoardOD_a56f70cd3d732767d72cdf854b58dbd77}} 
+\doxysubsubsection{\texorpdfstring{"@13}{@13}}
+{\footnotesize\ttfamily struct \{ ... \} }
+
+\mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a5a569d9064d1621612dcf4a6adea733e}\label{unionPowerBoardV1_1_1PowerBoardOD_a5a569d9064d1621612dcf4a6adea733e}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!bus\_current@{bus\_current}}
+\index{bus\_current@{bus\_current}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{bus\_current}{bus\_current}}
+{\footnotesize\ttfamily int16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::bus\+\_\+current}
+
+10 -\/ 母线电流，0.01A \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a8a96ed02ae3e6a3a07951e2e4c62ee2c}\label{unionPowerBoardV1_1_1PowerBoardOD_a8a96ed02ae3e6a3a07951e2e4c62ee2c}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!bus\_voltage@{bus\_voltage}}
+\index{bus\_voltage@{bus\_voltage}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{bus\_voltage}{bus\_voltage}}
+{\footnotesize\ttfamily int16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::bus\+\_\+voltage}
+
+11 -\/ 母线电压，0.1V \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a5ac9bb166e188cd1de3536dc85424057}\label{unionPowerBoardV1_1_1PowerBoardOD_a5ac9bb166e188cd1de3536dc85424057}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!cfgpswd\_0@{cfgpswd\_0}}
+\index{cfgpswd\_0@{cfgpswd\_0}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{cfgpswd\_0}{cfgpswd\_0}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::cfgpswd\+\_\+0}
+
+68 -\/ 密码段1，12h为正确值 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a03f1f270c3a71b478a7f58de9f0daf0e}\label{unionPowerBoardV1_1_1PowerBoardOD_a03f1f270c3a71b478a7f58de9f0daf0e}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!cfgpswd\_1@{cfgpswd\_1}}
+\index{cfgpswd\_1@{cfgpswd\_1}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{cfgpswd\_1}{cfgpswd\_1}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::cfgpswd\+\_\+1}
+
+69 -\/ 密码段2，34h为正确值 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_af2f1d42dc0f07437c1fb3611d6af9e2d}\label{unionPowerBoardV1_1_1PowerBoardOD_af2f1d42dc0f07437c1fb3611d6af9e2d}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!cfgpswd\_2@{cfgpswd\_2}}
+\index{cfgpswd\_2@{cfgpswd\_2}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{cfgpswd\_2}{cfgpswd\_2}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::cfgpswd\+\_\+2}
+
+70 -\/ 密码段3，56h为正确值 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a5d4b937cd3459c8d85e1d5d03a915bc5}\label{unionPowerBoardV1_1_1PowerBoardOD_a5d4b937cd3459c8d85e1d5d03a915bc5}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!cfgpswd\_3@{cfgpswd\_3}}
+\index{cfgpswd\_3@{cfgpswd\_3}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{cfgpswd\_3}{cfgpswd\_3}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::cfgpswd\+\_\+3}
+
+71 -\/ 密码段4，78h为正确值 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_aff75a8b7b0a5ae8734faaf0fc8312976}\label{unionPowerBoardV1_1_1PowerBoardOD_aff75a8b7b0a5ae8734faaf0fc8312976}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!cmd1@{cmd1}}
+\index{cmd1@{cmd1}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{cmd1}{cmd1}}
+{\footnotesize\ttfamily \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1}{Cmd\+Reg1}} Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::cmd1}
+
+64 -\/ 指令1 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_ade417d89188dffeb72eb1edac4f9dca9}\label{unionPowerBoardV1_1_1PowerBoardOD_ade417d89188dffeb72eb1edac4f9dca9}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!ctrlpwr\_autoon\_time@{ctrlpwr\_autoon\_time}}
+\index{ctrlpwr\_autoon\_time@{ctrlpwr\_autoon\_time}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{ctrlpwr\_autoon\_time}{ctrlpwr\_autoon\_time}}
+{\footnotesize\ttfamily int16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::ctrlpwr\+\_\+autoon\+\_\+time}
+
+14 -\/ 控制电源自动开启时间 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_abede0207a2318f2c41ed8f76f8db8327}\label{unionPowerBoardV1_1_1PowerBoardOD_abede0207a2318f2c41ed8f76f8db8327}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!current\_lmt@{current\_lmt}}
+\index{current\_lmt@{current\_lmt}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{current\_lmt}{current\_lmt}}
+{\footnotesize\ttfamily int16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::current\+\_\+lmt}
+
+13 -\/ 电流限制 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_ad9ac480e6bfd5aeb83d94e344e88e257}\label{unionPowerBoardV1_1_1PowerBoardOD_ad9ac480e6bfd5aeb83d94e344e88e257}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!data@{data}}
+\index{data@{data}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{data}{data}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::data\mbox{[}128\mbox{]}}
+
+对象字典 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a5db5cf713b40c7cc5b512c574283a96e}\label{unionPowerBoardV1_1_1PowerBoardOD_a5db5cf713b40c7cc5b512c574283a96e}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!hdw\_verison@{hdw\_verison}}
+\index{hdw\_verison@{hdw\_verison}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{hdw\_verison}{hdw\_verison}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::hdw\+\_\+verison}
+
+0 -\/ 硬件版本号 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_aa09d284c7e54c302a485f822a485ae2c}\label{unionPowerBoardV1_1_1PowerBoardOD_aa09d284c7e54c302a485f822a485ae2c}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!in\_port@{in\_port}}
+\index{in\_port@{in\_port}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{in\_port}{in\_port}}
+{\footnotesize\ttfamily \mbox{\hyperlink{unionPowerBoardV1_1_1BitReg}{Bit\+Reg}} Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::in\+\_\+port}
+
+12 -\/ 输入口状态 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a837c3ff3bb0d60fcafad73360a7cf554}\label{unionPowerBoardV1_1_1PowerBoardOD_a837c3ff3bb0d60fcafad73360a7cf554}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!motionpwr\_autoon\_time@{motionpwr\_autoon\_time}}
+\index{motionpwr\_autoon\_time@{motionpwr\_autoon\_time}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{motionpwr\_autoon\_time}{motionpwr\_autoon\_time}}
+{\footnotesize\ttfamily int16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::motionpwr\+\_\+autoon\+\_\+time}
+
+15 -\/ 动力电源自动开启时间 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a5003e139b05949f3e9213f406bb04274}\label{unionPowerBoardV1_1_1PowerBoardOD_a5003e139b05949f3e9213f406bb04274}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!out\_port@{out\_port}}
+\index{out\_port@{out\_port}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{out\_port}{out\_port}}
+{\footnotesize\ttfamily \mbox{\hyperlink{unionPowerBoardV1_1_1BitReg}{Bit\+Reg}} Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::out\+\_\+port}
+
+66 -\/ 输出口给定 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_afff6f02dfef231a773f992241b7f1e50}\label{unionPowerBoardV1_1_1PowerBoardOD_afff6f02dfef231a773f992241b7f1e50}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!resvd0@{resvd0}}
+\index{resvd0@{resvd0}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{resvd0}{resvd0}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::resvd0\mbox{[}6\mbox{]}}
+
+2～7 -\/ 保留 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a7c8ca7baf749dc963ad25d719d05c6fb}\label{unionPowerBoardV1_1_1PowerBoardOD_a7c8ca7baf749dc963ad25d719d05c6fb}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!resvd1@{resvd1}}
+\index{resvd1@{resvd1}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{resvd1}{resvd1}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::resvd1\mbox{[}48\mbox{]}}
+
+16～63 -\/ 保留 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_ad3dbdab1c45adba42124b1064da5a375}\label{unionPowerBoardV1_1_1PowerBoardOD_ad3dbdab1c45adba42124b1064da5a375}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!resvd2@{resvd2}}
+\index{resvd2@{resvd2}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{resvd2}{resvd2}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::resvd2}
+
+65 -\/ 保留 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_adaaa68e69b274aad82c7a85742dcd5df}\label{unionPowerBoardV1_1_1PowerBoardOD_adaaa68e69b274aad82c7a85742dcd5df}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!resvd3@{resvd3}}
+\index{resvd3@{resvd3}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{resvd3}{resvd3}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::resvd3}
+
+67 -\/ 保留 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a8aa1fc166c5ec06269d4738250d1483c}\label{unionPowerBoardV1_1_1PowerBoardOD_a8aa1fc166c5ec06269d4738250d1483c}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!resvd4@{resvd4}}
+\index{resvd4@{resvd4}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{resvd4}{resvd4}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::resvd4\mbox{[}53\mbox{]}}
+
+75$\sim$127 -\/ 保留 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a376e7a955a0a752a45f548f621c3a1ff}\label{unionPowerBoardV1_1_1PowerBoardOD_a376e7a955a0a752a45f548f621c3a1ff}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!sftw\_version@{sftw\_version}}
+\index{sftw\_version@{sftw\_version}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{sftw\_version}{sftw\_version}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::sftw\+\_\+version}
+
+1 -\/ 软件版本号 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a72f325627be5c2e8732e9a4aa7a79c97}\label{unionPowerBoardV1_1_1PowerBoardOD_a72f325627be5c2e8732e9a4aa7a79c97}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!sta1@{sta1}}
+\index{sta1@{sta1}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{sta1}{sta1}}
+{\footnotesize\ttfamily \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg1}{Sta\+Reg1}} Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::sta1}
+
+8 -\/ 状态1 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a66d13b97c61475440c3b957a103a8544}\label{unionPowerBoardV1_1_1PowerBoardOD_a66d13b97c61475440c3b957a103a8544}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!sta2@{sta2}}
+\index{sta2@{sta2}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{sta2}{sta2}}
+{\footnotesize\ttfamily \mbox{\hyperlink{unionPowerBoardV1_1_1StaReg2}{Sta\+Reg2}} Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::sta2}
+
+9 -\/ 状态2 \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_aa70c57e21eb3a97f96b4b43fa1f24c90}\label{unionPowerBoardV1_1_1PowerBoardOD_aa70c57e21eb3a97f96b4b43fa1f24c90}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!tgt\_ctrlpwr\_autoon\_time@{tgt\_ctrlpwr\_autoon\_time}}
+\index{tgt\_ctrlpwr\_autoon\_time@{tgt\_ctrlpwr\_autoon\_time}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{tgt\_ctrlpwr\_autoon\_time}{tgt\_ctrlpwr\_autoon\_time}}
+{\footnotesize\ttfamily int16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::tgt\+\_\+ctrlpwr\+\_\+autoon\+\_\+time}
+
+73 -\/ 控制电源自动启动时间，ms \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a64c0c062c08705a841804553a4e12086}\label{unionPowerBoardV1_1_1PowerBoardOD_a64c0c062c08705a841804553a4e12086}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!tgt\_current\_lmt@{tgt\_current\_lmt}}
+\index{tgt\_current\_lmt@{tgt\_current\_lmt}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{tgt\_current\_lmt}{tgt\_current\_lmt}}
+{\footnotesize\ttfamily int16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::tgt\+\_\+current\+\_\+lmt}
+
+72 -\/ 电流限制设置值，0.01A \mbox{\Hypertarget{unionPowerBoardV1_1_1PowerBoardOD_a7eb170bd48f46722040d6d8d60156962}\label{unionPowerBoardV1_1_1PowerBoardOD_a7eb170bd48f46722040d6d8d60156962}} 
+\index{PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}!tgt\_motionpwo\_autoon\_time@{tgt\_motionpwo\_autoon\_time}}
+\index{tgt\_motionpwo\_autoon\_time@{tgt\_motionpwo\_autoon\_time}!PowerBoardV1::PowerBoardOD@{PowerBoardV1::PowerBoardOD}}
+\doxysubsubsection{\texorpdfstring{tgt\_motionpwo\_autoon\_time}{tgt\_motionpwo\_autoon\_time}}
+{\footnotesize\ttfamily int16\+\_\+t Power\+Board\+V1\+::\+Power\+Board\+O\+D\+::tgt\+\_\+motionpwo\+\_\+autoon\+\_\+time}
+
+74 -\/ 动力电源自动启动时间，ms 
+
+该联合体的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{powerboardv1_8h}{powerboardv1.\+h}}\end{DoxyCompactItemize}

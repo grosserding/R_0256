@@ -1,0 +1,78 @@
+\hypertarget{unionPowerBoardV1_1_1CmdReg1}{}\doxysection{Power\+Board\+V1\+::Cmd\+Reg1联合体 参考}
+\label{unionPowerBoardV1_1_1CmdReg1}\index{PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}}
+
+
+Cmd\+Reg1是从站对象字典内容，按位表示指令  
+
+
+
+
+{\ttfamily \#include $<$powerboardv1.\+h$>$}
+
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+uint16\+\_\+t \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1_a96accf7ed6e86b73b150e354388fbc39}{all}}
+\item 
+\begin{tabbing}
+xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=xx\=\kill
+struct \{\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1_ada33066d9cded803db2c9a691e432edf}{req\_turnon\_motionpwr}}:1\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1_ad2f13e23449e6ef5e3969d47ac47095a}{req\_turnoff\_motionpwr}}:1\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1_a9f223a95cc6d435ac764663ee8047af8}{req\_reseterr}}:1\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1_ad2b9b94d9c679eb84147444c97e77cdd}{req\_setcfg}}:1\\
+\>uint16\_t \mbox{\hyperlink{unionPowerBoardV1_1_1CmdReg1_a04c3f5dc90dfe12e95e3b55135e104ac}{resvd0}}:12\\
+\}; \\
+
+\end{tabbing}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+Cmd\+Reg1是从站对象字典内容，按位表示指令 
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{unionPowerBoardV1_1_1CmdReg1_aa1d9ec2762346a59fa5961eed62a472d}\label{unionPowerBoardV1_1_1CmdReg1_aa1d9ec2762346a59fa5961eed62a472d}} 
+\doxysubsubsection{\texorpdfstring{"@11}{@11}}
+{\footnotesize\ttfamily struct \{ ... \} }
+
+\mbox{\Hypertarget{unionPowerBoardV1_1_1CmdReg1_a96accf7ed6e86b73b150e354388fbc39}\label{unionPowerBoardV1_1_1CmdReg1_a96accf7ed6e86b73b150e354388fbc39}} 
+\index{PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}!all@{all}}
+\index{all@{all}!PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}}
+\doxysubsubsection{\texorpdfstring{all}{all}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Cmd\+Reg1\+::all}
+
+\mbox{\Hypertarget{unionPowerBoardV1_1_1CmdReg1_a9f223a95cc6d435ac764663ee8047af8}\label{unionPowerBoardV1_1_1CmdReg1_a9f223a95cc6d435ac764663ee8047af8}} 
+\index{PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}!req\_reseterr@{req\_reseterr}}
+\index{req\_reseterr@{req\_reseterr}!PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}}
+\doxysubsubsection{\texorpdfstring{req\_reseterr}{req\_reseterr}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Cmd\+Reg1\+::req\+\_\+reseterr}
+
+请求复位错误 \mbox{\Hypertarget{unionPowerBoardV1_1_1CmdReg1_ad2b9b94d9c679eb84147444c97e77cdd}\label{unionPowerBoardV1_1_1CmdReg1_ad2b9b94d9c679eb84147444c97e77cdd}} 
+\index{PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}!req\_setcfg@{req\_setcfg}}
+\index{req\_setcfg@{req\_setcfg}!PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}}
+\doxysubsubsection{\texorpdfstring{req\_setcfg}{req\_setcfg}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Cmd\+Reg1\+::req\+\_\+setcfg}
+
+请求写入配置 \mbox{\Hypertarget{unionPowerBoardV1_1_1CmdReg1_ad2f13e23449e6ef5e3969d47ac47095a}\label{unionPowerBoardV1_1_1CmdReg1_ad2f13e23449e6ef5e3969d47ac47095a}} 
+\index{PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}!req\_turnoff\_motionpwr@{req\_turnoff\_motionpwr}}
+\index{req\_turnoff\_motionpwr@{req\_turnoff\_motionpwr}!PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}}
+\doxysubsubsection{\texorpdfstring{req\_turnoff\_motionpwr}{req\_turnoff\_motionpwr}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Cmd\+Reg1\+::req\+\_\+turnoff\+\_\+motionpwr}
+
+请求关闭动力电源 \mbox{\Hypertarget{unionPowerBoardV1_1_1CmdReg1_ada33066d9cded803db2c9a691e432edf}\label{unionPowerBoardV1_1_1CmdReg1_ada33066d9cded803db2c9a691e432edf}} 
+\index{PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}!req\_turnon\_motionpwr@{req\_turnon\_motionpwr}}
+\index{req\_turnon\_motionpwr@{req\_turnon\_motionpwr}!PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}}
+\doxysubsubsection{\texorpdfstring{req\_turnon\_motionpwr}{req\_turnon\_motionpwr}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Cmd\+Reg1\+::req\+\_\+turnon\+\_\+motionpwr}
+
+请求开启动力电源 \mbox{\Hypertarget{unionPowerBoardV1_1_1CmdReg1_a04c3f5dc90dfe12e95e3b55135e104ac}\label{unionPowerBoardV1_1_1CmdReg1_a04c3f5dc90dfe12e95e3b55135e104ac}} 
+\index{PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}!resvd0@{resvd0}}
+\index{resvd0@{resvd0}!PowerBoardV1::CmdReg1@{PowerBoardV1::CmdReg1}}
+\doxysubsubsection{\texorpdfstring{resvd0}{resvd0}}
+{\footnotesize\ttfamily uint16\+\_\+t Power\+Board\+V1\+::\+Cmd\+Reg1\+::resvd0}
+
+
+
+该联合体的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{powerboardv1_8h}{powerboardv1.\+h}}\end{DoxyCompactItemize}

@@ -1,0 +1,281 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: b03app.cpp 文件参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#define-members">宏定义</a> &#124;
+<a href="#var-members">变量</a>  </div>
+  <div class="headertitle">
+<div class="title">b03app.cpp 文件参考</div>  </div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &quot;<a class="el" href="../../da/dc9/b03app_8h_source.html">b03app.h</a>&quot;</code><br />
+<code>#include &lt;QThread&gt;</code><br />
+<code>#include &lt;QDebug&gt;</code><br />
+<code>#include &quot;time.h&quot;</code><br />
+<code>#include &lt;QGamepadManager&gt;</code><br />
+<code>#include &lt;QSerialPort&gt;</code><br />
+</div><div class="textblock"><div class="dynheader">
+b03app.cpp 的引用(Include)关系图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d7/d5d/b03app_8cpp__incl.png" border="0" usemap="#b03app_8cpp" alt=""/></div>
+<map name="b03app_8cpp" id="b03app_8cpp">
+<area shape="rect" title=" " alt="" coords="3674,5,3771,32"/>
+<area shape="rect" href="../../da/dc9/b03app_8h.html" title=" " alt="" coords="1544,80,1627,107"/>
+<area shape="rect" title=" " alt="" coords="5,155,69,181"/>
+<area shape="rect" title=" " alt="" coords="3913,237,4007,263"/>
+<area shape="rect" title=" " alt="" coords="3723,80,3800,107"/>
+<area shape="rect" title=" " alt="" coords="3824,80,3899,107"/>
+<area shape="rect" title=" " alt="" coords="3923,80,4075,107"/>
+<area shape="rect" title=" " alt="" coords="93,155,160,181"/>
+<area shape="rect" title=" " alt="" coords="185,155,255,181"/>
+<area shape="rect" title=" " alt="" coords="303,237,374,263"/>
+<area shape="rect" title=" " alt="" coords="459,155,533,181"/>
+<area shape="rect" title=" " alt="" coords="557,155,632,181"/>
+<area shape="rect" title=" " alt="" coords="657,155,719,181"/>
+<area shape="rect" title=" " alt="" coords="743,155,819,181"/>
+<area shape="rect" title=" " alt="" coords="843,155,927,181"/>
+<area shape="rect" title=" " alt="" coords="951,155,1025,181"/>
+<area shape="rect" title=" " alt="" coords="1049,155,1121,181"/>
+<area shape="rect" title=" " alt="" coords="1146,155,1217,181"/>
+<area shape="rect" title=" " alt="" coords="1241,155,1309,181"/>
+<area shape="rect" title=" " alt="" coords="1333,155,1403,181"/>
+<area shape="rect" title=" " alt="" coords="1428,155,1513,181"/>
+<area shape="rect" title=" " alt="" coords="1537,155,1633,181"/>
+<area shape="rect" title=" " alt="" coords="1657,155,1748,181"/>
+<area shape="rect" title=" " alt="" coords="1773,155,1889,181"/>
+<area shape="rect" title=" " alt="" coords="1913,155,2031,181"/>
+<area shape="rect" title=" " alt="" coords="2055,155,2158,181"/>
+<area shape="rect" title=" " alt="" coords="2182,155,2287,181"/>
+<area shape="rect" title=" " alt="" coords="2568,319,2643,345"/>
+<area shape="rect" title=" " alt="" coords="3267,155,3445,181"/>
+<area shape="rect" title=" " alt="" coords="3469,155,3539,181"/>
+<area shape="rect" href="../../de/dd9/ds402joint_8h.html" title=" " alt="" coords="331,155,434,181"/>
+<area shape="rect" href="../../d0/d80/usbcandevs_8h.html" title=" " alt="" coords="2363,155,2474,181"/>
+<area shape="rect" href="../../d9/d6c/ecighmaster_8h.html" title=" " alt="" coords="2499,155,2613,181"/>
+<area shape="rect" href="../../d7/da5/b03__dawl__rosinterface_8h.html" title=" " alt="" coords="2939,155,3120,181"/>
+<area shape="rect" href="../../d2/d9e/powerboardv1_8h.html" title=" " alt="" coords="2691,237,2818,263"/>
+<area shape="rect" href="../../d9/dc3/srosagv_8h.html" title=" " alt="" coords="2842,237,2926,263"/>
+<area shape="rect" title=" " alt="" coords="3563,155,3647,181"/>
+<area shape="rect" href="../../d9/d63/handtools_8h.html" title=" " alt="" coords="3144,155,3243,181"/>
+<area shape="rect" href="../../d0/dcc/controlcan_8h.html" title=" " alt="" coords="1986,237,2089,263"/>
+<area shape="rect" title=" " alt="" coords="2113,237,2236,263"/>
+<area shape="rect" title=" " alt="" coords="2260,237,2335,263"/>
+<area shape="rect" href="../../d2/d4e/ecmaster_8h.html" title=" " alt="" coords="2410,237,2505,263"/>
+<area shape="rect" title=" " alt="" coords="2529,237,2583,263"/>
+<area shape="rect" title=" " alt="" coords="2608,237,2667,263"/>
+<area shape="rect" title=" " alt="" coords="3002,237,3057,263"/>
+<area shape="rect" title=" " alt="" coords="3081,237,3199,263"/>
+<area shape="rect" title=" " alt="" coords="3224,237,3349,263"/>
+<area shape="rect" title=" " alt="" coords="3374,237,3453,263"/>
+<area shape="rect" title=" " alt="" coords="3477,237,3595,263"/>
+<area shape="rect" title=" " alt="" coords="3619,229,3837,271"/>
+</map>
+</div>
+</div><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="define-members"></a>
+宏定义</h2></td></tr>
+<tr class="memitem:afda40faeb5cab78d537d38580c8c07de"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc1/b03app_8cpp.html#afda40faeb5cab78d537d38580c8c07de">ELMOGOLDDRV_VID</a>&#160;&#160;&#160;(0x0000009a)</td></tr>
+<tr class="separator:afda40faeb5cab78d537d38580c8c07de"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad7204c68187a17f3e6be60aeba8187c8"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc1/b03app_8cpp.html#ad7204c68187a17f3e6be60aeba8187c8">ELMOGOLDDRV_PID</a>&#160;&#160;&#160;(0x00030924)</td></tr>
+<tr class="separator:ad7204c68187a17f3e6be60aeba8187c8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a26bb4519152b13f3afdc971e096c0259"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc1/b03app_8cpp.html#a26bb4519152b13f3afdc971e096c0259">YULIM8132_VID</a>&#160;&#160;&#160;(0x00000E53)</td></tr>
+<tr class="separator:a26bb4519152b13f3afdc971e096c0259"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8926b4f7f4b0d9800ef3db2d543fd26"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc1/b03app_8cpp.html#ac8926b4f7f4b0d9800ef3db2d543fd26">YULIM8132_PID</a>&#160;&#160;&#160;(0x00081231)</td></tr>
+<tr class="separator:ac8926b4f7f4b0d9800ef3db2d543fd26"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4aee450402da08c9a3c883b9b23e1c76"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc1/b03app_8cpp.html#a4aee450402da08c9a3c883b9b23e1c76">ETHERARM_VID</a>&#160;&#160;&#160;(0x0000CE7C)</td></tr>
+<tr class="separator:a4aee450402da08c9a3c883b9b23e1c76"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7aacfee6e02d9f87730e2de2bd9449ab"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc1/b03app_8cpp.html#a7aacfee6e02d9f87730e2de2bd9449ab">ETHERARM_PID</a>&#160;&#160;&#160;(0x00000201)</td></tr>
+<tr class="separator:a7aacfee6e02d9f87730e2de2bd9449ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a247a245cc623f8c24eb61c97a4d75fe6"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc1/b03app_8cpp.html#a247a245cc623f8c24eb61c97a4d75fe6">ETHERDaWL_PID</a>&#160;&#160;&#160;(0x00000202)</td></tr>
+<tr class="separator:a247a245cc623f8c24eb61c97a4d75fe6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="var-members"></a>
+变量</h2></td></tr>
+<tr class="memitem:a3ba10bd2260de6876e3fa34b6e19405d"><td class="memItemLeft" align="right" valign="top">uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d7/dc1/b03app_8cpp.html#a3ba10bd2260de6876e3fa34b6e19405d">loopStamp</a> =0</td></tr>
+<tr class="separator:a3ba10bd2260de6876e3fa34b6e19405d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<h2 class="groupheader">宏定义说明</h2>
+<a id="ad7204c68187a17f3e6be60aeba8187c8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad7204c68187a17f3e6be60aeba8187c8">&#9670;&nbsp;</a></span>ELMOGOLDDRV_PID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ELMOGOLDDRV_PID&#160;&#160;&#160;(0x00030924)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="afda40faeb5cab78d537d38580c8c07de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afda40faeb5cab78d537d38580c8c07de">&#9670;&nbsp;</a></span>ELMOGOLDDRV_VID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ELMOGOLDDRV_VID&#160;&#160;&#160;(0x0000009a)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a7aacfee6e02d9f87730e2de2bd9449ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7aacfee6e02d9f87730e2de2bd9449ab">&#9670;&nbsp;</a></span>ETHERARM_PID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ETHERARM_PID&#160;&#160;&#160;(0x00000201)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4aee450402da08c9a3c883b9b23e1c76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4aee450402da08c9a3c883b9b23e1c76">&#9670;&nbsp;</a></span>ETHERARM_VID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ETHERARM_VID&#160;&#160;&#160;(0x0000CE7C)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a247a245cc623f8c24eb61c97a4d75fe6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a247a245cc623f8c24eb61c97a4d75fe6">&#9670;&nbsp;</a></span>ETHERDaWL_PID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define ETHERDaWL_PID&#160;&#160;&#160;(0x00000202)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac8926b4f7f4b0d9800ef3db2d543fd26"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8926b4f7f4b0d9800ef3db2d543fd26">&#9670;&nbsp;</a></span>YULIM8132_PID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define YULIM8132_PID&#160;&#160;&#160;(0x00081231)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a26bb4519152b13f3afdc971e096c0259"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a26bb4519152b13f3afdc971e096c0259">&#9670;&nbsp;</a></span>YULIM8132_VID</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define YULIM8132_VID&#160;&#160;&#160;(0x00000E53)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">变量说明</h2>
+<a id="a3ba10bd2260de6876e3fa34b6e19405d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ba10bd2260de6876e3fa34b6e19405d">&#9670;&nbsp;</a></span>loopStamp</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint32_t loopStamp =0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

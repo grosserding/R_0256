@@ -1,0 +1,4 @@
+<map id="B03App" name="B03App">
+<area shape="rect" id="node1" title="B03App 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口" alt="" coords="7,80,79,107"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,5,80,32"/>
+</map>

@@ -1,0 +1,17 @@
+HandMotionTgt hands
+float32 headRotPitch
+float32 headRotPitchSpd
+int8 headRotPitchMode
+float32 headRotSpd
+float32 headRotYaw
+int8 headRotYawMode
+float32 bodyRotYaw
+float32 bodyRotSpd
+int8 bodyRotYawMode
+float32 liftPosZ
+float32 liftPosZSpd
+int8 liftPosZMode
+float32 agvVelX
+float32 agvRotZ
+float32[6] lHandAngle
+float32[6] rHandAngle

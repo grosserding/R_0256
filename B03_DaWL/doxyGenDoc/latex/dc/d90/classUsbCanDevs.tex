@@ -1,0 +1,242 @@
+\hypertarget{classUsbCanDevs}{}\doxysection{Usb\+Can\+Devs类 参考}
+\label{classUsbCanDevs}\index{UsbCanDevs@{UsbCanDevs}}
+
+
+Usb\+Can\+Devs类实现\+S\+B转\+C\+A\+N设备上所挂载设备的接口，包括颈部电机、腿部加速度计  
+
+
+
+
+{\ttfamily \#include $<$usbcandevs.\+h$>$}
+
+
+
+类 Usb\+Can\+Devs 继承关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=159pt]{d1/d7b/classUsbCanDevs__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Usb\+Can\+Devs 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{df/def/classUsbCanDevs__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevConfig}{Usb\+Can\+Dev\+Config}}
+\begin{DoxyCompactList}\small\item\em Usb\+Can\+Dev\+Config结构体表示该模块的配置信息 \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevOutput}{Usb\+Can\+Dev\+Output}}
+\begin{DoxyCompactList}\small\item\em Usb\+Can\+Dev\+Output结构体表示该模块的输出信息，下标表示颈部关节编号.~\newline
+关节编号详见platform\+Define.\+h \end{DoxyCompactList}\item 
+struct \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevsInput}{Usb\+Can\+Devs\+Input}}
+\begin{DoxyCompactList}\small\item\em Usb\+Can\+Devs\+Input结构体表示该模块的输出信息，下标表示颈部关节编号.~\newline
+关节编号详见platform\+Define.\+h \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUsbCanDevs_a72c46057ce58333b0e7553b714495d51}{Usb\+Can\+Devs}} (Q\+Object $\ast$parent=nullptr)
+\item 
+bool \mbox{\hyperlink{classUsbCanDevs_a01abadb5efd3d80f23d08d722737d43e}{init}} ()
+\begin{DoxyCompactList}\small\item\em init初始化 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUsbCanDevs_a02982c511d9e6abd9dfc35ffd82653c2}{pre\+Loop}} ()
+\begin{DoxyCompactList}\small\item\em loop轮询 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUsbCanDevs_a3698d78b74de9472a08da3262b71a9aa}{aft\+Loop}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevsInput}{Usb\+Can\+Devs\+Input}} \mbox{\hyperlink{classUsbCanDevs_a3c70c58ec15c12ae7b22070c5571b89e}{input}}
+\begin{DoxyCompactList}\small\item\em input输入缓冲区实例 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevOutput}{Usb\+Can\+Dev\+Output}} \mbox{\hyperlink{classUsbCanDevs_acc7d31269fbd615ca6fd7ac43b28fa17}{output}}
+\begin{DoxyCompactList}\small\item\em output输出缓冲区实例 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classUsbCanDevs_afbcee02645c08417327b266958a187dc}{decode\+Acc\+Data}} (uint8\+\_\+t ind, uint8\+\_\+t $\ast$pdata)
+\begin{DoxyCompactList}\small\item\em loop\+Neck\+Mot轮询颈部关节 / void loop\+Neck\+Mot(); /$\ast$! \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUsbCanDevs_a20d5d247e87806423b0ba098faab2b17}{decode\+Mot\+Data}} (uint8\+\_\+t ind, uint8\+\_\+t $\ast$pdata)
+\begin{DoxyCompactList}\small\item\em decode\+Mot\+Data解析颈部关节数据 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classUsbCanDevs_adf5df6fdcf2e8384540d5b4ed82d1400}{transmit\+Mot\+Data}} ()
+\begin{DoxyCompactList}\small\item\em transmit\+Mot\+Data发送颈部关节数据 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{controlcan_8h_ac5c59135cf3e0242acc1af79251a28c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}} \mbox{\hyperlink{classUsbCanDevs_a9093dddc9faade5d3400c536c6d6bbc1}{m\+\_\+rx\+Line}} \mbox{[}2\mbox{]}\mbox{[}\mbox{\hyperlink{usbcandevs_8h_a8acf42f7f75a62a04d1432c6a336c3da}{M\+A\+X\+\_\+\+C\+A\+N\+R\+X\+B\+U\+F\+\_\+\+S\+I\+ZE}}\mbox{]}
+\begin{DoxyCompactList}\small\item\em m\+\_\+rx\+Line C\+A\+N总线接收缓冲区，下标表示不同的序号 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{controlcan_8h_a43dd1cce2d5c2d7b40dff13756f475c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}} \mbox{\hyperlink{classUsbCanDevs_ac02431dd3c51cd0fd9bb16bb8d7aa193}{m\+\_\+leg\+Acc\+Can\+Sta}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+leg\+Acc\+Can\+Sta腿部加速度计所在\+C\+A\+N总线的状态 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{controlcan_8h_a43dd1cce2d5c2d7b40dff13756f475c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}} \mbox{\hyperlink{classUsbCanDevs_a196a76c4b0a7112108f4e018d397b436}{m\+\_\+neck\+Mot\+Can\+Sta}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+neck\+Mot\+Can\+Sta颈部电机所在\+C\+A\+N总线的状态 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevConfig}{Usb\+Can\+Dev\+Config}} \mbox{\hyperlink{classUsbCanDevs_a638932f254309a2a67391a4902774e03}{m\+\_\+cfg}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+cfg配置参数实例 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+Usb\+Can\+Devs类实现\+S\+B转\+C\+A\+N设备上所挂载设备的接口，包括颈部电机、腿部加速度计 
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classUsbCanDevs_a72c46057ce58333b0e7553b714495d51}\label{classUsbCanDevs_a72c46057ce58333b0e7553b714495d51}} 
+\index{UsbCanDevs@{UsbCanDevs}!UsbCanDevs@{UsbCanDevs}}
+\index{UsbCanDevs@{UsbCanDevs}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{UsbCanDevs()}{UsbCanDevs()}}
+{\footnotesize\ttfamily Usb\+Can\+Devs\+::\+Usb\+Can\+Devs (\begin{DoxyParamCaption}\item[{Q\+Object $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classUsbCanDevs_a3698d78b74de9472a08da3262b71a9aa}\label{classUsbCanDevs_a3698d78b74de9472a08da3262b71a9aa}} 
+\index{UsbCanDevs@{UsbCanDevs}!aftLoop@{aftLoop}}
+\index{aftLoop@{aftLoop}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{aftLoop()}{aftLoop()}}
+{\footnotesize\ttfamily void Usb\+Can\+Devs\+::aft\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classUsbCanDevs_afbcee02645c08417327b266958a187dc}\label{classUsbCanDevs_afbcee02645c08417327b266958a187dc}} 
+\index{UsbCanDevs@{UsbCanDevs}!decodeAccData@{decodeAccData}}
+\index{decodeAccData@{decodeAccData}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{decodeAccData()}{decodeAccData()}}
+{\footnotesize\ttfamily void Usb\+Can\+Devs\+::decode\+Acc\+Data (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{ind,  }\item[{uint8\+\_\+t $\ast$}]{pdata }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+loop\+Neck\+Mot轮询颈部关节 / void loop\+Neck\+Mot(); /$\ast$! 
+
+\begin{DoxyVerb}     \brief loopLegAcc轮询腿部加速度计
+    &zwj;/
+\end{DoxyVerb}
+ void loop\+Leg\+Acc(); /$\ast$!
+
+decode\+Acc\+Data解析加速度计数据 
+\begin{DoxyParams}{参数}
+{\em ind加速度计序号} & \\
+\hline
+{\em pdata指向\+C\+A\+N总线报文数据域，最大长度8} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classUsbCanDevs_a20d5d247e87806423b0ba098faab2b17}\label{classUsbCanDevs_a20d5d247e87806423b0ba098faab2b17}} 
+\index{UsbCanDevs@{UsbCanDevs}!decodeMotData@{decodeMotData}}
+\index{decodeMotData@{decodeMotData}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{decodeMotData()}{decodeMotData()}}
+{\footnotesize\ttfamily void Usb\+Can\+Devs\+::decode\+Mot\+Data (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{ind,  }\item[{uint8\+\_\+t $\ast$}]{pdata }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+decode\+Mot\+Data解析颈部关节数据 
+
+
+\begin{DoxyParams}{参数}
+{\em ind关节编号} & \\
+\hline
+{\em pdata指向\+C\+A\+N总线报文数据域，最大长度8} & \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classUsbCanDevs_a01abadb5efd3d80f23d08d722737d43e}\label{classUsbCanDevs_a01abadb5efd3d80f23d08d722737d43e}} 
+\index{UsbCanDevs@{UsbCanDevs}!init@{init}}
+\index{init@{init}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily bool Usb\+Can\+Devs\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+init初始化 
+
+\begin{DoxyReturn}{返回}
+true -\/ 成功 ，false -\/ 失败 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classUsbCanDevs_a02982c511d9e6abd9dfc35ffd82653c2}\label{classUsbCanDevs_a02982c511d9e6abd9dfc35ffd82653c2}} 
+\index{UsbCanDevs@{UsbCanDevs}!preLoop@{preLoop}}
+\index{preLoop@{preLoop}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{preLoop()}{preLoop()}}
+{\footnotesize\ttfamily void Usb\+Can\+Devs\+::pre\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+loop轮询 
+
+\mbox{\Hypertarget{classUsbCanDevs_adf5df6fdcf2e8384540d5b4ed82d1400}\label{classUsbCanDevs_adf5df6fdcf2e8384540d5b4ed82d1400}} 
+\index{UsbCanDevs@{UsbCanDevs}!transmitMotData@{transmitMotData}}
+\index{transmitMotData@{transmitMotData}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{transmitMotData()}{transmitMotData()}}
+{\footnotesize\ttfamily void Usb\+Can\+Devs\+::transmit\+Mot\+Data (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+transmit\+Mot\+Data发送颈部关节数据 
+
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classUsbCanDevs_a3c70c58ec15c12ae7b22070c5571b89e}\label{classUsbCanDevs_a3c70c58ec15c12ae7b22070c5571b89e}} 
+\index{UsbCanDevs@{UsbCanDevs}!input@{input}}
+\index{input@{input}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{input}{input}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevsInput}{Usb\+Can\+Devs\+Input}} Usb\+Can\+Devs\+::input}
+
+
+
+input输入缓冲区实例 
+
+\mbox{\Hypertarget{classUsbCanDevs_a638932f254309a2a67391a4902774e03}\label{classUsbCanDevs_a638932f254309a2a67391a4902774e03}} 
+\index{UsbCanDevs@{UsbCanDevs}!m\_cfg@{m\_cfg}}
+\index{m\_cfg@{m\_cfg}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{m\_cfg}{m\_cfg}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevConfig}{Usb\+Can\+Dev\+Config}} Usb\+Can\+Devs\+::m\+\_\+cfg\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+cfg配置参数实例 
+
+\mbox{\Hypertarget{classUsbCanDevs_ac02431dd3c51cd0fd9bb16bb8d7aa193}\label{classUsbCanDevs_ac02431dd3c51cd0fd9bb16bb8d7aa193}} 
+\index{UsbCanDevs@{UsbCanDevs}!m\_legAccCanSta@{m\_legAccCanSta}}
+\index{m\_legAccCanSta@{m\_legAccCanSta}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{m\_legAccCanSta}{m\_legAccCanSta}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_a43dd1cce2d5c2d7b40dff13756f475c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}} Usb\+Can\+Devs\+::m\+\_\+leg\+Acc\+Can\+Sta\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+leg\+Acc\+Can\+Sta腿部加速度计所在\+C\+A\+N总线的状态 
+
+\mbox{\Hypertarget{classUsbCanDevs_a196a76c4b0a7112108f4e018d397b436}\label{classUsbCanDevs_a196a76c4b0a7112108f4e018d397b436}} 
+\index{UsbCanDevs@{UsbCanDevs}!m\_neckMotCanSta@{m\_neckMotCanSta}}
+\index{m\_neckMotCanSta@{m\_neckMotCanSta}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{m\_neckMotCanSta}{m\_neckMotCanSta}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_a43dd1cce2d5c2d7b40dff13756f475c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+S\+T\+A\+T\+US}} Usb\+Can\+Devs\+::m\+\_\+neck\+Mot\+Can\+Sta\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+neck\+Mot\+Can\+Sta颈部电机所在\+C\+A\+N总线的状态 
+
+\mbox{\Hypertarget{classUsbCanDevs_a9093dddc9faade5d3400c536c6d6bbc1}\label{classUsbCanDevs_a9093dddc9faade5d3400c536c6d6bbc1}} 
+\index{UsbCanDevs@{UsbCanDevs}!m\_rxLine@{m\_rxLine}}
+\index{m\_rxLine@{m\_rxLine}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{m\_rxLine}{m\_rxLine}}
+{\footnotesize\ttfamily \mbox{\hyperlink{controlcan_8h_ac5c59135cf3e0242acc1af79251a28c7}{V\+C\+I\+\_\+\+C\+A\+N\+\_\+\+O\+BJ}} Usb\+Can\+Devs\+::m\+\_\+rx\+Line\mbox{[}2\mbox{]}\mbox{[}\mbox{\hyperlink{usbcandevs_8h_a8acf42f7f75a62a04d1432c6a336c3da}{M\+A\+X\+\_\+\+C\+A\+N\+R\+X\+B\+U\+F\+\_\+\+S\+I\+ZE}}\mbox{]}\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+rx\+Line C\+A\+N总线接收缓冲区，下标表示不同的序号 
+
+\mbox{\Hypertarget{classUsbCanDevs_acc7d31269fbd615ca6fd7ac43b28fa17}\label{classUsbCanDevs_acc7d31269fbd615ca6fd7ac43b28fa17}} 
+\index{UsbCanDevs@{UsbCanDevs}!output@{output}}
+\index{output@{output}!UsbCanDevs@{UsbCanDevs}}
+\doxysubsubsection{\texorpdfstring{output}{output}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structUsbCanDevs_1_1UsbCanDevOutput}{Usb\+Can\+Dev\+Output}} Usb\+Can\+Devs\+::output}
+
+
+
+output输出缓冲区实例 
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{usbcandevs_8h}{usbcandevs.\+h}}\item 
+devices/\mbox{\hyperlink{usbcandevs_8cpp}{usbcandevs.\+cpp}}\end{DoxyCompactItemize}

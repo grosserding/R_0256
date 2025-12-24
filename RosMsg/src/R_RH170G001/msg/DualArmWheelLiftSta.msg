@@ -1,0 +1,10 @@
+bool devReady
+HandMotionState hands
+float32 headRotPitch
+float32 headRotYaw
+float32 bodyRotYaw
+float32 liftPosZ
+float32 agvVelX
+float32 agvRotZ
+float32[6] lHandAngle
+float32[6] rHandAngle

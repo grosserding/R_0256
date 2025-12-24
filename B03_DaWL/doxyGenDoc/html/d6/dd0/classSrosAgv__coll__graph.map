@@ -1,0 +1,7 @@
+<map id="SrosAgv" name="SrosAgv">
+<area shape="rect" id="node1" title="The SrosAgv class" alt="" coords="261,95,336,121"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,5,80,32"/>
+<area shape="rect" id="node3" href="$d0/d35/structSrosAgvMdbOd__4xStruct.html" title="The SrosAgvMdbOd_4xStruct struct 按手册实现保持寄存器（只写）对象字典" alt="" coords="105,5,287,32"/>
+<area shape="rect" id="node4" href="$d7/d3a/structSrosAgvMdbOd__3xStruct.html" title="The SrosAgvMdbOd_3xStruct struct 按手册实现输入寄存器（只读）对象字典" alt="" coords="311,5,494,32"/>
+<area shape="rect" id="node5" href="$d1/df6/structSrosAgvMdbOd__0xStruct.html" title="The SrosAgvMdbOd_0xStruct struct 按手册实现线圈状态（只写）对象字典" alt="" coords="518,5,701,32"/>
+</map>

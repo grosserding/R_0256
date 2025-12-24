@@ -1,0 +1,250 @@
+\hypertarget{classSrosAgv}{}\doxysection{Sros\+Agv类 参考}
+\label{classSrosAgv}\index{SrosAgv@{SrosAgv}}
+
+
+The \mbox{\hyperlink{classSrosAgv}{Sros\+Agv}} class  
+
+
+
+
+{\ttfamily \#include $<$srosagv.\+h$>$}
+
+
+
+类 Sros\+Agv 继承关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=136pt]{d9/dc7/classSrosAgv__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Sros\+Agv 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{d6/dd0/classSrosAgv__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{Public 槽}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classSrosAgv_a024de0a5221f85adc466f05d85474ea3}{on\+\_\+req\+Init}} ()
+\item 
+void \mbox{\hyperlink{classSrosAgv_afc623f349e0ff08bfbd22785d0d9b5cc}{on\+\_\+mdb\+Request\+Finished}} ()
+\item 
+void \mbox{\hyperlink{classSrosAgv_a658085ea322fbaf4b430092ce0d4ede9}{on\+\_\+mdb\+Request\+Err}} (Q\+Modbus\+Device\+::\+Error err)
+\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSrosAgv_a0df362aeeebdc8912cd0524e3fe87339}{Sros\+Agv}} (Q\+Object $\ast$parent=nullptr)
+\item 
+bool \mbox{\hyperlink{classSrosAgv_aa0daf4faf50f1880b4a8f0d5d89b3af4}{is\+Ready}} ()
+\begin{DoxyCompactList}\small\item\em is\+Ready \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSrosAgv_a4c0f27b93b42b7e2b52173e9e0e87ab6}{set\+Move\+Vel}} (float a\+\_\+vel\+\_\+x, float a\+\_\+rot\+\_\+z)
+\begin{DoxyCompactList}\small\item\em set\+Move\+Vel shezhi dipan yidong sudu \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classSrosAgv_a6abcbaa6bd707a5b4450fcb2274ee18c}{get\+Move\+Velx}} ()
+\begin{DoxyCompactList}\small\item\em get\+Move\+Velx \end{DoxyCompactList}\item 
+float \mbox{\hyperlink{classSrosAgv_a75dfdc6a47449e88f1ce89b8331aa588}{get\+Rot\+Velz}} ()
+\begin{DoxyCompactList}\small\item\em get\+Rot\+Velz \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSrosAgv_a6dc497c65c3f1fd290086cd0dca8e4dc}{init}} ()
+\item 
+void \mbox{\hyperlink{classSrosAgv_ac06847c80cc74ccacfa133850d1e4e9d}{loop}} ()
+\item 
+void \mbox{\hyperlink{classSrosAgv_a78dc5560ba8beb1b57de4054edd59feb}{timer\+Event}} (Q\+Timer\+Event $\ast$event)
+\end{DoxyCompactItemize}
+\doxysubsection*{Private 属性}
+\begin{DoxyCompactItemize}
+\item 
+Q\+Modbus\+Tcp\+Client \mbox{\hyperlink{classSrosAgv_a7f614332070a3068423fe1ef14231081}{m\+\_\+mdb\+Client}}
+\item 
+Q\+Modbus\+Reply $\ast$ \mbox{\hyperlink{classSrosAgv_a1d89fec3fe4cb7ec0764bbeb80f9392d}{m\+\_\+last\+Reply}}
+\item 
+\mbox{\hyperlink{structSrosAgvMdbOd__0xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+0x\+Struct}} \mbox{\hyperlink{classSrosAgv_a82f82431c8148ba1efdd97a3352ad543}{m\+\_\+od\+\_\+0x}}
+\item 
+\mbox{\hyperlink{structSrosAgvMdbOd__3xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+3x\+Struct}} \mbox{\hyperlink{classSrosAgv_a3963f6f0577b2d31090f33026bd534e6}{m\+\_\+od\+\_\+3x}}
+\item 
+\mbox{\hyperlink{structSrosAgvMdbOd__4xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+4x\+Struct}} \mbox{\hyperlink{classSrosAgv_a590b304e92ef502768dda533f68ec789}{m\+\_\+od\+\_\+4x}}
+\item 
+float \mbox{\hyperlink{classSrosAgv_a89357fac2839defbcb3589ed6af6d056}{m\+\_\+last\+Ref\+Velx}}
+\item 
+float \mbox{\hyperlink{classSrosAgv_a91e9c70781a94cf09e23b161eefb419f}{m\+\_\+last\+Ref\+Omgz}}
+\item 
+bool \mbox{\hyperlink{classSrosAgv_a8d0bd29197d6c11960c80ecb176da06e}{last\+Cmd\+Is\+Set\+Manual}} =false
+\item 
+bool \mbox{\hyperlink{classSrosAgv_a9d549b6304dd50aadb06936412e2c838}{ref\+Vel\+Rfreshed}} =false
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+The \mbox{\hyperlink{classSrosAgv}{Sros\+Agv}} class 
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classSrosAgv_a0df362aeeebdc8912cd0524e3fe87339}\label{classSrosAgv_a0df362aeeebdc8912cd0524e3fe87339}} 
+\index{SrosAgv@{SrosAgv}!SrosAgv@{SrosAgv}}
+\index{SrosAgv@{SrosAgv}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{SrosAgv()}{SrosAgv()}}
+{\footnotesize\ttfamily Sros\+Agv\+::\+Sros\+Agv (\begin{DoxyParamCaption}\item[{Q\+Object $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classSrosAgv_a6abcbaa6bd707a5b4450fcb2274ee18c}\label{classSrosAgv_a6abcbaa6bd707a5b4450fcb2274ee18c}} 
+\index{SrosAgv@{SrosAgv}!getMoveVelx@{getMoveVelx}}
+\index{getMoveVelx@{getMoveVelx}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{getMoveVelx()}{getMoveVelx()}}
+{\footnotesize\ttfamily float Sros\+Agv\+::get\+Move\+Velx (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+get\+Move\+Velx 
+
+\begin{DoxyReturn}{返回}
+
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSrosAgv_a75dfdc6a47449e88f1ce89b8331aa588}\label{classSrosAgv_a75dfdc6a47449e88f1ce89b8331aa588}} 
+\index{SrosAgv@{SrosAgv}!getRotVelz@{getRotVelz}}
+\index{getRotVelz@{getRotVelz}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{getRotVelz()}{getRotVelz()}}
+{\footnotesize\ttfamily float Sros\+Agv\+::get\+Rot\+Velz (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+get\+Rot\+Velz 
+
+\begin{DoxyReturn}{返回}
+
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSrosAgv_a6dc497c65c3f1fd290086cd0dca8e4dc}\label{classSrosAgv_a6dc497c65c3f1fd290086cd0dca8e4dc}} 
+\index{SrosAgv@{SrosAgv}!init@{init}}
+\index{init@{init}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily void Sros\+Agv\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+\mbox{\Hypertarget{classSrosAgv_aa0daf4faf50f1880b4a8f0d5d89b3af4}\label{classSrosAgv_aa0daf4faf50f1880b4a8f0d5d89b3af4}} 
+\index{SrosAgv@{SrosAgv}!isReady@{isReady}}
+\index{isReady@{isReady}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{isReady()}{isReady()}}
+{\footnotesize\ttfamily bool Sros\+Agv\+::is\+Ready (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+is\+Ready 
+
+\begin{DoxyReturn}{返回}
+
+\end{DoxyReturn}
+\mbox{\Hypertarget{classSrosAgv_ac06847c80cc74ccacfa133850d1e4e9d}\label{classSrosAgv_ac06847c80cc74ccacfa133850d1e4e9d}} 
+\index{SrosAgv@{SrosAgv}!loop@{loop}}
+\index{loop@{loop}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{loop()}{loop()}}
+{\footnotesize\ttfamily void Sros\+Agv\+::loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+T\+O\+DO \+: require manual operation\mbox{\Hypertarget{classSrosAgv_a658085ea322fbaf4b430092ce0d4ede9}\label{classSrosAgv_a658085ea322fbaf4b430092ce0d4ede9}} 
+\index{SrosAgv@{SrosAgv}!on\_mdbRequestErr@{on\_mdbRequestErr}}
+\index{on\_mdbRequestErr@{on\_mdbRequestErr}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{on\_mdbRequestErr}{on\_mdbRequestErr}}
+{\footnotesize\ttfamily void Sros\+Agv\+::on\+\_\+mdb\+Request\+Err (\begin{DoxyParamCaption}\item[{Q\+Modbus\+Device\+::\+Error}]{err }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+\mbox{\Hypertarget{classSrosAgv_afc623f349e0ff08bfbd22785d0d9b5cc}\label{classSrosAgv_afc623f349e0ff08bfbd22785d0d9b5cc}} 
+\index{SrosAgv@{SrosAgv}!on\_mdbRequestFinished@{on\_mdbRequestFinished}}
+\index{on\_mdbRequestFinished@{on\_mdbRequestFinished}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{on\_mdbRequestFinished}{on\_mdbRequestFinished}}
+{\footnotesize\ttfamily void Sros\+Agv\+::on\+\_\+mdb\+Request\+Finished (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+\mbox{\Hypertarget{classSrosAgv_a024de0a5221f85adc466f05d85474ea3}\label{classSrosAgv_a024de0a5221f85adc466f05d85474ea3}} 
+\index{SrosAgv@{SrosAgv}!on\_reqInit@{on\_reqInit}}
+\index{on\_reqInit@{on\_reqInit}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{on\_reqInit}{on\_reqInit}}
+{\footnotesize\ttfamily void Sros\+Agv\+::on\+\_\+req\+Init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [slot]}}
+
+\mbox{\Hypertarget{classSrosAgv_a4c0f27b93b42b7e2b52173e9e0e87ab6}\label{classSrosAgv_a4c0f27b93b42b7e2b52173e9e0e87ab6}} 
+\index{SrosAgv@{SrosAgv}!setMoveVel@{setMoveVel}}
+\index{setMoveVel@{setMoveVel}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{setMoveVel()}{setMoveVel()}}
+{\footnotesize\ttfamily void Sros\+Agv\+::set\+Move\+Vel (\begin{DoxyParamCaption}\item[{float}]{a\+\_\+vel\+\_\+x,  }\item[{float}]{a\+\_\+rot\+\_\+z }\end{DoxyParamCaption})}
+
+
+
+set\+Move\+Vel shezhi dipan yidong sudu 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+vel\+\_\+x} & x zhou sudu ,mm/s \\
+\hline
+{\em a\+\_\+rot\+\_\+z} & z zhou jiaosudu , rad/s \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classSrosAgv_a78dc5560ba8beb1b57de4054edd59feb}\label{classSrosAgv_a78dc5560ba8beb1b57de4054edd59feb}} 
+\index{SrosAgv@{SrosAgv}!timerEvent@{timerEvent}}
+\index{timerEvent@{timerEvent}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{timerEvent()}{timerEvent()}}
+{\footnotesize\ttfamily void Sros\+Agv\+::timer\+Event (\begin{DoxyParamCaption}\item[{Q\+Timer\+Event $\ast$}]{event }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classSrosAgv_a8d0bd29197d6c11960c80ecb176da06e}\label{classSrosAgv_a8d0bd29197d6c11960c80ecb176da06e}} 
+\index{SrosAgv@{SrosAgv}!lastCmdIsSetManual@{lastCmdIsSetManual}}
+\index{lastCmdIsSetManual@{lastCmdIsSetManual}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{lastCmdIsSetManual}{lastCmdIsSetManual}}
+{\footnotesize\ttfamily bool Sros\+Agv\+::last\+Cmd\+Is\+Set\+Manual =false\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classSrosAgv_a91e9c70781a94cf09e23b161eefb419f}\label{classSrosAgv_a91e9c70781a94cf09e23b161eefb419f}} 
+\index{SrosAgv@{SrosAgv}!m\_lastRefOmgz@{m\_lastRefOmgz}}
+\index{m\_lastRefOmgz@{m\_lastRefOmgz}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{m\_lastRefOmgz}{m\_lastRefOmgz}}
+{\footnotesize\ttfamily float Sros\+Agv\+::m\+\_\+last\+Ref\+Omgz\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classSrosAgv_a89357fac2839defbcb3589ed6af6d056}\label{classSrosAgv_a89357fac2839defbcb3589ed6af6d056}} 
+\index{SrosAgv@{SrosAgv}!m\_lastRefVelx@{m\_lastRefVelx}}
+\index{m\_lastRefVelx@{m\_lastRefVelx}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{m\_lastRefVelx}{m\_lastRefVelx}}
+{\footnotesize\ttfamily float Sros\+Agv\+::m\+\_\+last\+Ref\+Velx\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classSrosAgv_a1d89fec3fe4cb7ec0764bbeb80f9392d}\label{classSrosAgv_a1d89fec3fe4cb7ec0764bbeb80f9392d}} 
+\index{SrosAgv@{SrosAgv}!m\_lastReply@{m\_lastReply}}
+\index{m\_lastReply@{m\_lastReply}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{m\_lastReply}{m\_lastReply}}
+{\footnotesize\ttfamily Q\+Modbus\+Reply$\ast$ Sros\+Agv\+::m\+\_\+last\+Reply\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classSrosAgv_a7f614332070a3068423fe1ef14231081}\label{classSrosAgv_a7f614332070a3068423fe1ef14231081}} 
+\index{SrosAgv@{SrosAgv}!m\_mdbClient@{m\_mdbClient}}
+\index{m\_mdbClient@{m\_mdbClient}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{m\_mdbClient}{m\_mdbClient}}
+{\footnotesize\ttfamily Q\+Modbus\+Tcp\+Client Sros\+Agv\+::m\+\_\+mdb\+Client\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classSrosAgv_a82f82431c8148ba1efdd97a3352ad543}\label{classSrosAgv_a82f82431c8148ba1efdd97a3352ad543}} 
+\index{SrosAgv@{SrosAgv}!m\_od\_0x@{m\_od\_0x}}
+\index{m\_od\_0x@{m\_od\_0x}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{m\_od\_0x}{m\_od\_0x}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structSrosAgvMdbOd__0xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+0x\+Struct}} Sros\+Agv\+::m\+\_\+od\+\_\+0x\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classSrosAgv_a3963f6f0577b2d31090f33026bd534e6}\label{classSrosAgv_a3963f6f0577b2d31090f33026bd534e6}} 
+\index{SrosAgv@{SrosAgv}!m\_od\_3x@{m\_od\_3x}}
+\index{m\_od\_3x@{m\_od\_3x}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{m\_od\_3x}{m\_od\_3x}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structSrosAgvMdbOd__3xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+3x\+Struct}} Sros\+Agv\+::m\+\_\+od\+\_\+3x\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classSrosAgv_a590b304e92ef502768dda533f68ec789}\label{classSrosAgv_a590b304e92ef502768dda533f68ec789}} 
+\index{SrosAgv@{SrosAgv}!m\_od\_4x@{m\_od\_4x}}
+\index{m\_od\_4x@{m\_od\_4x}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{m\_od\_4x}{m\_od\_4x}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structSrosAgvMdbOd__4xStruct}{Sros\+Agv\+Mdb\+Od\+\_\+4x\+Struct}} Sros\+Agv\+::m\+\_\+od\+\_\+4x\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classSrosAgv_a9d549b6304dd50aadb06936412e2c838}\label{classSrosAgv_a9d549b6304dd50aadb06936412e2c838}} 
+\index{SrosAgv@{SrosAgv}!refVelRfreshed@{refVelRfreshed}}
+\index{refVelRfreshed@{refVelRfreshed}!SrosAgv@{SrosAgv}}
+\doxysubsubsection{\texorpdfstring{refVelRfreshed}{refVelRfreshed}}
+{\footnotesize\ttfamily bool Sros\+Agv\+::ref\+Vel\+Rfreshed =false\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{srosagv_8h}{srosagv.\+h}}\item 
+devices/\mbox{\hyperlink{srosagv_8cpp}{srosagv.\+cpp}}\end{DoxyCompactItemize}

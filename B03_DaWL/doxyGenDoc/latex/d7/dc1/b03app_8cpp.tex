@@ -1,0 +1,92 @@
+\hypertarget{b03app_8cpp}{}\doxysection{b03app.\+cpp 文件参考}
+\label{b03app_8cpp}\index{b03app.cpp@{b03app.cpp}}
+{\ttfamily \#include \char`\"{}b03app.\+h\char`\"{}}\newline
+{\ttfamily \#include $<$Q\+Thread$>$}\newline
+{\ttfamily \#include $<$Q\+Debug$>$}\newline
+{\ttfamily \#include \char`\"{}time.\+h\char`\"{}}\newline
+{\ttfamily \#include $<$Q\+Gamepad\+Manager$>$}\newline
+{\ttfamily \#include $<$Q\+Serial\+Port$>$}\newline
+b03app.\+cpp 的引用(Include)关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{d7/d5d/b03app_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsection*{宏定义}
+\begin{DoxyCompactItemize}
+\item 
+\#define \mbox{\hyperlink{b03app_8cpp_afda40faeb5cab78d537d38580c8c07de}{E\+L\+M\+O\+G\+O\+L\+D\+D\+R\+V\+\_\+\+V\+ID}}~(0x0000009a)
+\item 
+\#define \mbox{\hyperlink{b03app_8cpp_ad7204c68187a17f3e6be60aeba8187c8}{E\+L\+M\+O\+G\+O\+L\+D\+D\+R\+V\+\_\+\+P\+ID}}~(0x00030924)
+\item 
+\#define \mbox{\hyperlink{b03app_8cpp_a26bb4519152b13f3afdc971e096c0259}{Y\+U\+L\+I\+M8132\+\_\+\+V\+ID}}~(0x00000\+E53)
+\item 
+\#define \mbox{\hyperlink{b03app_8cpp_ac8926b4f7f4b0d9800ef3db2d543fd26}{Y\+U\+L\+I\+M8132\+\_\+\+P\+ID}}~(0x00081231)
+\item 
+\#define \mbox{\hyperlink{b03app_8cpp_a4aee450402da08c9a3c883b9b23e1c76}{E\+T\+H\+E\+R\+A\+R\+M\+\_\+\+V\+ID}}~(0x0000\+C\+E7C)
+\item 
+\#define \mbox{\hyperlink{b03app_8cpp_a7aacfee6e02d9f87730e2de2bd9449ab}{E\+T\+H\+E\+R\+A\+R\+M\+\_\+\+P\+ID}}~(0x00000201)
+\item 
+\#define \mbox{\hyperlink{b03app_8cpp_a247a245cc623f8c24eb61c97a4d75fe6}{E\+T\+H\+E\+R\+Da\+W\+L\+\_\+\+P\+ID}}~(0x00000202)
+\end{DoxyCompactItemize}
+\doxysubsection*{变量}
+\begin{DoxyCompactItemize}
+\item 
+uint32\+\_\+t \mbox{\hyperlink{b03app_8cpp_a3ba10bd2260de6876e3fa34b6e19405d}{loop\+Stamp}} =0
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{宏定义说明}
+\mbox{\Hypertarget{b03app_8cpp_ad7204c68187a17f3e6be60aeba8187c8}\label{b03app_8cpp_ad7204c68187a17f3e6be60aeba8187c8}} 
+\index{b03app.cpp@{b03app.cpp}!ELMOGOLDDRV\_PID@{ELMOGOLDDRV\_PID}}
+\index{ELMOGOLDDRV\_PID@{ELMOGOLDDRV\_PID}!b03app.cpp@{b03app.cpp}}
+\doxysubsubsection{\texorpdfstring{ELMOGOLDDRV\_PID}{ELMOGOLDDRV\_PID}}
+{\footnotesize\ttfamily \#define E\+L\+M\+O\+G\+O\+L\+D\+D\+R\+V\+\_\+\+P\+ID~(0x00030924)}
+
+\mbox{\Hypertarget{b03app_8cpp_afda40faeb5cab78d537d38580c8c07de}\label{b03app_8cpp_afda40faeb5cab78d537d38580c8c07de}} 
+\index{b03app.cpp@{b03app.cpp}!ELMOGOLDDRV\_VID@{ELMOGOLDDRV\_VID}}
+\index{ELMOGOLDDRV\_VID@{ELMOGOLDDRV\_VID}!b03app.cpp@{b03app.cpp}}
+\doxysubsubsection{\texorpdfstring{ELMOGOLDDRV\_VID}{ELMOGOLDDRV\_VID}}
+{\footnotesize\ttfamily \#define E\+L\+M\+O\+G\+O\+L\+D\+D\+R\+V\+\_\+\+V\+ID~(0x0000009a)}
+
+\mbox{\Hypertarget{b03app_8cpp_a7aacfee6e02d9f87730e2de2bd9449ab}\label{b03app_8cpp_a7aacfee6e02d9f87730e2de2bd9449ab}} 
+\index{b03app.cpp@{b03app.cpp}!ETHERARM\_PID@{ETHERARM\_PID}}
+\index{ETHERARM\_PID@{ETHERARM\_PID}!b03app.cpp@{b03app.cpp}}
+\doxysubsubsection{\texorpdfstring{ETHERARM\_PID}{ETHERARM\_PID}}
+{\footnotesize\ttfamily \#define E\+T\+H\+E\+R\+A\+R\+M\+\_\+\+P\+ID~(0x00000201)}
+
+\mbox{\Hypertarget{b03app_8cpp_a4aee450402da08c9a3c883b9b23e1c76}\label{b03app_8cpp_a4aee450402da08c9a3c883b9b23e1c76}} 
+\index{b03app.cpp@{b03app.cpp}!ETHERARM\_VID@{ETHERARM\_VID}}
+\index{ETHERARM\_VID@{ETHERARM\_VID}!b03app.cpp@{b03app.cpp}}
+\doxysubsubsection{\texorpdfstring{ETHERARM\_VID}{ETHERARM\_VID}}
+{\footnotesize\ttfamily \#define E\+T\+H\+E\+R\+A\+R\+M\+\_\+\+V\+ID~(0x0000\+C\+E7C)}
+
+\mbox{\Hypertarget{b03app_8cpp_a247a245cc623f8c24eb61c97a4d75fe6}\label{b03app_8cpp_a247a245cc623f8c24eb61c97a4d75fe6}} 
+\index{b03app.cpp@{b03app.cpp}!ETHERDaWL\_PID@{ETHERDaWL\_PID}}
+\index{ETHERDaWL\_PID@{ETHERDaWL\_PID}!b03app.cpp@{b03app.cpp}}
+\doxysubsubsection{\texorpdfstring{ETHERDaWL\_PID}{ETHERDaWL\_PID}}
+{\footnotesize\ttfamily \#define E\+T\+H\+E\+R\+Da\+W\+L\+\_\+\+P\+ID~(0x00000202)}
+
+\mbox{\Hypertarget{b03app_8cpp_ac8926b4f7f4b0d9800ef3db2d543fd26}\label{b03app_8cpp_ac8926b4f7f4b0d9800ef3db2d543fd26}} 
+\index{b03app.cpp@{b03app.cpp}!YULIM8132\_PID@{YULIM8132\_PID}}
+\index{YULIM8132\_PID@{YULIM8132\_PID}!b03app.cpp@{b03app.cpp}}
+\doxysubsubsection{\texorpdfstring{YULIM8132\_PID}{YULIM8132\_PID}}
+{\footnotesize\ttfamily \#define Y\+U\+L\+I\+M8132\+\_\+\+P\+ID~(0x00081231)}
+
+\mbox{\Hypertarget{b03app_8cpp_a26bb4519152b13f3afdc971e096c0259}\label{b03app_8cpp_a26bb4519152b13f3afdc971e096c0259}} 
+\index{b03app.cpp@{b03app.cpp}!YULIM8132\_VID@{YULIM8132\_VID}}
+\index{YULIM8132\_VID@{YULIM8132\_VID}!b03app.cpp@{b03app.cpp}}
+\doxysubsubsection{\texorpdfstring{YULIM8132\_VID}{YULIM8132\_VID}}
+{\footnotesize\ttfamily \#define Y\+U\+L\+I\+M8132\+\_\+\+V\+ID~(0x00000\+E53)}
+
+
+
+\doxysubsection{变量说明}
+\mbox{\Hypertarget{b03app_8cpp_a3ba10bd2260de6876e3fa34b6e19405d}\label{b03app_8cpp_a3ba10bd2260de6876e3fa34b6e19405d}} 
+\index{b03app.cpp@{b03app.cpp}!loopStamp@{loopStamp}}
+\index{loopStamp@{loopStamp}!b03app.cpp@{b03app.cpp}}
+\doxysubsubsection{\texorpdfstring{loopStamp}{loopStamp}}
+{\footnotesize\ttfamily uint32\+\_\+t loop\+Stamp =0}
+

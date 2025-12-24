@@ -1,0 +1,21 @@
+<map id="B03App" name="B03App">
+<area shape="rect" id="node1" title="B03App 类集成EtherCAT通讯、ROS通讯、关节状态控制、IMU通讯、电源版通讯等功能， 通过ROS接口提供整机硬件访问接口" alt="" coords="835,167,907,193"/>
+<area shape="rect" id="node2" title=" " alt="" coords="85,132,159,159"/>
+<area shape="rect" id="node4" href="$d5/d33/classECMaster.html" title="ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能" alt="" coords="437,136,521,163"/>
+<area shape="rect" id="node5" href="$d8/d7d/classB03RosInterFace.html" title="B03RosInterFace 类实现外部ROS接口" alt="" coords="413,21,544,48"/>
+<area shape="rect" id="node7" href="$dd/df8/classSrosAgv.html" title="The SrosAgv class" alt="" coords="441,217,516,244"/>
+<area shape="rect" id="node11" href="$d6/d7d/classHandTools.html" title="The HandTools class 手部工具接口" alt="" coords="434,359,523,385"/>
+<area shape="rect" id="node14" href="$dc/d90/classUsbCanDevs.html" title="UsbCanDevs类实现SB转CAN设备上所挂载设备的接口，包括颈部电机、腿部加速度计" alt="" coords="426,552,531,579"/>
+<area shape="rect" id="node3" href="$d2/d00/classECIghMaster.html" title="ECIghMaster 基于Igh开源主站实现ECMaster抽象主站接口" alt="" coords="593,143,697,169"/>
+<area shape="rect" id="node6" href="$d2/d03/structB03RosInterFace_1_1JointDat.html" title="JointDat 关节数据" alt="" coords="27,5,217,32"/>
+<area shape="rect" id="node8" href="$d0/d35/structSrosAgvMdbOd__4xStruct.html" title="The SrosAgvMdbOd_4xStruct struct 按手册实现保持寄存器（只写）对象字典" alt="" coords="31,313,213,340"/>
+<area shape="rect" id="node9" href="$d7/d3a/structSrosAgvMdbOd__3xStruct.html" title="The SrosAgvMdbOd_3xStruct struct 按手册实现输入寄存器（只读）对象字典" alt="" coords="31,212,213,239"/>
+<area shape="rect" id="node10" href="$d1/df6/structSrosAgvMdbOd__0xStruct.html" title="The SrosAgvMdbOd_0xStruct struct 按手册实现线圈状态（只写）对象字典" alt="" coords="31,263,213,289"/>
+<area shape="rect" id="node12" href="$d9/dbc/structHandTools_1_1HandToolOutputS.html" title=" " alt="" coords="17,387,227,413"/>
+<area shape="rect" id="node13" href="$d2/de3/structHandTools_1_1HandToolInputS.html" title=" " alt="" coords="23,447,221,473"/>
+<area shape="rect" id="node15" href="$d6/d4d/struct__VCI__CAN__OBJ.html" title=" " alt="" coords="64,552,180,579"/>
+<area shape="rect" id="node16" href="$df/de1/structUsbCanDevs_1_1UsbCanDevOutput.html" title="UsbCanDevOutput结构体表示该模块的输出信息，下标表示颈部关节编号. 关节编号详见platformDefine.h" alt="" coords="5,603,239,629"/>
+<area shape="rect" id="node17" href="$dd/d83/structUsbCanDevs_1_1UsbCanDevConfig.html" title="UsbCanDevConfig结构体表示该模块的配置信息" alt="" coords="7,653,237,680"/>
+<area shape="rect" id="node18" href="$d5/da5/structUsbCanDevs_1_1UsbCanDevsInput.html" title="UsbCanDevsInput结构体表示该模块的输出信息，下标表示颈部关节编号. 关节编号详见platformDefine.h" alt="" coords="7,704,237,731"/>
+<area shape="rect" id="node19" href="$d0/dca/struct__VCI__CAN__STATUS.html" title=" " alt="" coords="51,501,193,528"/>
+</map>

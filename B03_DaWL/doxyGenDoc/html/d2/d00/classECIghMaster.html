@@ -1,0 +1,1068 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: ECIghMaster类 参考</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+</div><!-- top -->
+<div class="header">
+  <div class="summary">
+<a href="#nested-classes">类</a> &#124;
+<a href="#pub-methods">Public 成员函数</a> &#124;
+<a href="#pro-methods">Protected 成员函数</a> &#124;
+<a href="#pro-attribs">Protected 属性</a> &#124;
+<a href="../../d7/daf/classECIghMaster-members.html">所有成员列表</a>  </div>
+  <div class="headertitle">
+<div class="title">ECIghMaster类 参考</div>  </div>
+</div><!--header-->
+<div class="contents">
+
+<p><a class="el" href="../../d2/d00/classECIghMaster.html" title="ECIghMaster 基于Igh开源主站实现ECMaster抽象主站接口">ECIghMaster</a> 基于Igh开源主站实现ECMaster抽象主站接口  
+ <a href="../../d2/d00/classECIghMaster.html#details">更多...</a></p>
+
+<p><code>#include &lt;<a class="el" href="../../d9/d6c/ecighmaster_8h_source.html">ecighmaster.h</a>&gt;</code></p>
+<div class="dynheader">
+类 ECIghMaster 继承关系图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../dd/db7/classECIghMaster__inherit__graph.png" border="0" usemap="#ECIghMaster_inherit__map" alt="Inheritance graph"/></div>
+<map name="ECIghMaster_inherit__map" id="ECIghMaster_inherit__map">
+<area shape="rect" title="ECIghMaster 基于Igh开源主站实现ECMaster抽象主站接口" alt="" coords="5,155,109,181"/>
+<area shape="rect" href="../../d5/d33/classECMaster.html" title="ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能" alt="" coords="15,80,99,107"/>
+<area shape="rect" title=" " alt="" coords="20,5,95,32"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<div class="dynheader">
+ECIghMaster 的协作图:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d1/dd1/classECIghMaster__coll__graph.png" border="0" usemap="#ECIghMaster_coll__map" alt="Collaboration graph"/></div>
+<map name="ECIghMaster_coll__map" id="ECIghMaster_coll__map">
+<area shape="rect" title="ECIghMaster 基于Igh开源主站实现ECMaster抽象主站接口" alt="" coords="5,155,109,181"/>
+<area shape="rect" href="../../d5/d33/classECMaster.html" title="ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能" alt="" coords="15,80,99,107"/>
+<area shape="rect" title=" " alt="" coords="20,5,95,32"/>
+</map>
+<center><span class="legend">[<a href="../../graph_legend.html">图例</a>]</span></center></div>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="nested-classes"></a>
+类</h2></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d77/structECIghMaster_1_1ObjMap.html">ObjMap</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">ObjMap描述单个对象在Domain中的位置  <a href="../../da/d77/structECIghMaster_1_1ObjMap.html#details">更多...</a><br /></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
+Public 成员函数</h2></td></tr>
+<tr class="memitem:ac796d86b9153ea7bc1fbdf2d1dea85b9"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#ac796d86b9153ea7bc1fbdf2d1dea85b9">ECIghMaster</a> ()</td></tr>
+<tr class="separator:ac796d86b9153ea7bc1fbdf2d1dea85b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a425823e6a32c0a8e837f5befe2c84c7a"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a425823e6a32c0a8e837f5befe2c84c7a">loadCfg</a> (<a class="el" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a> &amp;a_ecNetCfg, uint8_t a_devInd) override</td></tr>
+<tr class="memdesc:a425823e6a32c0a8e837f5befe2c84c7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">loadCfg 从配置结构体加载配置  <a href="../../d2/d00/classECIghMaster.html#a425823e6a32c0a8e837f5befe2c84c7a">更多...</a><br /></td></tr>
+<tr class="separator:a425823e6a32c0a8e837f5befe2c84c7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a51f6e3cb58b9db108e0495ec12fa4b07"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a51f6e3cb58b9db108e0495ec12fa4b07">init</a> () override</td></tr>
+<tr class="memdesc:a51f6e3cb58b9db108e0495ec12fa4b07"><td class="mdescLeft">&#160;</td><td class="mdescRight">init初始化  <a href="../../d2/d00/classECIghMaster.html#a51f6e3cb58b9db108e0495ec12fa4b07">更多...</a><br /></td></tr>
+<tr class="separator:a51f6e3cb58b9db108e0495ec12fa4b07"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa302946de39a0836993dd3550d08bbf8"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#aa302946de39a0836993dd3550d08bbf8">preLoop</a> () override</td></tr>
+<tr class="memdesc:aa302946de39a0836993dd3550d08bbf8"><td class="mdescLeft">&#160;</td><td class="mdescRight">preLoop前置轮询  <a href="../../d2/d00/classECIghMaster.html#aa302946de39a0836993dd3550d08bbf8">更多...</a><br /></td></tr>
+<tr class="separator:aa302946de39a0836993dd3550d08bbf8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad6923760b3746834ce0785843adf1e59"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#ad6923760b3746834ce0785843adf1e59">aftLoop</a> () override</td></tr>
+<tr class="memdesc:ad6923760b3746834ce0785843adf1e59"><td class="mdescLeft">&#160;</td><td class="mdescRight">aftLoop后置轮询  <a href="../../d2/d00/classECIghMaster.html#ad6923760b3746834ce0785843adf1e59">更多...</a><br /></td></tr>
+<tr class="separator:ad6923760b3746834ce0785843adf1e59"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7cdad4866ed0c40bfa788c5369b8771f"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a7cdad4866ed0c40bfa788c5369b8771f">stop</a> () override</td></tr>
+<tr class="memdesc:a7cdad4866ed0c40bfa788c5369b8771f"><td class="mdescLeft">&#160;</td><td class="mdescRight">stop停止  <a href="../../d2/d00/classECIghMaster.html#a7cdad4866ed0c40bfa788c5369b8771f">更多...</a><br /></td></tr>
+<tr class="separator:a7cdad4866ed0c40bfa788c5369b8771f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab3584c317cddd9b051397562f386c5da"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#ab3584c317cddd9b051397562f386c5da">ready</a> () override</td></tr>
+<tr class="memdesc:ab3584c317cddd9b051397562f386c5da"><td class="mdescLeft">&#160;</td><td class="mdescRight">ready主站就绪，已可以输入PDO通讯数据  <a href="../../d2/d00/classECIghMaster.html#ab3584c317cddd9b051397562f386c5da">更多...</a><br /></td></tr>
+<tr class="separator:ab3584c317cddd9b051397562f386c5da"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab40c38c2d253a5babda4fcc59055c012"><td class="memItemLeft" align="right" valign="top">virtual QVariant&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#ab40c38c2d253a5babda4fcc59055c012">readPdo</a> (uint64_t a_PdoId) override</td></tr>
+<tr class="memdesc:ab40c38c2d253a5babda4fcc59055c012"><td class="mdescLeft">&#160;</td><td class="mdescRight">readPdo 根据主站序号、从站序号、Index和Subindex组合的索引获取PDO数据数值， 索引的16进制表示为：[24位留空][8位主站序号][8位从站序号][16位Index][8位Subindex]<br  />
+例如：主站0第0个从站的607Ah-00h对象索引为0x0000 0000 0060 7A00.<br  />
+例如：主站1第4个从站的6040h-00h对象索引为0x0000 0001 0460 4000.<br  />
+ <a href="../../d2/d00/classECIghMaster.html#ab40c38c2d253a5babda4fcc59055c012">更多...</a><br /></td></tr>
+<tr class="separator:ab40c38c2d253a5babda4fcc59055c012"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4d0dfb06ebf7a5f4bbcff89f6160130f"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a4d0dfb06ebf7a5f4bbcff89f6160130f">writePdo</a> (uint64_t a_PdoId, const QVariant &amp;a_val) override</td></tr>
+<tr class="memdesc:a4d0dfb06ebf7a5f4bbcff89f6160130f"><td class="mdescLeft">&#160;</td><td class="mdescRight">writePdo 根据主站序号、从站序号、Index和Subindex组合的索引写入PDO数据数值， 索引的16进制表示为：[24位留空][8位主站序号][8位从站序号][16位Index][8位Subindex]<br  />
+例如：主站0第0个从站的607Ah-00h对象索引为0x0000 0000 0060 7A00.<br  />
+例如：主站1第4个从站的6040h-00h对象索引为0x0000 0001 0460 4000.<br  />
+ <a href="../../d2/d00/classECIghMaster.html#a4d0dfb06ebf7a5f4bbcff89f6160130f">更多...</a><br /></td></tr>
+<tr class="separator:a4d0dfb06ebf7a5f4bbcff89f6160130f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a245c6b5d2b0a6f033fbd226599f3cfdb"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a245c6b5d2b0a6f033fbd226599f3cfdb">readSdo</a> (uint8_t a_masterId, uint16_t a_slaveInd, uint16_t a_Index, uint16_t a_SubIndex, <a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a> a_type, QVariant *a_destVal) override</td></tr>
+<tr class="memdesc:a245c6b5d2b0a6f033fbd226599f3cfdb"><td class="mdescLeft">&#160;</td><td class="mdescRight">writeSdo 根据主站序号、从站序号、Index和Subindex、数据类型写入SDO数据数值， 阻塞函数，建议仅在初始化和PREOP阶段调用  <a href="../../d2/d00/classECIghMaster.html#a245c6b5d2b0a6f033fbd226599f3cfdb">更多...</a><br /></td></tr>
+<tr class="separator:a245c6b5d2b0a6f033fbd226599f3cfdb"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a148aab6de3d9bc0ed390dce00d29dd50"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a148aab6de3d9bc0ed390dce00d29dd50">writeSdo</a> (uint8_t a_masterId, uint16_t a_slaveInd, uint16_t a_Index, uint16_t a_SubIndex, <a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a> a_type, QVariant a_val) override</td></tr>
+<tr class="memdesc:a148aab6de3d9bc0ed390dce00d29dd50"><td class="mdescLeft">&#160;</td><td class="mdescRight">readSdo 根据主站序号、从站序号、Index和Subindex、数据类型读出SDO数据数值， 阻塞函数，建议仅在初始化和PREOP阶段调用  <a href="../../d2/d00/classECIghMaster.html#a148aab6de3d9bc0ed390dce00d29dd50">更多...</a><br /></td></tr>
+<tr class="separator:a148aab6de3d9bc0ed390dce00d29dd50"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pub_methods_classECMaster"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classECMaster')"><img src="../../closed.png" alt="-"/>&#160;Public 成员函数 继承自 <a class="el" href="../../d5/d33/classECMaster.html">ECMaster</a></td></tr>
+<tr class="memitem:ab91efb88a5b1b3166c84ae1b7d42168d inherit pub_methods_classECMaster"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d33/classECMaster.html#ab91efb88a5b1b3166c84ae1b7d42168d">ECMaster</a> (QObject *parent=nullptr)</td></tr>
+<tr class="memdesc:ab91efb88a5b1b3166c84ae1b7d42168d inherit pub_methods_classECMaster"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="../../d5/d33/classECMaster.html" title="ECMaster 定义抽象EtherCAT主站提供的接口，以便于进一步通过Igh/SOEM/KPA等主站 实现对应功能">ECMaster</a> QObject默认构造函数  <a href="../../d5/d33/classECMaster.html#ab91efb88a5b1b3166c84ae1b7d42168d">更多...</a><br /></td></tr>
+<tr class="separator:ab91efb88a5b1b3166c84ae1b7d42168d inherit pub_methods_classECMaster"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa386a5fc100344dc9f520c0617e7bbdd inherit pub_methods_classECMaster"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d33/classECMaster.html#aa386a5fc100344dc9f520c0617e7bbdd">loadCfg</a> (QString a_CfgFileName, uint8_t a_devInd)</td></tr>
+<tr class="memdesc:aa386a5fc100344dc9f520c0617e7bbdd inherit pub_methods_classECMaster"><td class="mdescLeft">&#160;</td><td class="mdescRight">loadCfg 从文件加载配置  <a href="../../d5/d33/classECMaster.html#aa386a5fc100344dc9f520c0617e7bbdd">更多...</a><br /></td></tr>
+<tr class="separator:aa386a5fc100344dc9f520c0617e7bbdd inherit pub_methods_classECMaster"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a89b8f34e0f350d54739aa7cffa0424e5 inherit pub_methods_classECMaster"><td class="memItemLeft" align="right" valign="top">virtual QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d33/classECMaster.html#a89b8f34e0f350d54739aa7cffa0424e5">errStr</a> ()</td></tr>
+<tr class="memdesc:a89b8f34e0f350d54739aa7cffa0424e5 inherit pub_methods_classECMaster"><td class="mdescLeft">&#160;</td><td class="mdescRight">errStr获取错误描述文字  <a href="../../d5/d33/classECMaster.html#a89b8f34e0f350d54739aa7cffa0424e5">更多...</a><br /></td></tr>
+<tr class="separator:a89b8f34e0f350d54739aa7cffa0424e5 inherit pub_methods_classECMaster"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1949fae28b068447397c9cccd4c18189 inherit pub_methods_classECMaster"><td class="memItemLeft" align="right" valign="top">virtual QVariant&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d33/classECMaster.html#a1949fae28b068447397c9cccd4c18189">readPdo</a> (uint8_t a_masterId, uint8_t a_devInd, uint16_t a_objInd, uint16_t a_objSubInd)</td></tr>
+<tr class="memdesc:a1949fae28b068447397c9cccd4c18189 inherit pub_methods_classECMaster"><td class="mdescLeft">&#160;</td><td class="mdescRight">readPdo 根据主站序号、从站序号、Index和Subindex获取PDO数据数值  <a href="../../d5/d33/classECMaster.html#a1949fae28b068447397c9cccd4c18189">更多...</a><br /></td></tr>
+<tr class="separator:a1949fae28b068447397c9cccd4c18189 inherit pub_methods_classECMaster"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a784b7e73c27c4024fc8ffb33a72f004b inherit pub_methods_classECMaster"><td class="memItemLeft" align="right" valign="top">virtual bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d33/classECMaster.html#a784b7e73c27c4024fc8ffb33a72f004b">writePdo</a> (uint8_t a_masterId, uint8_t a_devInd, uint16_t a_objInd, uint16_t a_objSubInd, const QVariant &amp;a_val)</td></tr>
+<tr class="memdesc:a784b7e73c27c4024fc8ffb33a72f004b inherit pub_methods_classECMaster"><td class="mdescLeft">&#160;</td><td class="mdescRight">writePdo 根据主站序号、从站序号、Index和Subindex写入PDO数据数值  <a href="../../d5/d33/classECMaster.html#a784b7e73c27c4024fc8ffb33a72f004b">更多...</a><br /></td></tr>
+<tr class="separator:a784b7e73c27c4024fc8ffb33a72f004b inherit pub_methods_classECMaster"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
+Protected 成员函数</h2></td></tr>
+<tr class="memitem:a33c531b7e1d600a70947ea87d163f9e9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a33c531b7e1d600a70947ea87d163f9e9">printMasterInfo</a> (ec_master_t *a_pMaster)</td></tr>
+<tr class="separator:a33c531b7e1d600a70947ea87d163f9e9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b1b2cb3e2f4a48b016b224c4b0eaf81"><td class="memItemLeft" align="right" valign="top">QList&lt; ec_pdo_entry_reg_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a8b1b2cb3e2f4a48b016b224c4b0eaf81">InitMasterNetwork</a> (ec_master_t *a_pMaster, uint8_t a_masterInd, ec_domain_t *a_pDomain, <a class="el" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a> &amp;a_cfg, QList&lt; ec_slave_config_t * &gt; &amp;a_slaveList)</td></tr>
+<tr class="separator:a8b1b2cb3e2f4a48b016b224c4b0eaf81"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-attribs"></a>
+Protected 属性</h2></td></tr>
+<tr class="memitem:a1836ae8c36505cf6df9a17f5868f69cf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a1836ae8c36505cf6df9a17f5868f69cf">m_ready</a> =false</td></tr>
+<tr class="separator:a1836ae8c36505cf6df9a17f5868f69cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a24ef2722858e06ce13432574c5ecc88a"><td class="memItemLeft" align="right" valign="top">timespec&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a24ef2722858e06ce13432574c5ecc88a">m_curTime</a></td></tr>
+<tr class="separator:a24ef2722858e06ce13432574c5ecc88a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab1ad93a4aefd2ce4925b5ab8c09141df"><td class="memItemLeft" align="right" valign="top">timespec&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#ab1ad93a4aefd2ce4925b5ab8c09141df">m_lastTime</a></td></tr>
+<tr class="separator:ab1ad93a4aefd2ce4925b5ab8c09141df"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4197276f56a544fd23a5eeedcb73de62"><td class="memItemLeft" align="right" valign="top">QVector&lt; <a class="el" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a4197276f56a544fd23a5eeedcb73de62">m_ecNetCfgs</a></td></tr>
+<tr class="separator:a4197276f56a544fd23a5eeedcb73de62"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acba9b8ecd920a07ef6b5d5131c237f9c"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#acba9b8ecd920a07ef6b5d5131c237f9c">m_masterCnt</a> =0</td></tr>
+<tr class="separator:acba9b8ecd920a07ef6b5d5131c237f9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a563ba050fe5ac1c8c2a996af998cd5b9"><td class="memItemLeft" align="right" valign="top">ec_master_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a563ba050fe5ac1c8c2a996af998cd5b9">m_pMaster</a> [10] ={nullptr}</td></tr>
+<tr class="separator:a563ba050fe5ac1c8c2a996af998cd5b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a12561cf554fdb29fd70b893700003fec"><td class="memItemLeft" align="right" valign="top">ec_domain_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a12561cf554fdb29fd70b893700003fec">m_pDomain</a> [10] ={nullptr}</td></tr>
+<tr class="separator:a12561cf554fdb29fd70b893700003fec"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aaea916bd860a7efa532ae37e34fb5e0e"><td class="memItemLeft" align="right" valign="top">ec_domain_state_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#aaea916bd860a7efa532ae37e34fb5e0e">m_domainState</a> [10] ={}</td></tr>
+<tr class="separator:aaea916bd860a7efa532ae37e34fb5e0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae5f7a4ba9235a991e08e3234249b0dbf"><td class="memItemLeft" align="right" valign="top">QList&lt; ec_slave_config_t * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#ae5f7a4ba9235a991e08e3234249b0dbf">m_slaveCfgList</a> [10]</td></tr>
+<tr class="separator:ae5f7a4ba9235a991e08e3234249b0dbf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac8d6d13124f35db491fe47f06db62db5"><td class="memItemLeft" align="right" valign="top">QVector&lt; ec_slave_config_state_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#ac8d6d13124f35db491fe47f06db62db5">m_slaveCfgStaList</a> [10]</td></tr>
+<tr class="separator:ac8d6d13124f35db491fe47f06db62db5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6959bf80ad52f2ad474fc3d1466b8cdc"><td class="memItemLeft" align="right" valign="top">QVector&lt; ec_sdo_request_t * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a6959bf80ad52f2ad474fc3d1466b8cdc">m_slaveSdoChList</a> [10]</td></tr>
+<tr class="separator:a6959bf80ad52f2ad474fc3d1466b8cdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac26ec42ff7c5baea664c2d4dc825b3ce"><td class="memItemLeft" align="right" valign="top">uint8_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#ac26ec42ff7c5baea664c2d4dc825b3ce">m_pDomainData</a> [10]</td></tr>
+<tr class="separator:ac26ec42ff7c5baea664c2d4dc825b3ce"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a29442bdbc52468c3f1165acf13c49c27"><td class="memItemLeft" align="right" valign="top">ec_master_state_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#a29442bdbc52468c3f1165acf13c49c27">m_pMasterState</a> [10]</td></tr>
+<tr class="separator:a29442bdbc52468c3f1165acf13c49c27"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abac1af442c27d8cbbcb22fd3822e2499"><td class="memItemLeft" align="right" valign="top">QMap&lt; uint64_t, <a class="el" href="../../da/d77/structECIghMaster_1_1ObjMap.html">ObjMap</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d2/d00/classECIghMaster.html#abac1af442c27d8cbbcb22fd3822e2499">ObjMapList</a></td></tr>
+<tr class="separator:abac1af442c27d8cbbcb22fd3822e2499"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="inherit_header pro_attribs_classECMaster"><td colspan="2" onclick="javascript:toggleInherit('pro_attribs_classECMaster')"><img src="../../closed.png" alt="-"/>&#160;Protected 属性 继承自 <a class="el" href="../../d5/d33/classECMaster.html">ECMaster</a></td></tr>
+<tr class="memitem:ada9960a44ea2ee6e39541b9b0662a349 inherit pro_attribs_classECMaster"><td class="memItemLeft" align="right" valign="top">QString&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d5/d33/classECMaster.html#ada9960a44ea2ee6e39541b9b0662a349">m_errStr</a></td></tr>
+<tr class="separator:ada9960a44ea2ee6e39541b9b0662a349 inherit pro_attribs_classECMaster"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">详细描述</h2>
+<div class="textblock"><p><a class="el" href="../../d2/d00/classECIghMaster.html" title="ECIghMaster 基于Igh开源主站实现ECMaster抽象主站接口">ECIghMaster</a> 基于Igh开源主站实现ECMaster抽象主站接口 </p>
+</div><h2 class="groupheader">构造及析构函数说明</h2>
+<a id="ac796d86b9153ea7bc1fbdf2d1dea85b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac796d86b9153ea7bc1fbdf2d1dea85b9">&#9670;&nbsp;</a></span>ECIghMaster()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ECIghMaster::ECIghMaster </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<h2 class="groupheader">成员函数说明</h2>
+<a id="ad6923760b3746834ce0785843adf1e59"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6923760b3746834ce0785843adf1e59">&#9670;&nbsp;</a></span>aftLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::aftLoop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>aftLoop后置轮询 </p>
+<dl class="section return"><dt>返回</dt><dd>true - 正常工作， false - 报错 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#abe7628660283e20aabbe57a94d5911b8">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="a51f6e3cb58b9db108e0495ec12fa4b07"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51f6e3cb58b9db108e0495ec12fa4b07">&#9670;&nbsp;</a></span>init()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::init </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>init初始化 </p>
+<dl class="section return"><dt>返回</dt><dd>true - 成功 , false - 失败 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#a4014248cce532623a617e6951429f0c2">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="a8b1b2cb3e2f4a48b016b224c4b0eaf81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b1b2cb3e2f4a48b016b224c4b0eaf81">&#9670;&nbsp;</a></span>InitMasterNetwork()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QList&lt; ec_pdo_entry_reg_t &gt; ECIghMaster::InitMasterNetwork </td>
+          <td>(</td>
+          <td class="paramtype">ec_master_t *&#160;</td>
+          <td class="paramname"><em>a_pMaster</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>a_masterInd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ec_domain_t *&#160;</td>
+          <td class="paramname"><em>a_pDomain</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a> &amp;&#160;</td>
+          <td class="paramname"><em>a_cfg</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QList&lt; ec_slave_config_t * &gt; &amp;&#160;</td>
+          <td class="paramname"><em>a_slaveList</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a425823e6a32c0a8e837f5befe2c84c7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a425823e6a32c0a8e837f5befe2c84c7a">&#9670;&nbsp;</a></span>loadCfg()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::loadCfg </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a> &amp;&#160;</td>
+          <td class="paramname"><em>a_ecNetCfg</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>a_devInd</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>loadCfg 从配置结构体加载配置 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_ecNetCfg</td><td>包含配置信息的结构体 </td></tr>
+    <tr><td class="paramname">a_devInd</td><td>对应的主站设备序号 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true - 成功 ，false - 失败 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#a4ddf96dec3168607df88f09188958b58">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="aa302946de39a0836993dd3550d08bbf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa302946de39a0836993dd3550d08bbf8">&#9670;&nbsp;</a></span>preLoop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::preLoop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>preLoop前置轮询 </p>
+<dl class="section return"><dt>返回</dt><dd>true - 正常工作， false - 报错 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#ae501f31d50dc32c588c1568d11a40b83">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="a33c531b7e1d600a70947ea87d163f9e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a33c531b7e1d600a70947ea87d163f9e9">&#9670;&nbsp;</a></span>printMasterInfo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ECIghMaster::printMasterInfo </td>
+          <td>(</td>
+          <td class="paramtype">ec_master_t *&#160;</td>
+          <td class="paramname"><em>a_pMaster</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab40c38c2d253a5babda4fcc59055c012"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab40c38c2d253a5babda4fcc59055c012">&#9670;&nbsp;</a></span>readPdo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QVariant ECIghMaster::readPdo </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>a_PdoId</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>readPdo 根据主站序号、从站序号、Index和Subindex组合的索引获取PDO数据数值， 索引的16进制表示为：[24位留空][8位主站序号][8位从站序号][16位Index][8位Subindex]<br  />
+例如：主站0第0个从站的607Ah-00h对象索引为0x0000 0000 0060 7A00.<br  />
+例如：主站1第4个从站的6040h-00h对象索引为0x0000 0001 0460 4000.<br  />
+</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_PdoId</td><td>索引值 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>QVariant类型表示的数据值 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#a4eed1d017d0982302776d93dd9422cea">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="a245c6b5d2b0a6f033fbd226599f3cfdb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a245c6b5d2b0a6f033fbd226599f3cfdb">&#9670;&nbsp;</a></span>readSdo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::readSdo </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>a_masterId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>a_slaveInd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>a_Index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>a_SubIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a>&#160;</td>
+          <td class="paramname"><em>a_type</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QVariant *&#160;</td>
+          <td class="paramname"><em>a_destVal</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>writeSdo 根据主站序号、从站序号、Index和Subindex、数据类型写入SDO数据数值， 阻塞函数，建议仅在初始化和PREOP阶段调用 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_masterId</td><td>主站序号，0～9 </td></tr>
+    <tr><td class="paramname">a_slaveInd</td><td>从站序号 </td></tr>
+    <tr><td class="paramname">a_Index</td><td>Index </td></tr>
+    <tr><td class="paramname">a_SubIndex</td><td>Subindex </td></tr>
+    <tr><td class="paramname">a_type</td><td>数据类型 </td></tr>
+    <tr><td class="paramname">a_val</td><td>QVariant类型表示的数据值 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true - 写入成功 , false - 写入失败 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#a68c232f90e01380ecd4063c967aedb9d">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="ab3584c317cddd9b051397562f386c5da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab3584c317cddd9b051397562f386c5da">&#9670;&nbsp;</a></span>ready()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::ready </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>ready主站就绪，已可以输入PDO通讯数据 </p>
+<dl class="section return"><dt>返回</dt><dd>true - 就绪 ， false - 未就绪 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#a3b1060c4a513333f9c1076dff359b4ed">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="a7cdad4866ed0c40bfa788c5369b8771f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cdad4866ed0c40bfa788c5369b8771f">&#9670;&nbsp;</a></span>stop()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ECIghMaster::stop </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>stop停止 </p>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#a3ca750a906d2be9e91222f12c54bd85f">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="a4d0dfb06ebf7a5f4bbcff89f6160130f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4d0dfb06ebf7a5f4bbcff89f6160130f">&#9670;&nbsp;</a></span>writePdo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::writePdo </td>
+          <td>(</td>
+          <td class="paramtype">uint64_t&#160;</td>
+          <td class="paramname"><em>a_PdoId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QVariant &amp;&#160;</td>
+          <td class="paramname"><em>a_val</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>writePdo 根据主站序号、从站序号、Index和Subindex组合的索引写入PDO数据数值， 索引的16进制表示为：[24位留空][8位主站序号][8位从站序号][16位Index][8位Subindex]<br  />
+例如：主站0第0个从站的607Ah-00h对象索引为0x0000 0000 0060 7A00.<br  />
+例如：主站1第4个从站的6040h-00h对象索引为0x0000 0001 0460 4000.<br  />
+</p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_PdoId</td><td>索引值 </td></tr>
+    <tr><td class="paramname">a_val</td><td>QVariant类型表示的数据值 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true - 写入成功 , false - 写入失败 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#aecc295643cc430cded4db64f33db2c80">ECMaster</a> .</p>
+
+</div>
+</div>
+<a id="a148aab6de3d9bc0ed390dce00d29dd50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a148aab6de3d9bc0ed390dce00d29dd50">&#9670;&nbsp;</a></span>writeSdo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::writeSdo </td>
+          <td>(</td>
+          <td class="paramtype">uint8_t&#160;</td>
+          <td class="paramname"><em>a_masterId</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>a_slaveInd</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>a_Index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>a_SubIndex</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="../../d6/d11/classECODObj.html#a25999ccc7c98d0940955bb7a319ae4cc">ECODObj::Type</a>&#160;</td>
+          <td class="paramname"><em>a_type</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">QVariant&#160;</td>
+          <td class="paramname"><em>a_val</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">override</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>readSdo 根据主站序号、从站序号、Index和Subindex、数据类型读出SDO数据数值， 阻塞函数，建议仅在初始化和PREOP阶段调用 </p>
+<dl class="params"><dt>参数</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a_masterId</td><td>主站序号，0～9 </td></tr>
+    <tr><td class="paramname">a_slaveInd</td><td>从站序号 </td></tr>
+    <tr><td class="paramname">a_Index</td><td>Index </td></tr>
+    <tr><td class="paramname">a_SubIndex</td><td>Subindex </td></tr>
+    <tr><td class="paramname">a_type</td><td>数据类型 </td></tr>
+    <tr><td class="paramname">a_destVal</td><td>指向读取后数据存储位置的QVariant类型指针 </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>返回</dt><dd>true - 读出成功 , false - 读出失败 </dd></dl>
+
+<p>重载 <a class="el" href="../../d5/d33/classECMaster.html#a13fb53109d785c1144bdc90d5f312da9">ECMaster</a> .</p>
+
+</div>
+</div>
+<h2 class="groupheader">类成员变量说明</h2>
+<a id="a24ef2722858e06ce13432574c5ecc88a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24ef2722858e06ce13432574c5ecc88a">&#9670;&nbsp;</a></span>m_curTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">timespec ECIghMaster::m_curTime</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aaea916bd860a7efa532ae37e34fb5e0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaea916bd860a7efa532ae37e34fb5e0e">&#9670;&nbsp;</a></span>m_domainState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ec_domain_state_t ECIghMaster::m_domainState[10] ={}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4197276f56a544fd23a5eeedcb73de62"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4197276f56a544fd23a5eeedcb73de62">&#9670;&nbsp;</a></span>m_ecNetCfgs</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QVector&lt;<a class="el" href="../../d2/ded/classECNetCfg.html">ECNetCfg</a>&gt; ECIghMaster::m_ecNetCfgs</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab1ad93a4aefd2ce4925b5ab8c09141df"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1ad93a4aefd2ce4925b5ab8c09141df">&#9670;&nbsp;</a></span>m_lastTime</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">timespec ECIghMaster::m_lastTime</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="acba9b8ecd920a07ef6b5d5131c237f9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acba9b8ecd920a07ef6b5d5131c237f9c">&#9670;&nbsp;</a></span>m_masterCnt</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t ECIghMaster::m_masterCnt =0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a12561cf554fdb29fd70b893700003fec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12561cf554fdb29fd70b893700003fec">&#9670;&nbsp;</a></span>m_pDomain</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ec_domain_t* ECIghMaster::m_pDomain[10] ={nullptr}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac26ec42ff7c5baea664c2d4dc825b3ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac26ec42ff7c5baea664c2d4dc825b3ce">&#9670;&nbsp;</a></span>m_pDomainData</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint8_t* ECIghMaster::m_pDomainData[10]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a563ba050fe5ac1c8c2a996af998cd5b9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a563ba050fe5ac1c8c2a996af998cd5b9">&#9670;&nbsp;</a></span>m_pMaster</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ec_master_t* ECIghMaster::m_pMaster[10] ={nullptr}</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a29442bdbc52468c3f1165acf13c49c27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29442bdbc52468c3f1165acf13c49c27">&#9670;&nbsp;</a></span>m_pMasterState</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ec_master_state_t ECIghMaster::m_pMasterState[10]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1836ae8c36505cf6df9a17f5868f69cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1836ae8c36505cf6df9a17f5868f69cf">&#9670;&nbsp;</a></span>m_ready</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool ECIghMaster::m_ready =false</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae5f7a4ba9235a991e08e3234249b0dbf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5f7a4ba9235a991e08e3234249b0dbf">&#9670;&nbsp;</a></span>m_slaveCfgList</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QList&lt;ec_slave_config_t*&gt; ECIghMaster::m_slaveCfgList[10]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac8d6d13124f35db491fe47f06db62db5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac8d6d13124f35db491fe47f06db62db5">&#9670;&nbsp;</a></span>m_slaveCfgStaList</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QVector&lt;ec_slave_config_state_t&gt; ECIghMaster::m_slaveCfgStaList[10]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6959bf80ad52f2ad474fc3d1466b8cdc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6959bf80ad52f2ad474fc3d1466b8cdc">&#9670;&nbsp;</a></span>m_slaveSdoChList</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QVector&lt;ec_sdo_request_t*&gt; ECIghMaster::m_slaveSdoChList[10]</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="abac1af442c27d8cbbcb22fd3822e2499"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abac1af442c27d8cbbcb22fd3822e2499">&#9670;&nbsp;</a></span>ObjMapList</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">QMap&lt;uint64_t,<a class="el" href="../../da/d77/structECIghMaster_1_1ObjMap.html">ObjMap</a>*&gt; ECIghMaster::ObjMapList</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>该类的文档由以下文件生成:<ul>
+<li>devices/<a class="el" href="../../d9/d6c/ecighmaster_8h_source.html">ecighmaster.h</a></li>
+<li>devices/<a class="el" href="../../d1/d0d/ecighmaster_8cpp.html">ecighmaster.cpp</a></li>
+</ul>
+</div><!-- contents -->
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

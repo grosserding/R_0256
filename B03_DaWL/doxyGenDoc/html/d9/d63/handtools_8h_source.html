@@ -1,0 +1,197 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>R/RH170G001-B03: devices/handtools.h 源文件</title>
+<link href="../../tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../jquery.js"></script>
+<script type="text/javascript" src="../../dynsections.js"></script>
+<link href="../../search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="../../search/searchdata.js"></script>
+<script type="text/javascript" src="../../search/search.js"></script>
+<link href="../../doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">R/RH170G001-B03
+   &#160;<span id="projectnumber">0.0.0</span>
+   </div>
+   <div id="projectbrief">R/RH170G001硬件通讯软件</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- 制作者 Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "../../search",false,'搜索');
+/* @license-end */
+</script>
+<script type="text/javascript" src="../../menudata.js"></script>
+<script type="text/javascript" src="../../menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('../../',true,false,'search.php','搜索');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div id="nav-path" class="navpath">
+  <ul>
+<li class="navelem"><a class="el" href="../../dir_07b86ffc266b39efa5bbdc0e9fdb330a.html">devices</a></li>  </ul>
+</div>
+</div><!-- top -->
+<div class="header">
+  <div class="headertitle">
+<div class="title">handtools.h</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="../../d9/d63/handtools_8h.html">浏览该文件的文档.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160;<span class="preprocessor">#ifndef HANDTOOLS_H</span></div>
+<div class="line"><a name="l00002"></a><span class="lineno">    2</span>&#160;<span class="preprocessor">#define HANDTOOLS_H</span></div>
+<div class="line"><a name="l00003"></a><span class="lineno">    3</span>&#160; </div>
+<div class="line"><a name="l00004"></a><span class="lineno">    4</span>&#160;<span class="preprocessor">#include &lt;QObject&gt;</span></div>
+<div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160; </div>
+<div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;<span class="preprocessor">#include &lt;QModbusClient&gt;</span></div>
+<div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160;<span class="preprocessor">#include &lt;QSerialPort&gt;</span></div>
+<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160; </div>
+<div class="line"><a name="l00012"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html">   12</a></span>&#160;<span class="keyword">class </span><a class="code" href="../../d6/d7d/classHandTools.html">HandTools</a> : <span class="keyword">public</span> QObject</div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160;{</div>
+<div class="line"><a name="l00014"></a><span class="lineno">   14</span>&#160;    Q_OBJECT</div>
+<div class="line"><a name="l00015"></a><span class="lineno">   15</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00016"></a><span class="lineno">   16</span>&#160;    <span class="keyword">explicit</span> <a class="code" href="../../d6/d7d/classHandTools.html#a4488577b5c6e046dc89efb9ca6edf07b">HandTools</a>(QObject *parent = <span class="keyword">nullptr</span>);</div>
+<div class="line"><a name="l00017"></a><span class="lineno">   17</span>&#160; </div>
+<div class="line"><a name="l00018"></a><span class="lineno">   18</span>&#160; </div>
+<div class="line"><a name="l00022"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79">   22</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79">ToolTypeE</a>{</div>
+<div class="line"><a name="l00023"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3">   23</a></span>&#160;        <a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3">None</a>,</div>
+<div class="line"><a name="l00024"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79a9ff4364f6237d776790639961fea4b72">   24</a></span>&#160;        <a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79a9ff4364f6237d776790639961fea4b72">Craw</a>,</div>
+<div class="line"><a name="l00025"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79a7679b523152816d95a1b063f6abc098e">   25</a></span>&#160;        <a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79a7679b523152816d95a1b063f6abc098e">Hand</a>,</div>
+<div class="line"><a name="l00026"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79ac1742e904579f04f3bf43831bb421f30">   26</a></span>&#160;        <a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79ac1742e904579f04f3bf43831bb421f30">Pump</a>,</div>
+<div class="line"><a name="l00027"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79acdaec6a48418d9e88460f46cc36ce392">   27</a></span>&#160;        <a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79acdaec6a48418d9e88460f46cc36ce392">Gpio</a></div>
+<div class="line"><a name="l00028"></a><span class="lineno">   28</span>&#160;    };</div>
+<div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160; </div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#ae6700777bcd60602dcb41074b0c384f9">bindClient</a>(QModbusClient *a_mdbClient);</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#a7ba6ac360f64a195c0fa7b3d134d3611">setToolType</a>(<a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79">ToolTypeE</a> a_toolType);</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160; </div>
+<div class="line"><a name="l00041"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cb">   41</a></span>&#160;    <span class="keyword">enum</span> <a class="code" href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cb">HandToolCmdE</a>{</div>
+<div class="line"><a name="l00042"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cba0bc52341419bafd4b65e4fd6b1301af1">   42</a></span>&#160;        <a class="code" href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cba0bc52341419bafd4b65e4fd6b1301af1">Cmd_Grab</a>=1,</div>
+<div class="line"><a name="l00043"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cbae8ad0327ddfb2003bca4ebe56daeed64">   43</a></span>&#160;        <a class="code" href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cbae8ad0327ddfb2003bca4ebe56daeed64">Cmd_Release</a>=2</div>
+<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;    };</div>
+<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160; </div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    <a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79">ToolTypeE</a> <a class="code" href="../../d6/d7d/classHandTools.html#acc1cc1b061d263b67462f35e7f8802f6">type</a>();</div>
+<div class="line"><a name="l00051"></a><span class="lineno"><a class="line" href="../../d2/de3/structHandTools_1_1HandToolInputS.html">   51</a></span>&#160;    <span class="keyword">struct </span><a class="code" href="../../d2/de3/structHandTools_1_1HandToolInputS.html">HandToolInputS</a>{</div>
+<div class="line"><a name="l00052"></a><span class="lineno"><a class="line" href="../../d2/de3/structHandTools_1_1HandToolInputS.html#a33bf49123ca79dd20f4866a3af8e5894">   52</a></span>&#160;        uint16_t <a class="code" href="../../d2/de3/structHandTools_1_1HandToolInputS.html#a33bf49123ca79dd20f4866a3af8e5894">cmd</a>;</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    };</div>
+<div class="line"><a name="l00054"></a><span class="lineno"><a class="line" href="../../d9/dbc/structHandTools_1_1HandToolOutputS.html">   54</a></span>&#160;    <span class="keyword">struct </span><a class="code" href="../../d9/dbc/structHandTools_1_1HandToolOutputS.html">HandToolOutputS</a>{</div>
+<div class="line"><a name="l00055"></a><span class="lineno"><a class="line" href="../../d9/dbc/structHandTools_1_1HandToolOutputS.html#a45356cf93ed6094452c5c26ef8b98794">   55</a></span>&#160;        uint16_t <a class="code" href="../../d9/dbc/structHandTools_1_1HandToolOutputS.html#a45356cf93ed6094452c5c26ef8b98794">statue</a>;</div>
+<div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;    };</div>
+<div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160; </div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d6/d7d/classHandTools.html#a6499b8b47d5dc4dec4c0f2f17c29edce">start</a>();</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#af02009e57e0f8aa563781fbe13582dce">stop</a>();</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160; </div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#afa12e8a6996a0d6d4ffcde2a5d321639">loop</a>();</div>
+<div class="line"><a name="l00062"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#acbf1e6ab3f7c758c66bce91de2326c71">   62</a></span>&#160;    <a class="code" href="../../d2/de3/structHandTools_1_1HandToolInputS.html">HandToolInputS</a> <a class="code" href="../../d6/d7d/classHandTools.html#acbf1e6ab3f7c758c66bce91de2326c71">input</a>;</div>
+<div class="line"><a name="l00063"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a63b943b3e9edb9553e879e80a45812c2">   63</a></span>&#160;    <a class="code" href="../../d9/dbc/structHandTools_1_1HandToolOutputS.html">HandToolOutputS</a> <a class="code" href="../../d6/d7d/classHandTools.html#a63b943b3e9edb9553e879e80a45812c2">output</a>;</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;<span class="keyword">private</span>:</div>
+<div class="line"><a name="l00065"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a4d31587b0c33fe4d3440e92cf0e1b62e">   65</a></span>&#160;    <a class="code" href="../../d2/de3/structHandTools_1_1HandToolInputS.html">HandToolInputS</a> <a class="code" href="../../d6/d7d/classHandTools.html#a4d31587b0c33fe4d3440e92cf0e1b62e">m_lastInput</a>;</div>
+<div class="line"><a name="l00066"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#aee4e67ce8faf528167c5c7bbc1e04db6">   66</a></span>&#160;    QModbusClient* <a class="code" href="../../d6/d7d/classHandTools.html#aee4e67ce8faf528167c5c7bbc1e04db6">m_pClient</a>=<span class="keyword">nullptr</span>;</div>
+<div class="line"><a name="l00067"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#af7a2635eeaab2176e040c331c67fdd89">   67</a></span>&#160;    QModbusReply* <a class="code" href="../../d6/d7d/classHandTools.html#af7a2635eeaab2176e040c331c67fdd89">m_pLastReply</a>=<span class="keyword">nullptr</span>;</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160; </div>
+<div class="line"><a name="l00069"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a1b8915874fc2c540e0246d0adeb5a6f1">   69</a></span>&#160;    uint16_t <a class="code" href="../../d6/d7d/classHandTools.html#a1b8915874fc2c540e0246d0adeb5a6f1">m_InitStep</a>=0;</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160; </div>
+<div class="line"><a name="l00071"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#aab8ad192bf13e73a2908b7586821744d">   71</a></span>&#160;    <a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79">ToolTypeE</a> <a class="code" href="../../d6/d7d/classHandTools.html#aab8ad192bf13e73a2908b7586821744d">m_type</a>=<a class="code" href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3">None</a>;</div>
+<div class="line"><a name="l00072"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a49c1480fb83784cdfca457b2437dbb7a">   72</a></span>&#160;    <span class="keyword">const</span> uint8_t <a class="code" href="../../d6/d7d/classHandTools.html#a49c1480fb83784cdfca457b2437dbb7a">c_crawSlaveId</a>=9;</div>
+<div class="line"><a name="l00073"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a69805e78b082c1341c74895c658322ed">   73</a></span>&#160;    <span class="keyword">const</span> uint8_t <a class="code" href="../../d6/d7d/classHandTools.html#a69805e78b082c1341c74895c658322ed">c_pumpSlaveId</a>=9;</div>
+<div class="line"><a name="l00074"></a><span class="lineno"><a class="line" href="../../d6/d7d/classHandTools.html#a5f5ced301114acad3b0a53b90608d667">   74</a></span>&#160;    <span class="keyword">const</span> uint8_t <a class="code" href="../../d6/d7d/classHandTools.html#a5f5ced301114acad3b0a53b90608d667">c_handSlaveId</a>=11;</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160; </div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#a9ba08004855542eaf363e96ce2b1efce">loop_Pump</a>();</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#a7b0754d205b1a013d6116553a9134a66">loop_Craw</a>();</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#ac8d155010518d66264d5e20d51a230dd">loop_Hand</a>();</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160; </div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d6/d7d/classHandTools.html#a125219f6a818b04b314070ced719de99">start_Pump</a>();</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d6/d7d/classHandTools.html#a8bafe68b4d60e8006339781e36c532f1">start_Craw</a>();</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;    <span class="keywordtype">bool</span> <a class="code" href="../../d6/d7d/classHandTools.html#a706399b443a274d2f2048382cdddad80">start_Hand</a>();</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160; </div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#a9e809936421abaa46880fb93c61a5987">stop_Pump</a>();</div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#ae10288fe5fc0ff6b2b4581bfa574781e">stop_Craw</a>();</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    <span class="keywordtype">void</span> <a class="code" href="../../d6/d7d/classHandTools.html#ac9c784158e7f41b61ac1f32e3617fe4a">stop_Hand</a>();</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160; </div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160; </div>
+<div class="line"><a name="l00089"></a><span class="lineno">   89</span>&#160;signals:</div>
+<div class="line"><a name="l00090"></a><span class="lineno">   90</span>&#160; </div>
+<div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;};</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160; </div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;<span class="preprocessor">#endif // HANDTOOLS_H</span></div>
+</div><!-- fragment --></div><!-- contents -->
+<div class="ttc" id="astructHandTools_1_1HandToolOutputS_html"><div class="ttname"><a href="../../d9/dbc/structHandTools_1_1HandToolOutputS.html">HandTools::HandToolOutputS</a></div><div class="ttdef"><b>Definition:</b> handtools.h:54</div></div>
+<div class="ttc" id="aclassHandTools_html_aab8ad192bf13e73a2908b7586821744d"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#aab8ad192bf13e73a2908b7586821744d">HandTools::m_type</a></div><div class="ttdeci">ToolTypeE m_type</div><div class="ttdef"><b>Definition:</b> handtools.h:71</div></div>
+<div class="ttc" id="aclassHandTools_html_a5f5ced301114acad3b0a53b90608d667"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a5f5ced301114acad3b0a53b90608d667">HandTools::c_handSlaveId</a></div><div class="ttdeci">const uint8_t c_handSlaveId</div><div class="ttdef"><b>Definition:</b> handtools.h:74</div></div>
+<div class="ttc" id="aclassHandTools_html"><div class="ttname"><a href="../../d6/d7d/classHandTools.html">HandTools</a></div><div class="ttdoc">The HandTools class 手部工具接口</div><div class="ttdef"><b>Definition:</b> handtools.h:12</div></div>
+<div class="ttc" id="aclassHandTools_html_a8bafe68b4d60e8006339781e36c532f1"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a8bafe68b4d60e8006339781e36c532f1">HandTools::start_Craw</a></div><div class="ttdeci">bool start_Craw()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:416</div></div>
+<div class="ttc" id="astructHandTools_1_1HandToolInputS_html"><div class="ttname"><a href="../../d2/de3/structHandTools_1_1HandToolInputS.html">HandTools::HandToolInputS</a></div><div class="ttdef"><b>Definition:</b> handtools.h:51</div></div>
+<div class="ttc" id="aclassHandTools_html_a706399b443a274d2f2048382cdddad80"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a706399b443a274d2f2048382cdddad80">HandTools::start_Hand</a></div><div class="ttdeci">bool start_Hand()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:428</div></div>
+<div class="ttc" id="aclassHandTools_html_a4d31587b0c33fe4d3440e92cf0e1b62e"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a4d31587b0c33fe4d3440e92cf0e1b62e">HandTools::m_lastInput</a></div><div class="ttdeci">HandToolInputS m_lastInput</div><div class="ttdef"><b>Definition:</b> handtools.h:65</div></div>
+<div class="ttc" id="aclassHandTools_html_af02009e57e0f8aa563781fbe13582dce"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#af02009e57e0f8aa563781fbe13582dce">HandTools::stop</a></div><div class="ttdeci">void stop()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:40</div></div>
+<div class="ttc" id="aclassHandTools_html_ab767fa12a72f0b1a5e5cd9a87b5a78cb"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cb">HandTools::HandToolCmdE</a></div><div class="ttdeci">HandToolCmdE</div><div class="ttdef"><b>Definition:</b> handtools.h:41</div></div>
+<div class="ttc" id="aclassHandTools_html_a3b936205536c972f6fe723771b45ab79a9ff4364f6237d776790639961fea4b72"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79a9ff4364f6237d776790639961fea4b72">HandTools::Craw</a></div><div class="ttdeci">@ Craw</div><div class="ttdef"><b>Definition:</b> handtools.h:24</div></div>
+<div class="ttc" id="aclassHandTools_html_a3b936205536c972f6fe723771b45ab79acdaec6a48418d9e88460f46cc36ce392"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79acdaec6a48418d9e88460f46cc36ce392">HandTools::Gpio</a></div><div class="ttdeci">@ Gpio</div><div class="ttdef"><b>Definition:</b> handtools.h:27</div></div>
+<div class="ttc" id="aclassHandTools_html_a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79ab72e01ff4ffda4f8a84579015b921cf3">HandTools::None</a></div><div class="ttdeci">@ None</div><div class="ttdef"><b>Definition:</b> handtools.h:23</div></div>
+<div class="ttc" id="aclassHandTools_html_acc1cc1b061d263b67462f35e7f8802f6"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#acc1cc1b061d263b67462f35e7f8802f6">HandTools::type</a></div><div class="ttdeci">ToolTypeE type()</div><div class="ttdoc">type</div></div>
+<div class="ttc" id="aclassHandTools_html_ab767fa12a72f0b1a5e5cd9a87b5a78cba0bc52341419bafd4b65e4fd6b1301af1"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cba0bc52341419bafd4b65e4fd6b1301af1">HandTools::Cmd_Grab</a></div><div class="ttdeci">@ Cmd_Grab</div><div class="ttdef"><b>Definition:</b> handtools.h:42</div></div>
+<div class="ttc" id="aclassHandTools_html_a7ba6ac360f64a195c0fa7b3d134d3611"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a7ba6ac360f64a195c0fa7b3d134d3611">HandTools::setToolType</a></div><div class="ttdeci">void setToolType(ToolTypeE a_toolType)</div><div class="ttdoc">setToolType</div><div class="ttdef"><b>Definition:</b> handtools.cpp:13</div></div>
+<div class="ttc" id="aclassHandTools_html_a9e809936421abaa46880fb93c61a5987"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a9e809936421abaa46880fb93c61a5987">HandTools::stop_Pump</a></div><div class="ttdeci">void stop_Pump()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:440</div></div>
+<div class="ttc" id="aclassHandTools_html_a9ba08004855542eaf363e96ce2b1efce"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a9ba08004855542eaf363e96ce2b1efce">HandTools::loop_Pump</a></div><div class="ttdeci">void loop_Pump()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:78</div></div>
+<div class="ttc" id="aclassHandTools_html_a63b943b3e9edb9553e879e80a45812c2"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a63b943b3e9edb9553e879e80a45812c2">HandTools::output</a></div><div class="ttdeci">HandToolOutputS output</div><div class="ttdef"><b>Definition:</b> handtools.h:63</div></div>
+<div class="ttc" id="aclassHandTools_html_a125219f6a818b04b314070ced719de99"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a125219f6a818b04b314070ced719de99">HandTools::start_Pump</a></div><div class="ttdeci">bool start_Pump()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:404</div></div>
+<div class="ttc" id="aclassHandTools_html_ae10288fe5fc0ff6b2b4581bfa574781e"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#ae10288fe5fc0ff6b2b4581bfa574781e">HandTools::stop_Craw</a></div><div class="ttdeci">void stop_Craw()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:448</div></div>
+<div class="ttc" id="aclassHandTools_html_a6499b8b47d5dc4dec4c0f2f17c29edce"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a6499b8b47d5dc4dec4c0f2f17c29edce">HandTools::start</a></div><div class="ttdeci">bool start()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:18</div></div>
+<div class="ttc" id="aclassHandTools_html_ae6700777bcd60602dcb41074b0c384f9"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#ae6700777bcd60602dcb41074b0c384f9">HandTools::bindClient</a></div><div class="ttdeci">void bindClient(QModbusClient *a_mdbClient)</div><div class="ttdoc">bindClient</div><div class="ttdef"><b>Definition:</b> handtools.cpp:8</div></div>
+<div class="ttc" id="aclassHandTools_html_a4488577b5c6e046dc89efb9ca6edf07b"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a4488577b5c6e046dc89efb9ca6edf07b">HandTools::HandTools</a></div><div class="ttdeci">HandTools(QObject *parent=nullptr)</div><div class="ttdef"><b>Definition:</b> handtools.cpp:3</div></div>
+<div class="ttc" id="astructHandTools_1_1HandToolInputS_html_a33bf49123ca79dd20f4866a3af8e5894"><div class="ttname"><a href="../../d2/de3/structHandTools_1_1HandToolInputS.html#a33bf49123ca79dd20f4866a3af8e5894">HandTools::HandToolInputS::cmd</a></div><div class="ttdeci">uint16_t cmd</div><div class="ttdef"><b>Definition:</b> handtools.h:52</div></div>
+<div class="ttc" id="aclassHandTools_html_a3b936205536c972f6fe723771b45ab79ac1742e904579f04f3bf43831bb421f30"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79ac1742e904579f04f3bf43831bb421f30">HandTools::Pump</a></div><div class="ttdeci">@ Pump</div><div class="ttdef"><b>Definition:</b> handtools.h:26</div></div>
+<div class="ttc" id="aclassHandTools_html_afa12e8a6996a0d6d4ffcde2a5d321639"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#afa12e8a6996a0d6d4ffcde2a5d321639">HandTools::loop</a></div><div class="ttdeci">void loop()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:59</div></div>
+<div class="ttc" id="aclassHandTools_html_a3b936205536c972f6fe723771b45ab79a7679b523152816d95a1b063f6abc098e"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79a7679b523152816d95a1b063f6abc098e">HandTools::Hand</a></div><div class="ttdeci">@ Hand</div><div class="ttdef"><b>Definition:</b> handtools.h:25</div></div>
+<div class="ttc" id="aclassHandTools_html_a7b0754d205b1a013d6116553a9134a66"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a7b0754d205b1a013d6116553a9134a66">HandTools::loop_Craw</a></div><div class="ttdeci">void loop_Craw()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:189</div></div>
+<div class="ttc" id="aclassHandTools_html_acbf1e6ab3f7c758c66bce91de2326c71"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#acbf1e6ab3f7c758c66bce91de2326c71">HandTools::input</a></div><div class="ttdeci">HandToolInputS input</div><div class="ttdef"><b>Definition:</b> handtools.h:62</div></div>
+<div class="ttc" id="aclassHandTools_html_a69805e78b082c1341c74895c658322ed"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a69805e78b082c1341c74895c658322ed">HandTools::c_pumpSlaveId</a></div><div class="ttdeci">const uint8_t c_pumpSlaveId</div><div class="ttdef"><b>Definition:</b> handtools.h:73</div></div>
+<div class="ttc" id="aclassHandTools_html_a3b936205536c972f6fe723771b45ab79"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a3b936205536c972f6fe723771b45ab79">HandTools::ToolTypeE</a></div><div class="ttdeci">ToolTypeE</div><div class="ttdoc">The ToolTypeE enum</div><div class="ttdef"><b>Definition:</b> handtools.h:22</div></div>
+<div class="ttc" id="aclassHandTools_html_a1b8915874fc2c540e0246d0adeb5a6f1"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a1b8915874fc2c540e0246d0adeb5a6f1">HandTools::m_InitStep</a></div><div class="ttdeci">uint16_t m_InitStep</div><div class="ttdef"><b>Definition:</b> handtools.h:69</div></div>
+<div class="ttc" id="aclassHandTools_html_aee4e67ce8faf528167c5c7bbc1e04db6"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#aee4e67ce8faf528167c5c7bbc1e04db6">HandTools::m_pClient</a></div><div class="ttdeci">QModbusClient * m_pClient</div><div class="ttdef"><b>Definition:</b> handtools.h:66</div></div>
+<div class="ttc" id="aclassHandTools_html_ac8d155010518d66264d5e20d51a230dd"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#ac8d155010518d66264d5e20d51a230dd">HandTools::loop_Hand</a></div><div class="ttdeci">void loop_Hand()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:336</div></div>
+<div class="ttc" id="astructHandTools_1_1HandToolOutputS_html_a45356cf93ed6094452c5c26ef8b98794"><div class="ttname"><a href="../../d9/dbc/structHandTools_1_1HandToolOutputS.html#a45356cf93ed6094452c5c26ef8b98794">HandTools::HandToolOutputS::statue</a></div><div class="ttdeci">uint16_t statue</div><div class="ttdef"><b>Definition:</b> handtools.h:55</div></div>
+<div class="ttc" id="aclassHandTools_html_af7a2635eeaab2176e040c331c67fdd89"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#af7a2635eeaab2176e040c331c67fdd89">HandTools::m_pLastReply</a></div><div class="ttdeci">QModbusReply * m_pLastReply</div><div class="ttdef"><b>Definition:</b> handtools.h:67</div></div>
+<div class="ttc" id="aclassHandTools_html_a49c1480fb83784cdfca457b2437dbb7a"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#a49c1480fb83784cdfca457b2437dbb7a">HandTools::c_crawSlaveId</a></div><div class="ttdeci">const uint8_t c_crawSlaveId</div><div class="ttdef"><b>Definition:</b> handtools.h:72</div></div>
+<div class="ttc" id="aclassHandTools_html_ac9c784158e7f41b61ac1f32e3617fe4a"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#ac9c784158e7f41b61ac1f32e3617fe4a">HandTools::stop_Hand</a></div><div class="ttdeci">void stop_Hand()</div><div class="ttdef"><b>Definition:</b> handtools.cpp:456</div></div>
+<div class="ttc" id="aclassHandTools_html_ab767fa12a72f0b1a5e5cd9a87b5a78cbae8ad0327ddfb2003bca4ebe56daeed64"><div class="ttname"><a href="../../d6/d7d/classHandTools.html#ab767fa12a72f0b1a5e5cd9a87b5a78cbae8ad0327ddfb2003bca4ebe56daeed64">HandTools::Cmd_Release</a></div><div class="ttdeci">@ Cmd_Release</div><div class="ttdef"><b>Definition:</b> handtools.h:43</div></div>
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+制作者 &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="../../doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>

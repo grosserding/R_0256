@@ -1,0 +1,468 @@
+\hypertarget{classB03RosInterFace}{}\doxysection{B03\+Ros\+Inter\+Face类 参考}
+\label{classB03RosInterFace}\index{B03RosInterFace@{B03RosInterFace}}
+
+
+\mbox{\hyperlink{classB03RosInterFace}{B03\+Ros\+Inter\+Face}} 类实现外部\+R\+O\+S接口  
+
+
+
+
+{\ttfamily \#include $<$b03\+\_\+dawl\+\_\+rosinterface.\+h$>$}
+
+
+
+类 B03\+Ros\+Inter\+Face 继承关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=178pt]{d1/d83/classB03RosInterFace__inherit__graph}
+\end{center}
+\end{figure}
+
+
+B03\+Ros\+Inter\+Face 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=298pt]{de/da6/classB03RosInterFace__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structB03RosInterFace_1_1JointDat}{Joint\+Dat}}
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{structB03RosInterFace_1_1JointDat}{Joint\+Dat}} 关节数据 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classB03RosInterFace_a9530afc5a2eff0862a5f9f65e1ff94e5}{B03\+Ros\+Inter\+Face}} (Q\+Object $\ast$parent=nullptr)
+\item 
+\mbox{\hyperlink{classB03RosInterFace_a8bf964dbb2d603f30134351a7350eb7c}{$\sim$\+B03\+Ros\+Inter\+Face}} ()
+\item 
+void \mbox{\hyperlink{classB03RosInterFace_a1639263c42ae5aabab54e794f92310a7}{init}} ()
+\begin{DoxyCompactList}\small\item\em init初始化 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03RosInterFace_add2c3a580800c5d745a0f9ee777f7fcb}{loop}} ()
+\begin{DoxyCompactList}\small\item\em loop轮询 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03RosInterFace_ad913955c65550417ffb4642ce0e1579f}{ros\+Msg\+Tx\+I\+F023}} ()
+\begin{DoxyCompactList}\small\item\em i\+\_\+ft\+SenL 输入，右足六维力传感器数值，单位为\+N和\+Nm~\newline
+ 下标0 -\/ Fx ,单位N~\newline
+ 下标1 -\/ Fy ,单位N~\newline
+ 下标2 -\/ Fz ,单位N~\newline
+ 下标3 -\/ Mx ,单位\+Nm~\newline
+ 下标4 -\/ My ,单位\+Nm~\newline
+ 下标5 -\/ Mz ,单位\+Nm / float i\+\_\+ft\+SenR\mbox{[}6\mbox{]}; \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03RosInterFace_afdd607868175cab21ea4f071c28e52db}{ros\+Msg\+Tx\+I\+F021}} ()
+\begin{DoxyCompactList}\small\item\em ros\+Msg\+Tx\+I\+F021 R/\+R\+H170\+G003 I\+F021接口发送\+R\+O\+S消息 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classB03RosInterFace_a9d057c3e8bf8504012ae86a1497d88da}{msg022online}} ()
+\begin{DoxyCompactList}\small\item\em msg022online R/\+R\+H170\+G003 I\+F022接口消息在线标记 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03RosInterFace_a0e4c3a6d2a067e8e223217d54fce8e21}{ros\+Msg\+Rx\+Callback\+Dual\+Arm}} (const R\+\_\+\+R\+H170\+G001\+::\+Dual\+Arm\+Wheel\+Lift\+Tgt\+::\+Const\+Ptr \&msg)
+\begin{DoxyCompactList}\small\item\em ros\+Msg\+Rx\+Callback\+I\+F022 R/\+R\+H170\+G003 I\+F022接口消息接收回调 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classB03RosInterFace_a1a0320c68b39a43b0cd181ba34c015e2}{msg013online}} ()
+\begin{DoxyCompactList}\small\item\em msg013online R/\+R\+H170\+G003 I\+F013消息在线标记 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+int8\+\_\+t \mbox{\hyperlink{classB03RosInterFace_af33e416ca438614efff3887dc31d19a9}{o\+\_\+motor\+\_\+mode}}
+\begin{DoxyCompactList}\small\item\em o\+\_\+motor\+\_\+mode 输出，关节目标工作模式 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{structB03RosInterFace_1_1JointDat}{Joint\+Dat}} \mbox{\hyperlink{classB03RosInterFace_aca514731b7f49a8046fdf45980395ac0}{o\+\_\+joint}} \mbox{[}T\+O\+T\+A\+L\+\_\+\+J\+O\+I\+N\+T\+C\+NT\mbox{]}
+\begin{DoxyCompactList}\small\item\em o\+\_\+joint 输出，关节目标位置/速度/力矩/\+K\+P/\+K\+D等值 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classB03RosInterFace_a5c8c22062ad6b650b654ec08b5d91e1e}{o\+\_\+req\+\_\+init\+\_\+shot}}
+\begin{DoxyCompactList}\small\item\em o\+\_\+req\+\_\+init\+\_\+shot 输出，请求初始化标记 \end{DoxyCompactList}\item 
+bool \mbox{\hyperlink{classB03RosInterFace_a628f4ba4af33d7a2d19143ae343a6853}{o\+\_\+req\+\_\+self\+Check\+\_\+shot}}
+\begin{DoxyCompactList}\small\item\em o\+\_\+req\+\_\+self\+Check\+\_\+shot 输出，请求自检标记 \end{DoxyCompactList}\item 
+int8\+\_\+t \mbox{\hyperlink{classB03RosInterFace_a00cc4b19d36aa3cf82c08279a8d80c98}{o\+\_\+leg\+\_\+drv\+\_\+mode}}
+\begin{DoxyCompactList}\small\item\em o\+\_\+leg\+\_\+drv\+\_\+mode 输出，腿部驱动器目标工作模式 \end{DoxyCompactList}\item 
+int8\+\_\+t \mbox{\hyperlink{classB03RosInterFace_af48768505da33a18a5c9dd4ff0564530}{o\+\_\+arm\+\_\+drv\+\_\+mode}}
+\begin{DoxyCompactList}\small\item\em o\+\_\+arm\+\_\+drv\+\_\+mode 输出，手部驱动器目标工作模式 \end{DoxyCompactList}\item 
+int8\+\_\+t \mbox{\hyperlink{classB03RosInterFace_ad39e977f2db72d7ceb778c1084a323e4}{o\+\_\+arm\+\_\+drv\+\_\+follow}}
+\begin{DoxyCompactList}\small\item\em o\+\_\+arm\+\_\+drv\+\_\+follow 输出，手部驱动器跟随源选择 \end{DoxyCompactList}\item 
+int8\+\_\+t \mbox{\hyperlink{classB03RosInterFace_ad12d636ef2da356251c8bac85218f7b5}{o\+\_\+leg\+\_\+drv\+\_\+follow}}
+\begin{DoxyCompactList}\small\item\em o\+\_\+leg\+\_\+drv\+\_\+follow 输出，腿部驱动器跟随源选择 \end{DoxyCompactList}\item 
+Q\+String \mbox{\hyperlink{classB03RosInterFace_a24bc16f6bfecef666aa3fa157892f947}{log\+F\+Name}} =\char`\"{}./rosiflog.\+csv\char`\"{}
+\begin{DoxyCompactList}\small\item\em ros\+Msg\+Rx\+Callback\+I\+F013 R/\+R\+H170\+G003 I\+F013 R\+O\+S消息接收回调 \end{DoxyCompactList}\item 
+Q\+File $\ast$ \mbox{\hyperlink{classB03RosInterFace_a1114e99776d60810967955753b1a96cf}{p\+Log\+File}} =nullptr
+\item 
+Q\+Byte\+Array \mbox{\hyperlink{classB03RosInterFace_ad3232f94bc1452a4b5c0de7d8b160bef}{log\+Buf}}
+\end{DoxyCompactItemize}
+\doxysubsection*{Private 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classB03RosInterFace_a1d2afaaac69bd5000f6eb68790244e92}{ros\+Msg\+Update}} ()
+\begin{DoxyCompactList}\small\item\em ros\+Msg\+Update 刷新所有发布消息 \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classB03RosInterFace_a3aa95ed5f8b4574e60a98366bb41590a}{timer\+Event}} (Q\+Timer\+Event $\ast$event) override
+\begin{DoxyCompactList}\small\item\em timer\+Event Q\+Object内置定时器事件回调函数，通过start\+Timer()启动定时器 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Private 属性}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classB03RosInterFace_a2fa1bb4d09da29a86e6a6ea5ca36e3f6}{m\+\_\+msg022offline\+Cnt}} =0
+\begin{DoxyCompactList}\small\item\em m\+\_\+msg022offline\+Cnt R/\+R\+H170\+G003 I\+F022 消息离线计数器 \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classB03RosInterFace_a1c6e260482da7ef89441fcec1ae60878}{m\+\_\+msg013offline\+Cnt}} =0
+\begin{DoxyCompactList}\small\item\em m\+\_\+msg013offline\+Cnt R/\+R\+H170\+G003 I\+F013 消息离线计数器 \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classB03RosInterFace_ae976f2cf04a85c1a01ea817730f44c27}{m\+\_\+maxoffline\+Cnt}} =100
+\begin{DoxyCompactList}\small\item\em m\+\_\+maxoffline\+Cnt R\+O\+S消息离线判定时间 \end{DoxyCompactList}\item 
+ros\+::\+Publisher \mbox{\hyperlink{classB03RosInterFace_aeb8acd9e2e4281df00c143eed7bdec0e}{m\+\_\+\+Publisher\+I\+F023}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+\+Publisher\+I\+F023 R/\+R\+H170\+G003 I\+F023 R\+O\+S消息发布实例 \end{DoxyCompactList}\item 
+ros\+::\+Publisher \mbox{\hyperlink{classB03RosInterFace_a7526d31179595ce57f6ebcdbf893312e}{m\+\_\+\+Publisher\+I\+F021}}
+\item 
+ros\+::\+Publisher \mbox{\hyperlink{classB03RosInterFace_a4ce7dc13e236dae6d2adaa524cf85e1d}{m\+\_\+\+Publisher\+Dual\+Arm}}
+\item 
+ros\+::\+Subscriber \mbox{\hyperlink{classB03RosInterFace_a48e1c05b3ac79ae8f6e2e1e2820c31e0}{m\+\_\+\+Subscriber\+I\+F022}}
+\begin{DoxyCompactList}\small\item\em m\+\_\+\+Subscriber\+I\+F022，m\+\_\+\+Subscriber\+I\+F013 R\+O\+S消息订阅实例 \end{DoxyCompactList}\item 
+ros\+::\+Subscriber \mbox{\hyperlink{classB03RosInterFace_a4eb12ec2707a04df09f4b0ebbfc39ffc}{m\+\_\+\+Subscriber\+I\+F013}}
+\item 
+ros\+::\+Subscriber \mbox{\hyperlink{classB03RosInterFace_a2bb47dacfac68398ccb7d976f380b8dd}{m\+\_\+\+Subscriber\+I\+F020}}
+\item 
+ros\+::\+Subscriber \mbox{\hyperlink{classB03RosInterFace_a0bcb266a78cd99b6e47c95b5a386587c}{m\+\_\+\+Subscriber\+Dual\+Arm}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{classB03RosInterFace}{B03\+Ros\+Inter\+Face}} 类实现外部\+R\+O\+S接口 
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classB03RosInterFace_a9530afc5a2eff0862a5f9f65e1ff94e5}\label{classB03RosInterFace_a9530afc5a2eff0862a5f9f65e1ff94e5}} 
+\index{B03RosInterFace@{B03RosInterFace}!B03RosInterFace@{B03RosInterFace}}
+\index{B03RosInterFace@{B03RosInterFace}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{B03RosInterFace()}{B03RosInterFace()}}
+{\footnotesize\ttfamily B03\+Ros\+Inter\+Face\+::\+B03\+Ros\+Inter\+Face (\begin{DoxyParamCaption}\item[{Q\+Object $\ast$}]{parent = {\ttfamily nullptr} }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [explicit]}}
+
+\mbox{\Hypertarget{classB03RosInterFace_a8bf964dbb2d603f30134351a7350eb7c}\label{classB03RosInterFace_a8bf964dbb2d603f30134351a7350eb7c}} 
+\index{B03RosInterFace@{B03RosInterFace}!````~B03RosInterFace@{$\sim$B03RosInterFace}}
+\index{````~B03RosInterFace@{$\sim$B03RosInterFace}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{$\sim$B03RosInterFace()}{~B03RosInterFace()}}
+{\footnotesize\ttfamily B03\+Ros\+Inter\+Face\+::$\sim$\+B03\+Ros\+Inter\+Face (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classB03RosInterFace_a1639263c42ae5aabab54e794f92310a7}\label{classB03RosInterFace_a1639263c42ae5aabab54e794f92310a7}} 
+\index{B03RosInterFace@{B03RosInterFace}!init@{init}}
+\index{init@{init}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily void B03\+Ros\+Inter\+Face\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+init初始化 
+
+\mbox{\Hypertarget{classB03RosInterFace_add2c3a580800c5d745a0f9ee777f7fcb}\label{classB03RosInterFace_add2c3a580800c5d745a0f9ee777f7fcb}} 
+\index{B03RosInterFace@{B03RosInterFace}!loop@{loop}}
+\index{loop@{loop}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{loop()}{loop()}}
+{\footnotesize\ttfamily void B03\+Ros\+Inter\+Face\+::loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+loop轮询 
+
+\mbox{\Hypertarget{classB03RosInterFace_a1a0320c68b39a43b0cd181ba34c015e2}\label{classB03RosInterFace_a1a0320c68b39a43b0cd181ba34c015e2}} 
+\index{B03RosInterFace@{B03RosInterFace}!msg013online@{msg013online}}
+\index{msg013online@{msg013online}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{msg013online()}{msg013online()}}
+{\footnotesize\ttfamily bool B03\+Ros\+Inter\+Face\+::msg013online (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+msg013online R/\+R\+H170\+G003 I\+F013消息在线标记 
+
+\begin{DoxyReturn}{返回}
+true -\/ 在线， flase -\/ 离线 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classB03RosInterFace_a9d057c3e8bf8504012ae86a1497d88da}\label{classB03RosInterFace_a9d057c3e8bf8504012ae86a1497d88da}} 
+\index{B03RosInterFace@{B03RosInterFace}!msg022online@{msg022online}}
+\index{msg022online@{msg022online}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{msg022online()}{msg022online()}}
+{\footnotesize\ttfamily bool B03\+Ros\+Inter\+Face\+::msg022online (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+msg022online R/\+R\+H170\+G003 I\+F022接口消息在线标记 
+
+\begin{DoxyReturn}{返回}
+true -\/ 在线 ，false -\/ 离线 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classB03RosInterFace_a0e4c3a6d2a067e8e223217d54fce8e21}\label{classB03RosInterFace_a0e4c3a6d2a067e8e223217d54fce8e21}} 
+\index{B03RosInterFace@{B03RosInterFace}!rosMsgRxCallbackDualArm@{rosMsgRxCallbackDualArm}}
+\index{rosMsgRxCallbackDualArm@{rosMsgRxCallbackDualArm}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{rosMsgRxCallbackDualArm()}{rosMsgRxCallbackDualArm()}}
+{\footnotesize\ttfamily void B03\+Ros\+Inter\+Face\+::ros\+Msg\+Rx\+Callback\+Dual\+Arm (\begin{DoxyParamCaption}\item[{const R\+\_\+\+R\+H170\+G001\+::\+Dual\+Arm\+Wheel\+Lift\+Tgt\+::\+Const\+Ptr \&}]{msg }\end{DoxyParamCaption})}
+
+
+
+ros\+Msg\+Rx\+Callback\+I\+F022 R/\+R\+H170\+G003 I\+F022接口消息接收回调 
+
+
+\begin{DoxyParams}{参数}
+{\em msg} & 接收到的\+R\+O\+S消息\\
+\hline
+\end{DoxyParams}
+ros\+Msg\+Rx\+Callback\+I\+F020 R/\+R\+H170\+G003 I\+F020接口消息接收回调 
+\begin{DoxyParams}{参数}
+{\em msg} & 接收到的\+R\+O\+S消息 \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classB03RosInterFace_afdd607868175cab21ea4f071c28e52db}\label{classB03RosInterFace_afdd607868175cab21ea4f071c28e52db}} 
+\index{B03RosInterFace@{B03RosInterFace}!rosMsgTxIF021@{rosMsgTxIF021}}
+\index{rosMsgTxIF021@{rosMsgTxIF021}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{rosMsgTxIF021()}{rosMsgTxIF021()}}
+{\footnotesize\ttfamily void B03\+Ros\+Inter\+Face\+::ros\+Msg\+Tx\+I\+F021 (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+ros\+Msg\+Tx\+I\+F021 R/\+R\+H170\+G003 I\+F021接口发送\+R\+O\+S消息 
+
+\mbox{\Hypertarget{classB03RosInterFace_ad913955c65550417ffb4642ce0e1579f}\label{classB03RosInterFace_ad913955c65550417ffb4642ce0e1579f}} 
+\index{B03RosInterFace@{B03RosInterFace}!rosMsgTxIF023@{rosMsgTxIF023}}
+\index{rosMsgTxIF023@{rosMsgTxIF023}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{rosMsgTxIF023()}{rosMsgTxIF023()}}
+{\footnotesize\ttfamily void B03\+Ros\+Inter\+Face\+::ros\+Msg\+Tx\+I\+F023 (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+i\+\_\+ft\+SenL 输入，右足六维力传感器数值，单位为\+N和\+Nm~\newline
+ 下标0 -\/ Fx ,单位N~\newline
+ 下标1 -\/ Fy ,单位N~\newline
+ 下标2 -\/ Fz ,单位N~\newline
+ 下标3 -\/ Mx ,单位\+Nm~\newline
+ 下标4 -\/ My ,单位\+Nm~\newline
+ 下标5 -\/ Mz ,单位\+Nm / float i\+\_\+ft\+SenR\mbox{[}6\mbox{]}; 
+
+\begin{DoxyVerb}     \brief i_ftSenL 输入，左足六维力传感器数值，单位为N和Nm\n
+     下标0 - Fx ,单位N\n
+     下标1 - Fy ,单位N\n
+     下标2 - Fz ,单位N\n
+     下标3 - Mx ,单位Nm\n
+     下标4 - My ,单位Nm\n
+     下标5 - Mz ,单位Nm
+    &zwj;/
+\end{DoxyVerb}
+ float i\+\_\+ft\+SenL\mbox{[}6\mbox{]}; /$\ast$! \begin{DoxyVerb}R_RH170G001::DualArmWheelLiftSta i_staMsg;
+R_RH170G001::DualArmWheelLiftTgt o_tgtMsg;
+
+/* B03RosInterFace 的外部数据接口 end
+\end{DoxyVerb}
+
+
+ros\+Msg\+Tx\+I\+F023 R/\+R\+H170\+G003 I\+F023接口发送\+R\+O\+S消息 \mbox{\Hypertarget{classB03RosInterFace_a1d2afaaac69bd5000f6eb68790244e92}\label{classB03RosInterFace_a1d2afaaac69bd5000f6eb68790244e92}} 
+\index{B03RosInterFace@{B03RosInterFace}!rosMsgUpdate@{rosMsgUpdate}}
+\index{rosMsgUpdate@{rosMsgUpdate}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{rosMsgUpdate()}{rosMsgUpdate()}}
+{\footnotesize\ttfamily void B03\+Ros\+Inter\+Face\+::ros\+Msg\+Update (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+ros\+Msg\+Update 刷新所有发布消息 
+
+\mbox{\Hypertarget{classB03RosInterFace_a3aa95ed5f8b4574e60a98366bb41590a}\label{classB03RosInterFace_a3aa95ed5f8b4574e60a98366bb41590a}} 
+\index{B03RosInterFace@{B03RosInterFace}!timerEvent@{timerEvent}}
+\index{timerEvent@{timerEvent}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{timerEvent()}{timerEvent()}}
+{\footnotesize\ttfamily void B03\+Ros\+Inter\+Face\+::timer\+Event (\begin{DoxyParamCaption}\item[{Q\+Timer\+Event $\ast$}]{event }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [private]}}
+
+
+
+timer\+Event Q\+Object内置定时器事件回调函数，通过start\+Timer()启动定时器 
+
+
+\begin{DoxyParams}{参数}
+{\em event} & 事件信息 \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classB03RosInterFace_ad3232f94bc1452a4b5c0de7d8b160bef}\label{classB03RosInterFace_ad3232f94bc1452a4b5c0de7d8b160bef}} 
+\index{B03RosInterFace@{B03RosInterFace}!logBuf@{logBuf}}
+\index{logBuf@{logBuf}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{logBuf}{logBuf}}
+{\footnotesize\ttfamily Q\+Byte\+Array B03\+Ros\+Inter\+Face\+::log\+Buf}
+
+\mbox{\Hypertarget{classB03RosInterFace_a24bc16f6bfecef666aa3fa157892f947}\label{classB03RosInterFace_a24bc16f6bfecef666aa3fa157892f947}} 
+\index{B03RosInterFace@{B03RosInterFace}!logFName@{logFName}}
+\index{logFName@{logFName}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{logFName}{logFName}}
+{\footnotesize\ttfamily Q\+String B03\+Ros\+Inter\+Face\+::log\+F\+Name =\char`\"{}./rosiflog.\+csv\char`\"{}}
+
+
+
+ros\+Msg\+Rx\+Callback\+I\+F013 R/\+R\+H170\+G003 I\+F013 R\+O\+S消息接收回调 
+
+
+\begin{DoxyParams}{参数}
+{\em msg} & R\+O\+S消息 \\
+\hline
+\end{DoxyParams}
+\mbox{\Hypertarget{classB03RosInterFace_ae976f2cf04a85c1a01ea817730f44c27}\label{classB03RosInterFace_ae976f2cf04a85c1a01ea817730f44c27}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_maxofflineCnt@{m\_maxofflineCnt}}
+\index{m\_maxofflineCnt@{m\_maxofflineCnt}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_maxofflineCnt}{m\_maxofflineCnt}}
+{\footnotesize\ttfamily int B03\+Ros\+Inter\+Face\+::m\+\_\+maxoffline\+Cnt =100\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+maxoffline\+Cnt R\+O\+S消息离线判定时间 
+
+\mbox{\Hypertarget{classB03RosInterFace_a1c6e260482da7ef89441fcec1ae60878}\label{classB03RosInterFace_a1c6e260482da7ef89441fcec1ae60878}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_msg013offlineCnt@{m\_msg013offlineCnt}}
+\index{m\_msg013offlineCnt@{m\_msg013offlineCnt}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_msg013offlineCnt}{m\_msg013offlineCnt}}
+{\footnotesize\ttfamily int B03\+Ros\+Inter\+Face\+::m\+\_\+msg013offline\+Cnt =0\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+msg013offline\+Cnt R/\+R\+H170\+G003 I\+F013 消息离线计数器 
+
+\mbox{\Hypertarget{classB03RosInterFace_a2fa1bb4d09da29a86e6a6ea5ca36e3f6}\label{classB03RosInterFace_a2fa1bb4d09da29a86e6a6ea5ca36e3f6}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_msg022offlineCnt@{m\_msg022offlineCnt}}
+\index{m\_msg022offlineCnt@{m\_msg022offlineCnt}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_msg022offlineCnt}{m\_msg022offlineCnt}}
+{\footnotesize\ttfamily int B03\+Ros\+Inter\+Face\+::m\+\_\+msg022offline\+Cnt =0\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+msg022offline\+Cnt R/\+R\+H170\+G003 I\+F022 消息离线计数器 
+
+\mbox{\Hypertarget{classB03RosInterFace_a4ce7dc13e236dae6d2adaa524cf85e1d}\label{classB03RosInterFace_a4ce7dc13e236dae6d2adaa524cf85e1d}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_PublisherDualArm@{m\_PublisherDualArm}}
+\index{m\_PublisherDualArm@{m\_PublisherDualArm}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_PublisherDualArm}{m\_PublisherDualArm}}
+{\footnotesize\ttfamily ros\+::\+Publisher B03\+Ros\+Inter\+Face\+::m\+\_\+\+Publisher\+Dual\+Arm\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classB03RosInterFace_a7526d31179595ce57f6ebcdbf893312e}\label{classB03RosInterFace_a7526d31179595ce57f6ebcdbf893312e}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_PublisherIF021@{m\_PublisherIF021}}
+\index{m\_PublisherIF021@{m\_PublisherIF021}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_PublisherIF021}{m\_PublisherIF021}}
+{\footnotesize\ttfamily ros\+::\+Publisher B03\+Ros\+Inter\+Face\+::m\+\_\+\+Publisher\+I\+F021\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classB03RosInterFace_aeb8acd9e2e4281df00c143eed7bdec0e}\label{classB03RosInterFace_aeb8acd9e2e4281df00c143eed7bdec0e}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_PublisherIF023@{m\_PublisherIF023}}
+\index{m\_PublisherIF023@{m\_PublisherIF023}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_PublisherIF023}{m\_PublisherIF023}}
+{\footnotesize\ttfamily ros\+::\+Publisher B03\+Ros\+Inter\+Face\+::m\+\_\+\+Publisher\+I\+F023\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+\+Publisher\+I\+F023 R/\+R\+H170\+G003 I\+F023 R\+O\+S消息发布实例 
+
+\mbox{\Hypertarget{classB03RosInterFace_a0bcb266a78cd99b6e47c95b5a386587c}\label{classB03RosInterFace_a0bcb266a78cd99b6e47c95b5a386587c}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_SubscriberDualArm@{m\_SubscriberDualArm}}
+\index{m\_SubscriberDualArm@{m\_SubscriberDualArm}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_SubscriberDualArm}{m\_SubscriberDualArm}}
+{\footnotesize\ttfamily ros\+::\+Subscriber B03\+Ros\+Inter\+Face\+::m\+\_\+\+Subscriber\+Dual\+Arm\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classB03RosInterFace_a4eb12ec2707a04df09f4b0ebbfc39ffc}\label{classB03RosInterFace_a4eb12ec2707a04df09f4b0ebbfc39ffc}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_SubscriberIF013@{m\_SubscriberIF013}}
+\index{m\_SubscriberIF013@{m\_SubscriberIF013}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_SubscriberIF013}{m\_SubscriberIF013}}
+{\footnotesize\ttfamily ros\+::\+Subscriber B03\+Ros\+Inter\+Face\+::m\+\_\+\+Subscriber\+I\+F013\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classB03RosInterFace_a2bb47dacfac68398ccb7d976f380b8dd}\label{classB03RosInterFace_a2bb47dacfac68398ccb7d976f380b8dd}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_SubscriberIF020@{m\_SubscriberIF020}}
+\index{m\_SubscriberIF020@{m\_SubscriberIF020}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_SubscriberIF020}{m\_SubscriberIF020}}
+{\footnotesize\ttfamily ros\+::\+Subscriber B03\+Ros\+Inter\+Face\+::m\+\_\+\+Subscriber\+I\+F020\hspace{0.3cm}{\ttfamily [private]}}
+
+\mbox{\Hypertarget{classB03RosInterFace_a48e1c05b3ac79ae8f6e2e1e2820c31e0}\label{classB03RosInterFace_a48e1c05b3ac79ae8f6e2e1e2820c31e0}} 
+\index{B03RosInterFace@{B03RosInterFace}!m\_SubscriberIF022@{m\_SubscriberIF022}}
+\index{m\_SubscriberIF022@{m\_SubscriberIF022}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{m\_SubscriberIF022}{m\_SubscriberIF022}}
+{\footnotesize\ttfamily ros\+::\+Subscriber B03\+Ros\+Inter\+Face\+::m\+\_\+\+Subscriber\+I\+F022\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+m\+\_\+\+Subscriber\+I\+F022，m\+\_\+\+Subscriber\+I\+F013 R\+O\+S消息订阅实例 
+
+\mbox{\Hypertarget{classB03RosInterFace_ad39e977f2db72d7ceb778c1084a323e4}\label{classB03RosInterFace_ad39e977f2db72d7ceb778c1084a323e4}} 
+\index{B03RosInterFace@{B03RosInterFace}!o\_arm\_drv\_follow@{o\_arm\_drv\_follow}}
+\index{o\_arm\_drv\_follow@{o\_arm\_drv\_follow}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{o\_arm\_drv\_follow}{o\_arm\_drv\_follow}}
+{\footnotesize\ttfamily int8\+\_\+t B03\+Ros\+Inter\+Face\+::o\+\_\+arm\+\_\+drv\+\_\+follow}
+
+
+
+o\+\_\+arm\+\_\+drv\+\_\+follow 输出，手部驱动器跟随源选择 
+
+\mbox{\Hypertarget{classB03RosInterFace_af48768505da33a18a5c9dd4ff0564530}\label{classB03RosInterFace_af48768505da33a18a5c9dd4ff0564530}} 
+\index{B03RosInterFace@{B03RosInterFace}!o\_arm\_drv\_mode@{o\_arm\_drv\_mode}}
+\index{o\_arm\_drv\_mode@{o\_arm\_drv\_mode}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{o\_arm\_drv\_mode}{o\_arm\_drv\_mode}}
+{\footnotesize\ttfamily int8\+\_\+t B03\+Ros\+Inter\+Face\+::o\+\_\+arm\+\_\+drv\+\_\+mode}
+
+
+
+o\+\_\+arm\+\_\+drv\+\_\+mode 输出，手部驱动器目标工作模式 
+
+\mbox{\Hypertarget{classB03RosInterFace_aca514731b7f49a8046fdf45980395ac0}\label{classB03RosInterFace_aca514731b7f49a8046fdf45980395ac0}} 
+\index{B03RosInterFace@{B03RosInterFace}!o\_joint@{o\_joint}}
+\index{o\_joint@{o\_joint}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{o\_joint}{o\_joint}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structB03RosInterFace_1_1JointDat}{Joint\+Dat}} B03\+Ros\+Inter\+Face\+::o\+\_\+joint\mbox{[}T\+O\+T\+A\+L\+\_\+\+J\+O\+I\+N\+T\+C\+NT\mbox{]}}
+
+
+
+o\+\_\+joint 输出，关节目标位置/速度/力矩/\+K\+P/\+K\+D等值 
+
+\mbox{\Hypertarget{classB03RosInterFace_ad12d636ef2da356251c8bac85218f7b5}\label{classB03RosInterFace_ad12d636ef2da356251c8bac85218f7b5}} 
+\index{B03RosInterFace@{B03RosInterFace}!o\_leg\_drv\_follow@{o\_leg\_drv\_follow}}
+\index{o\_leg\_drv\_follow@{o\_leg\_drv\_follow}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{o\_leg\_drv\_follow}{o\_leg\_drv\_follow}}
+{\footnotesize\ttfamily int8\+\_\+t B03\+Ros\+Inter\+Face\+::o\+\_\+leg\+\_\+drv\+\_\+follow}
+
+
+
+o\+\_\+leg\+\_\+drv\+\_\+follow 输出，腿部驱动器跟随源选择 
+
+\mbox{\Hypertarget{classB03RosInterFace_a00cc4b19d36aa3cf82c08279a8d80c98}\label{classB03RosInterFace_a00cc4b19d36aa3cf82c08279a8d80c98}} 
+\index{B03RosInterFace@{B03RosInterFace}!o\_leg\_drv\_mode@{o\_leg\_drv\_mode}}
+\index{o\_leg\_drv\_mode@{o\_leg\_drv\_mode}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{o\_leg\_drv\_mode}{o\_leg\_drv\_mode}}
+{\footnotesize\ttfamily int8\+\_\+t B03\+Ros\+Inter\+Face\+::o\+\_\+leg\+\_\+drv\+\_\+mode}
+
+
+
+o\+\_\+leg\+\_\+drv\+\_\+mode 输出，腿部驱动器目标工作模式 
+
+\mbox{\Hypertarget{classB03RosInterFace_af33e416ca438614efff3887dc31d19a9}\label{classB03RosInterFace_af33e416ca438614efff3887dc31d19a9}} 
+\index{B03RosInterFace@{B03RosInterFace}!o\_motor\_mode@{o\_motor\_mode}}
+\index{o\_motor\_mode@{o\_motor\_mode}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{o\_motor\_mode}{o\_motor\_mode}}
+{\footnotesize\ttfamily int8\+\_\+t B03\+Ros\+Inter\+Face\+::o\+\_\+motor\+\_\+mode}
+
+
+
+o\+\_\+motor\+\_\+mode 输出，关节目标工作模式 
+
+\mbox{\Hypertarget{classB03RosInterFace_a5c8c22062ad6b650b654ec08b5d91e1e}\label{classB03RosInterFace_a5c8c22062ad6b650b654ec08b5d91e1e}} 
+\index{B03RosInterFace@{B03RosInterFace}!o\_req\_init\_shot@{o\_req\_init\_shot}}
+\index{o\_req\_init\_shot@{o\_req\_init\_shot}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{o\_req\_init\_shot}{o\_req\_init\_shot}}
+{\footnotesize\ttfamily bool B03\+Ros\+Inter\+Face\+::o\+\_\+req\+\_\+init\+\_\+shot}
+
+
+
+o\+\_\+req\+\_\+init\+\_\+shot 输出，请求初始化标记 
+
+\mbox{\Hypertarget{classB03RosInterFace_a628f4ba4af33d7a2d19143ae343a6853}\label{classB03RosInterFace_a628f4ba4af33d7a2d19143ae343a6853}} 
+\index{B03RosInterFace@{B03RosInterFace}!o\_req\_selfCheck\_shot@{o\_req\_selfCheck\_shot}}
+\index{o\_req\_selfCheck\_shot@{o\_req\_selfCheck\_shot}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{o\_req\_selfCheck\_shot}{o\_req\_selfCheck\_shot}}
+{\footnotesize\ttfamily bool B03\+Ros\+Inter\+Face\+::o\+\_\+req\+\_\+self\+Check\+\_\+shot}
+
+
+
+o\+\_\+req\+\_\+self\+Check\+\_\+shot 输出，请求自检标记 
+
+\mbox{\Hypertarget{classB03RosInterFace_a1114e99776d60810967955753b1a96cf}\label{classB03RosInterFace_a1114e99776d60810967955753b1a96cf}} 
+\index{B03RosInterFace@{B03RosInterFace}!pLogFile@{pLogFile}}
+\index{pLogFile@{pLogFile}!B03RosInterFace@{B03RosInterFace}}
+\doxysubsubsection{\texorpdfstring{pLogFile}{pLogFile}}
+{\footnotesize\ttfamily Q\+File$\ast$ B03\+Ros\+Inter\+Face\+::p\+Log\+File =nullptr}
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{b03__dawl__rosinterface_8h}{b03\+\_\+dawl\+\_\+rosinterface.\+h}}\item 
+\mbox{\hyperlink{b03__dawl__rosinterface_8cpp}{b03\+\_\+dawl\+\_\+rosinterface.\+cpp}}\end{DoxyCompactItemize}

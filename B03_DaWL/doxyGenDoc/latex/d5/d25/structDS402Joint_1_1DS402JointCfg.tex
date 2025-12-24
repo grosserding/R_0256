@@ -1,0 +1,105 @@
+\hypertarget{structDS402Joint_1_1DS402JointCfg}{}\doxysection{D\+S402\+Joint\+::D\+S402\+Joint\+Cfg结构体 参考}
+\label{structDS402Joint_1_1DS402JointCfg}\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+
+
+\mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} 结构体表示配置信息  
+
+
+
+
+{\ttfamily \#include $<$ds402joint.\+h$>$}
+
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_a57d49064b9e480c384b15046ebb76dc2}{kT}} =36.\+0f/10.\+0f/16.\+0f
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_aa8510f9c253cc99952e319687b102fbf}{gear\+Ratio}} =16.\+0f
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_a18bd91bdf656207ddd6139b87d237c72}{enc\+Reslo}} =131072
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_a5819599c203f8ab258516cd70dad07d8}{drv\+Cont\+Current}} =4.\+24f
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_a40c1ddc77e3bdd9acd7968f39cda6e01}{max\+Vel}} =50.\+0f/9.\+55f
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_a3387f7da9041b0c3a9e1d7b727a9f99f}{max\+Torq}} =160
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_aec88c97897a8109bd2132a22d2ba6044}{max\+Pos}} =10000
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_acc2e7a93d0c9ec0293844fbf5b86cbf6}{min\+Pos}} =-\/10000
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_ab6c5943619326ea9ca57c018109d2b9e}{pre\+Move\+Vel}} =1.\+0f
+\item 
+float \mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg_ad887567a1ca23063449c08efbacf37d9}{acc\+Lmt}} =100.\+0f
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{structDS402Joint_1_1DS402JointCfg}{D\+S402\+Joint\+Cfg}} 结构体表示配置信息 
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_ad887567a1ca23063449c08efbacf37d9}\label{structDS402Joint_1_1DS402JointCfg_ad887567a1ca23063449c08efbacf37d9}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!accLmt@{accLmt}}
+\index{accLmt@{accLmt}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{accLmt}{accLmt}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::acc\+Lmt =100.\+0f}
+
+关节加速度限制 rad/s$^\wedge$2 \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_a5819599c203f8ab258516cd70dad07d8}\label{structDS402Joint_1_1DS402JointCfg_a5819599c203f8ab258516cd70dad07d8}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!drvContCurrent@{drvContCurrent}}
+\index{drvContCurrent@{drvContCurrent}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{drvContCurrent}{drvContCurrent}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::drv\+Cont\+Current =4.\+24f}
+
+驱动器连续堵转电流/额定电流 Amp \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_a18bd91bdf656207ddd6139b87d237c72}\label{structDS402Joint_1_1DS402JointCfg_a18bd91bdf656207ddd6139b87d237c72}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!encReslo@{encReslo}}
+\index{encReslo@{encReslo}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{encReslo}{encReslo}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::enc\+Reslo =131072}
+
+电机编码器分辨率 cnt/r \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_aa8510f9c253cc99952e319687b102fbf}\label{structDS402Joint_1_1DS402JointCfg_aa8510f9c253cc99952e319687b102fbf}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!gearRatio@{gearRatio}}
+\index{gearRatio@{gearRatio}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{gearRatio}{gearRatio}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::gear\+Ratio =16.\+0f}
+
+关节减速比，\+A/\+Nm \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_a57d49064b9e480c384b15046ebb76dc2}\label{structDS402Joint_1_1DS402JointCfg_a57d49064b9e480c384b15046ebb76dc2}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!kT@{kT}}
+\index{kT@{kT}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{kT}{kT}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::kT =36.\+0f/10.\+0f/16.\+0f}
+
+电机转距系数，\+A/\+Nm \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_aec88c97897a8109bd2132a22d2ba6044}\label{structDS402Joint_1_1DS402JointCfg_aec88c97897a8109bd2132a22d2ba6044}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!maxPos@{maxPos}}
+\index{maxPos@{maxPos}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{maxPos}{maxPos}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::max\+Pos =10000}
+
+关节位置上限 rad \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_a3387f7da9041b0c3a9e1d7b727a9f99f}\label{structDS402Joint_1_1DS402JointCfg_a3387f7da9041b0c3a9e1d7b727a9f99f}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!maxTorq@{maxTorq}}
+\index{maxTorq@{maxTorq}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{maxTorq}{maxTorq}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::max\+Torq =160}
+
+关节最大转距 Nm \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_a40c1ddc77e3bdd9acd7968f39cda6e01}\label{structDS402Joint_1_1DS402JointCfg_a40c1ddc77e3bdd9acd7968f39cda6e01}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!maxVel@{maxVel}}
+\index{maxVel@{maxVel}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{maxVel}{maxVel}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::max\+Vel =50.\+0f/9.\+55f}
+
+关节最大转速 rad/s \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_acc2e7a93d0c9ec0293844fbf5b86cbf6}\label{structDS402Joint_1_1DS402JointCfg_acc2e7a93d0c9ec0293844fbf5b86cbf6}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!minPos@{minPos}}
+\index{minPos@{minPos}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{minPos}{minPos}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::min\+Pos =-\/10000}
+
+关节位置下限 rad \mbox{\Hypertarget{structDS402Joint_1_1DS402JointCfg_ab6c5943619326ea9ca57c018109d2b9e}\label{structDS402Joint_1_1DS402JointCfg_ab6c5943619326ea9ca57c018109d2b9e}} 
+\index{DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}!preMoveVel@{preMoveVel}}
+\index{preMoveVel@{preMoveVel}!DS402Joint::DS402JointCfg@{DS402Joint::DS402JointCfg}}
+\doxysubsubsection{\texorpdfstring{preMoveVel}{preMoveVel}}
+{\footnotesize\ttfamily float D\+S402\+Joint\+::\+D\+S402\+Joint\+Cfg\+::pre\+Move\+Vel =1.\+0f}
+
+初始化预移动时关节最大转速 rad/s 
+
+该结构体的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{devices_2ds402joint_8h}{ds402joint.\+h}}\end{DoxyCompactItemize}

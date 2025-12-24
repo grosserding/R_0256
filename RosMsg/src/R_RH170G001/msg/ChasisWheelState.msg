@@ -1,0 +1,11 @@
+Header head_msg
+BMSOutputReg bms
+BMSLeadAcidOutputReg bmsLeadAcid
+bool quickStop
+bool collisionF
+bool collisionB
+float32 speed
+float32 angularSpeed
+float32 pos
+float32[2] motorPos
+float32[2] motorStaSpeed

@@ -1,0 +1,2 @@
+R_RH170G001
+-DCATKIN_DEVEL_PREFIX=/home/user/R_0256/RosMsg/devel -DCMAKE_INSTALL_PREFIX=/home/user/R_0256/RosMsg/install -G Unix Makefiles

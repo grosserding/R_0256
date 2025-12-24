@@ -1,0 +1,16 @@
+(cl:in-package R_RH170G001-msg)
+(cl:export '(HEAD_MSG-VAL
+          HEAD_MSG
+          REQ_INIT-VAL
+          REQ_INIT
+          REQ_SELFDIAGNOSE-VAL
+          REQ_SELFDIAGNOSE
+          ARMMOTROMODE-VAL
+          ARMMOTROMODE
+          LEGMOTORMODE-VAL
+          LEGMOTORMODE
+          ARMMOTIONREFSEL-VAL
+          ARMMOTIONREFSEL
+          LEGMOTIONREFSEL-VAL
+          LEGMOTIONREFSEL
+))

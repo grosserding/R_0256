@@ -1,0 +1,278 @@
+\hypertarget{classECODObj}{}\doxysection{E\+C\+O\+D\+Obj类 参考}
+\label{classECODObj}\index{ECODObj@{ECODObj}}
+
+
+E\+C\+O\+D\+Obj类描述\+C\+AN Open对象字典内的单个对象模型  
+
+
+
+
+{\ttfamily \#include $<$ecnetcfg.\+h$>$}
+
+\doxysubsection*{Public 类型}
+\begin{DoxyCompactItemize}
+\item 
+enum \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} \{ \newline
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42}{Unknown}} =0, 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7}{U64}} =1, 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73}{U32}} =2, 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542}{U16}} =3, 
+\newline
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029}{U8}} =4, 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1}{S64}} =5, 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd}{S32}} =6, 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221}{S16}} =7, 
+\newline
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad}{S8}} =8, 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289}{F\+L\+O\+AT}} =9, 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d}{D\+O\+U\+B\+LE}} =10
+ \}
+\begin{DoxyCompactList}\small\item\em Type枚举表示此对象的数据类型 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classECODObj_a4268da465461a4ec2714ce04e4fd7c33}{E\+C\+O\+D\+Obj}} ()
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{classECODObj}{E\+C\+O\+D\+Obj}} 默认构造函数 \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classECODObj_a59692ec60511f77372a021743a0a72ac}{E\+C\+O\+D\+Obj}} (uint16\+\_\+t a\+\_\+index, uint8\+\_\+t a\+\_\+sub\+Index, \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} a\+\_\+type)
+\begin{DoxyCompactList}\small\item\em \mbox{\hyperlink{classECODObj}{E\+C\+O\+D\+Obj}} 构造同时写入对象\+Index/\+Subindex/\+Type的构造函数 \end{DoxyCompactList}\item 
+uint8\+\_\+t \mbox{\hyperlink{classECODObj_a1666d6336e3a28e05f377845a6fab524}{length}} ()
+\begin{DoxyCompactList}\small\item\em length 获得当前对象的占用位宽 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{静态 Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+static Q\+String \mbox{\hyperlink{classECODObj_ae914d5bce6cda2e6cea41ad8c1b95d6b}{Type2\+Str}} (const \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} \&a\+\_\+type)
+\begin{DoxyCompactList}\small\item\em Type2\+Str 根据数据类型返回对应的描述字符串 \end{DoxyCompactList}\item 
+static \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} \mbox{\hyperlink{classECODObj_adc74757d15caa09e9cf2912deaa17302}{Str2\+Type}} (const Q\+String \&a\+\_\+str)
+\begin{DoxyCompactList}\small\item\em Str2\+Type 根据描述字符串返回对应的数据类型a\+\_\+\+Pdo\+Id \end{DoxyCompactList}\item 
+static uint8\+\_\+t \mbox{\hyperlink{classECODObj_a7760b5db22c08e618db63b3228a3aa3d}{length}} (\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} a\+\_\+type)
+\begin{DoxyCompactList}\small\item\em length 根据数据类型返回占用位宽 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 属性}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} \mbox{\hyperlink{classECODObj_ab7a857c02ff72f3f3d6ede2d0a96f935}{type}}
+\begin{DoxyCompactList}\small\item\em type 数据类型 \end{DoxyCompactList}\item 
+uint16\+\_\+t \mbox{\hyperlink{classECODObj_aa0bface44e8f1cc0606c9c066651f889}{index}}
+\begin{DoxyCompactList}\small\item\em index 当前对象的\+Index \end{DoxyCompactList}\item 
+uint8\+\_\+t \mbox{\hyperlink{classECODObj_a74e71232576f41ddb98dc097ab61b1f2}{sub\+Index}}
+\begin{DoxyCompactList}\small\item\em sub\+Index 当前对象的\+Subindex \end{DoxyCompactList}\item 
+Q\+Variant \mbox{\hyperlink{classECODObj_a55c043dc40fcea57cf3abba642bc8296}{value}}
+\begin{DoxyCompactList}\small\item\em value 当前对象值缓存，一般不使用 \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+E\+C\+O\+D\+Obj类描述\+C\+AN Open对象字典内的单个对象模型 
+
+\begin{DoxySeeAlso}{参见}
+C\+AN in Automation(\+Ci\+A) Draft Standard Proposal 301(D\+S301) ~\newline
+C\+AN in Automation(\+Ci\+A) Draft Standard Proposal 402(D\+S402) 
+\end{DoxySeeAlso}
+
+
+\doxysubsection{成员枚举类型说明}
+\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}} 
+\index{ECODObj@{ECODObj}!Type@{Type}}
+\index{Type@{Type}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{Type}{Type}}
+{\footnotesize\ttfamily enum \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}}}
+
+
+
+Type枚举表示此对象的数据类型 
+
+\begin{DoxyEnumFields}{枚举值}
+\raisebox{\heightof{T}}[0pt][0pt]{\index{Unknown@{Unknown}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!Unknown@{Unknown}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca615c1faf6b7d13d0bf6f0f475941ea42}} 
+Unknown&未知类型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{U64@{U64}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!U64@{U64}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca4be5ac66eb6dca659bf69dad7fde9dd7}} 
+U64&64位无符号整型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{U32@{U32}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!U32@{U32}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca3d45aa23f5e911947e27dbc0826fec73}} 
+U32&32位无符号整型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{U16@{U16}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!U16@{U16}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccac8fa58aed84fd87e46841f5b71761542}} 
+U16&16位无符号整型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{U8@{U8}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!U8@{U8}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca7409d176e26a65478543be8670739029}} 
+U8&8位无符号整型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{S64@{S64}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!S64@{S64}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca43b419a6feecabdd5dbdbeb277a8f2c1}} 
+S64&64位有符号整型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{S32@{S32}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!S32@{S32}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca84f195e193909a198b3e577f69c4c1cd}} 
+S32&32位有符号整型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{S16@{S16}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!S16@{S16}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccaa5c4885b9aebe50f2692ca978b1af221}} 
+S16&16位有符号整型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{S8@{S8}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!S8@{S8}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4ccaa8960eba10e540cc19ccd7a3e9bbddad}} 
+S8&8位有符号整型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{FLOAT@{FLOAT}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!FLOAT@{FLOAT}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca0c5ce5af1e8a341f28197d2e5632d289}} 
+F\+L\+O\+AT&32位浮点型 \\
+\hline
+
+\raisebox{\heightof{T}}[0pt][0pt]{\index{DOUBLE@{DOUBLE}!ECODObj@{ECODObj}}\index{ECODObj@{ECODObj}!DOUBLE@{DOUBLE}}}\mbox{\Hypertarget{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d}\label{classECODObj_a25999ccc7c98d0940955bb7a319ae4cca23310610c843ed915cddf1443e1d644d}} 
+D\+O\+U\+B\+LE&64位浮点型 \\
+\hline
+
+\end{DoxyEnumFields}
+
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classECODObj_a4268da465461a4ec2714ce04e4fd7c33}\label{classECODObj_a4268da465461a4ec2714ce04e4fd7c33}} 
+\index{ECODObj@{ECODObj}!ECODObj@{ECODObj}}
+\index{ECODObj@{ECODObj}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{ECODObj()}{ECODObj()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily E\+C\+O\+D\+Obj\+::\+E\+C\+O\+D\+Obj (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+\mbox{\hyperlink{classECODObj}{E\+C\+O\+D\+Obj}} 默认构造函数 
+
+\mbox{\Hypertarget{classECODObj_a59692ec60511f77372a021743a0a72ac}\label{classECODObj_a59692ec60511f77372a021743a0a72ac}} 
+\index{ECODObj@{ECODObj}!ECODObj@{ECODObj}}
+\index{ECODObj@{ECODObj}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{ECODObj()}{ECODObj()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily E\+C\+O\+D\+Obj\+::\+E\+C\+O\+D\+Obj (\begin{DoxyParamCaption}\item[{uint16\+\_\+t}]{a\+\_\+index,  }\item[{uint8\+\_\+t}]{a\+\_\+sub\+Index,  }\item[{\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}}}]{a\+\_\+type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+\mbox{\hyperlink{classECODObj}{E\+C\+O\+D\+Obj}} 构造同时写入对象\+Index/\+Subindex/\+Type的构造函数 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+index} & Index \\
+\hline
+{\em a\+\_\+sub\+Index} & Subindex \\
+\hline
+{\em a\+\_\+type} & Type \\
+\hline
+\end{DoxyParams}
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classECODObj_a1666d6336e3a28e05f377845a6fab524}\label{classECODObj_a1666d6336e3a28e05f377845a6fab524}} 
+\index{ECODObj@{ECODObj}!length@{length}}
+\index{length@{length}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{length()}{length()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily uint8\+\_\+t E\+C\+O\+D\+Obj\+::length (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+length 获得当前对象的占用位宽 
+
+\begin{DoxyReturn}{返回}
+占用位宽bit 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECODObj_a7760b5db22c08e618db63b3228a3aa3d}\label{classECODObj_a7760b5db22c08e618db63b3228a3aa3d}} 
+\index{ECODObj@{ECODObj}!length@{length}}
+\index{length@{length}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{length()}{length()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily uint8\+\_\+t E\+C\+O\+D\+Obj\+::length (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}}}]{a\+\_\+type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+length 根据数据类型返回占用位宽 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+type} & 数据类型 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+占用位宽bit 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECODObj_adc74757d15caa09e9cf2912deaa17302}\label{classECODObj_adc74757d15caa09e9cf2912deaa17302}} 
+\index{ECODObj@{ECODObj}!Str2Type@{Str2Type}}
+\index{Str2Type@{Str2Type}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{Str2Type()}{Str2Type()}}
+{\footnotesize\ttfamily static \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} E\+C\+O\+D\+Obj\+::\+Str2\+Type (\begin{DoxyParamCaption}\item[{const Q\+String \&}]{a\+\_\+str }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Str2\+Type 根据描述字符串返回对应的数据类型a\+\_\+\+Pdo\+Id 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+str} & 描述字符串 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+数据类型 
+\end{DoxyReturn}
+\mbox{\Hypertarget{classECODObj_ae914d5bce6cda2e6cea41ad8c1b95d6b}\label{classECODObj_ae914d5bce6cda2e6cea41ad8c1b95d6b}} 
+\index{ECODObj@{ECODObj}!Type2Str@{Type2Str}}
+\index{Type2Str@{Type2Str}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{Type2Str()}{Type2Str()}}
+{\footnotesize\ttfamily static Q\+String E\+C\+O\+D\+Obj\+::\+Type2\+Str (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} \&}]{a\+\_\+type }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [static]}}
+
+
+
+Type2\+Str 根据数据类型返回对应的描述字符串 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+type} & 数据类型 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+描述字符串 
+\end{DoxyReturn}
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classECODObj_aa0bface44e8f1cc0606c9c066651f889}\label{classECODObj_aa0bface44e8f1cc0606c9c066651f889}} 
+\index{ECODObj@{ECODObj}!index@{index}}
+\index{index@{index}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{index}{index}}
+{\footnotesize\ttfamily uint16\+\_\+t E\+C\+O\+D\+Obj\+::index}
+
+
+
+index 当前对象的\+Index 
+
+\mbox{\Hypertarget{classECODObj_a74e71232576f41ddb98dc097ab61b1f2}\label{classECODObj_a74e71232576f41ddb98dc097ab61b1f2}} 
+\index{ECODObj@{ECODObj}!subIndex@{subIndex}}
+\index{subIndex@{subIndex}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{subIndex}{subIndex}}
+{\footnotesize\ttfamily uint8\+\_\+t E\+C\+O\+D\+Obj\+::sub\+Index}
+
+
+
+sub\+Index 当前对象的\+Subindex 
+
+\mbox{\Hypertarget{classECODObj_ab7a857c02ff72f3f3d6ede2d0a96f935}\label{classECODObj_ab7a857c02ff72f3f3d6ede2d0a96f935}} 
+\index{ECODObj@{ECODObj}!type@{type}}
+\index{type@{type}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{Type}} E\+C\+O\+D\+Obj\+::type}
+
+
+
+type 数据类型 
+
+\mbox{\Hypertarget{classECODObj_a55c043dc40fcea57cf3abba642bc8296}\label{classECODObj_a55c043dc40fcea57cf3abba642bc8296}} 
+\index{ECODObj@{ECODObj}!value@{value}}
+\index{value@{value}!ECODObj@{ECODObj}}
+\doxysubsubsection{\texorpdfstring{value}{value}}
+{\footnotesize\ttfamily Q\+Variant E\+C\+O\+D\+Obj\+::value}
+
+
+
+value 当前对象值缓存，一般不使用 
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{ecnetcfg_8h}{ecnetcfg.\+h}}\item 
+devices/\mbox{\hyperlink{ecnetcfg_8cpp}{ecnetcfg.\+cpp}}\end{DoxyCompactItemize}

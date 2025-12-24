@@ -1,0 +1,447 @@
+\hypertarget{classECIghMaster}{}\doxysection{E\+C\+Igh\+Master类 参考}
+\label{classECIghMaster}\index{ECIghMaster@{ECIghMaster}}
+
+
+\mbox{\hyperlink{classECIghMaster}{E\+C\+Igh\+Master}} 基于\+Igh开源主站实现\+E\+C\+Master抽象主站接口  
+
+
+
+
+{\ttfamily \#include $<$ecighmaster.\+h$>$}
+
+
+
+类 E\+C\+Igh\+Master 继承关系图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=158pt]{dd/db7/classECIghMaster__inherit__graph}
+\end{center}
+\end{figure}
+
+
+E\+C\+Igh\+Master 的协作图\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=158pt]{d1/dd1/classECIghMaster__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsection*{类}
+\begin{DoxyCompactItemize}
+\item 
+struct \mbox{\hyperlink{structECIghMaster_1_1ObjMap}{Obj\+Map}}
+\begin{DoxyCompactList}\small\item\em Obj\+Map描述单个对象在\+Domain中的位置 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Public 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classECIghMaster_ac796d86b9153ea7bc1fbdf2d1dea85b9}{E\+C\+Igh\+Master}} ()
+\item 
+virtual bool \mbox{\hyperlink{classECIghMaster_a425823e6a32c0a8e837f5befe2c84c7a}{load\+Cfg}} (\mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} \&a\+\_\+ec\+Net\+Cfg, uint8\+\_\+t a\+\_\+dev\+Ind) override
+\begin{DoxyCompactList}\small\item\em load\+Cfg 从配置结构体加载配置 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECIghMaster_a51f6e3cb58b9db108e0495ec12fa4b07}{init}} () override
+\begin{DoxyCompactList}\small\item\em init初始化 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECIghMaster_aa302946de39a0836993dd3550d08bbf8}{pre\+Loop}} () override
+\begin{DoxyCompactList}\small\item\em pre\+Loop前置轮询 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECIghMaster_ad6923760b3746834ce0785843adf1e59}{aft\+Loop}} () override
+\begin{DoxyCompactList}\small\item\em aft\+Loop后置轮询 \end{DoxyCompactList}\item 
+virtual void \mbox{\hyperlink{classECIghMaster_a7cdad4866ed0c40bfa788c5369b8771f}{stop}} () override
+\begin{DoxyCompactList}\small\item\em stop停止 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECIghMaster_ab3584c317cddd9b051397562f386c5da}{ready}} () override
+\begin{DoxyCompactList}\small\item\em ready主站就绪，已可以输入\+P\+D\+O通讯数据 \end{DoxyCompactList}\item 
+virtual Q\+Variant \mbox{\hyperlink{classECIghMaster_ab40c38c2d253a5babda4fcc59055c012}{read\+Pdo}} (uint64\+\_\+t a\+\_\+\+Pdo\+Id) override
+\begin{DoxyCompactList}\small\item\em read\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex组合的索引获取\+P\+D\+O数据数值， 索引的16进制表示为：\mbox{[}24位留空\mbox{]}\mbox{[}8位主站序号\mbox{]}\mbox{[}8位从站序号\mbox{]}\mbox{[}16位\+Index\mbox{]}\mbox{[}8位\+Subindex\mbox{]}~\newline
+例如：主站0第0个从站的607\+Ah-\/00h对象索引为0x0000 0000 0060 7A00.~\newline
+例如：主站1第4个从站的6040h-\/00h对象索引为0x0000 0001 0460 4000.~\newline
+\end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECIghMaster_a4d0dfb06ebf7a5f4bbcff89f6160130f}{write\+Pdo}} (uint64\+\_\+t a\+\_\+\+Pdo\+Id, const Q\+Variant \&a\+\_\+val) override
+\begin{DoxyCompactList}\small\item\em write\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex组合的索引写入\+P\+D\+O数据数值， 索引的16进制表示为：\mbox{[}24位留空\mbox{]}\mbox{[}8位主站序号\mbox{]}\mbox{[}8位从站序号\mbox{]}\mbox{[}16位\+Index\mbox{]}\mbox{[}8位\+Subindex\mbox{]}~\newline
+例如：主站0第0个从站的607\+Ah-\/00h对象索引为0x0000 0000 0060 7A00.~\newline
+例如：主站1第4个从站的6040h-\/00h对象索引为0x0000 0001 0460 4000.~\newline
+\end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECIghMaster_a245c6b5d2b0a6f033fbd226599f3cfdb}{read\+Sdo}} (uint8\+\_\+t a\+\_\+master\+Id, uint16\+\_\+t a\+\_\+slave\+Ind, uint16\+\_\+t a\+\_\+\+Index, uint16\+\_\+t a\+\_\+\+Sub\+Index, \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}} a\+\_\+type, Q\+Variant $\ast$a\+\_\+dest\+Val) override
+\begin{DoxyCompactList}\small\item\em write\+Sdo 根据主站序号、从站序号、\+Index和\+Subindex、数据类型写入\+S\+D\+O数据数值， 阻塞函数，建议仅在初始化和\+P\+R\+E\+O\+P阶段调用 \end{DoxyCompactList}\item 
+virtual bool \mbox{\hyperlink{classECIghMaster_a148aab6de3d9bc0ed390dce00d29dd50}{write\+Sdo}} (uint8\+\_\+t a\+\_\+master\+Id, uint16\+\_\+t a\+\_\+slave\+Ind, uint16\+\_\+t a\+\_\+\+Index, uint16\+\_\+t a\+\_\+\+Sub\+Index, \mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}} a\+\_\+type, Q\+Variant a\+\_\+val) override
+\begin{DoxyCompactList}\small\item\em read\+Sdo 根据主站序号、从站序号、\+Index和\+Subindex、数据类型读出\+S\+D\+O数据数值， 阻塞函数，建议仅在初始化和\+P\+R\+E\+O\+P阶段调用 \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsection*{Protected 成员函数}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classECIghMaster_a33c531b7e1d600a70947ea87d163f9e9}{print\+Master\+Info}} (ec\+\_\+master\+\_\+t $\ast$a\+\_\+p\+Master)
+\item 
+Q\+List$<$ ec\+\_\+pdo\+\_\+entry\+\_\+reg\+\_\+t $>$ \mbox{\hyperlink{classECIghMaster_a8b1b2cb3e2f4a48b016b224c4b0eaf81}{Init\+Master\+Network}} (ec\+\_\+master\+\_\+t $\ast$a\+\_\+p\+Master, uint8\+\_\+t a\+\_\+master\+Ind, ec\+\_\+domain\+\_\+t $\ast$a\+\_\+p\+Domain, \mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} \&a\+\_\+cfg, Q\+List$<$ ec\+\_\+slave\+\_\+config\+\_\+t $\ast$ $>$ \&a\+\_\+slave\+List)
+\end{DoxyCompactItemize}
+\doxysubsection*{Protected 属性}
+\begin{DoxyCompactItemize}
+\item 
+bool \mbox{\hyperlink{classECIghMaster_a1836ae8c36505cf6df9a17f5868f69cf}{m\+\_\+ready}} =false
+\item 
+timespec \mbox{\hyperlink{classECIghMaster_a24ef2722858e06ce13432574c5ecc88a}{m\+\_\+cur\+Time}}
+\item 
+timespec \mbox{\hyperlink{classECIghMaster_ab1ad93a4aefd2ce4925b5ab8c09141df}{m\+\_\+last\+Time}}
+\item 
+Q\+Vector$<$ \mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} $>$ \mbox{\hyperlink{classECIghMaster_a4197276f56a544fd23a5eeedcb73de62}{m\+\_\+ec\+Net\+Cfgs}}
+\item 
+uint8\+\_\+t \mbox{\hyperlink{classECIghMaster_acba9b8ecd920a07ef6b5d5131c237f9c}{m\+\_\+master\+Cnt}} =0
+\item 
+ec\+\_\+master\+\_\+t $\ast$ \mbox{\hyperlink{classECIghMaster_a563ba050fe5ac1c8c2a996af998cd5b9}{m\+\_\+p\+Master}} \mbox{[}10\mbox{]} =\{nullptr\}
+\item 
+ec\+\_\+domain\+\_\+t $\ast$ \mbox{\hyperlink{classECIghMaster_a12561cf554fdb29fd70b893700003fec}{m\+\_\+p\+Domain}} \mbox{[}10\mbox{]} =\{nullptr\}
+\item 
+ec\+\_\+domain\+\_\+state\+\_\+t \mbox{\hyperlink{classECIghMaster_aaea916bd860a7efa532ae37e34fb5e0e}{m\+\_\+domain\+State}} \mbox{[}10\mbox{]} =\{\}
+\item 
+Q\+List$<$ ec\+\_\+slave\+\_\+config\+\_\+t $\ast$ $>$ \mbox{\hyperlink{classECIghMaster_ae5f7a4ba9235a991e08e3234249b0dbf}{m\+\_\+slave\+Cfg\+List}} \mbox{[}10\mbox{]}
+\item 
+Q\+Vector$<$ ec\+\_\+slave\+\_\+config\+\_\+state\+\_\+t $>$ \mbox{\hyperlink{classECIghMaster_ac8d6d13124f35db491fe47f06db62db5}{m\+\_\+slave\+Cfg\+Sta\+List}} \mbox{[}10\mbox{]}
+\item 
+Q\+Vector$<$ ec\+\_\+sdo\+\_\+request\+\_\+t $\ast$ $>$ \mbox{\hyperlink{classECIghMaster_a6959bf80ad52f2ad474fc3d1466b8cdc}{m\+\_\+slave\+Sdo\+Ch\+List}} \mbox{[}10\mbox{]}
+\item 
+uint8\+\_\+t $\ast$ \mbox{\hyperlink{classECIghMaster_ac26ec42ff7c5baea664c2d4dc825b3ce}{m\+\_\+p\+Domain\+Data}} \mbox{[}10\mbox{]}
+\item 
+ec\+\_\+master\+\_\+state\+\_\+t \mbox{\hyperlink{classECIghMaster_a29442bdbc52468c3f1165acf13c49c27}{m\+\_\+p\+Master\+State}} \mbox{[}10\mbox{]}
+\item 
+Q\+Map$<$ uint64\+\_\+t, \mbox{\hyperlink{structECIghMaster_1_1ObjMap}{Obj\+Map}} $\ast$ $>$ \mbox{\hyperlink{classECIghMaster_abac1af442c27d8cbbcb22fd3822e2499}{Obj\+Map\+List}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{详细描述}
+\mbox{\hyperlink{classECIghMaster}{E\+C\+Igh\+Master}} 基于\+Igh开源主站实现\+E\+C\+Master抽象主站接口 
+
+\doxysubsection{构造及析构函数说明}
+\mbox{\Hypertarget{classECIghMaster_ac796d86b9153ea7bc1fbdf2d1dea85b9}\label{classECIghMaster_ac796d86b9153ea7bc1fbdf2d1dea85b9}} 
+\index{ECIghMaster@{ECIghMaster}!ECIghMaster@{ECIghMaster}}
+\index{ECIghMaster@{ECIghMaster}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{ECIghMaster()}{ECIghMaster()}}
+{\footnotesize\ttfamily E\+C\+Igh\+Master\+::\+E\+C\+Igh\+Master (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+\doxysubsection{成员函数说明}
+\mbox{\Hypertarget{classECIghMaster_ad6923760b3746834ce0785843adf1e59}\label{classECIghMaster_ad6923760b3746834ce0785843adf1e59}} 
+\index{ECIghMaster@{ECIghMaster}!aftLoop@{aftLoop}}
+\index{aftLoop@{aftLoop}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{aftLoop()}{aftLoop()}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::aft\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+aft\+Loop后置轮询 
+
+\begin{DoxyReturn}{返回}
+true -\/ 正常工作， false -\/ 报错 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_abe7628660283e20aabbe57a94d5911b8}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_a51f6e3cb58b9db108e0495ec12fa4b07}\label{classECIghMaster_a51f6e3cb58b9db108e0495ec12fa4b07}} 
+\index{ECIghMaster@{ECIghMaster}!init@{init}}
+\index{init@{init}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{init()}{init()}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::init (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+init初始化 
+
+\begin{DoxyReturn}{返回}
+true -\/ 成功 , false -\/ 失败 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_a4014248cce532623a617e6951429f0c2}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_a8b1b2cb3e2f4a48b016b224c4b0eaf81}\label{classECIghMaster_a8b1b2cb3e2f4a48b016b224c4b0eaf81}} 
+\index{ECIghMaster@{ECIghMaster}!InitMasterNetwork@{InitMasterNetwork}}
+\index{InitMasterNetwork@{InitMasterNetwork}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{InitMasterNetwork()}{InitMasterNetwork()}}
+{\footnotesize\ttfamily Q\+List$<$ ec\+\_\+pdo\+\_\+entry\+\_\+reg\+\_\+t $>$ E\+C\+Igh\+Master\+::\+Init\+Master\+Network (\begin{DoxyParamCaption}\item[{ec\+\_\+master\+\_\+t $\ast$}]{a\+\_\+p\+Master,  }\item[{uint8\+\_\+t}]{a\+\_\+master\+Ind,  }\item[{ec\+\_\+domain\+\_\+t $\ast$}]{a\+\_\+p\+Domain,  }\item[{\mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} \&}]{a\+\_\+cfg,  }\item[{Q\+List$<$ ec\+\_\+slave\+\_\+config\+\_\+t $\ast$ $>$ \&}]{a\+\_\+slave\+List }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_a425823e6a32c0a8e837f5befe2c84c7a}\label{classECIghMaster_a425823e6a32c0a8e837f5befe2c84c7a}} 
+\index{ECIghMaster@{ECIghMaster}!loadCfg@{loadCfg}}
+\index{loadCfg@{loadCfg}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{loadCfg()}{loadCfg()}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::load\+Cfg (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}} \&}]{a\+\_\+ec\+Net\+Cfg,  }\item[{uint8\+\_\+t}]{a\+\_\+dev\+Ind }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+load\+Cfg 从配置结构体加载配置 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+ec\+Net\+Cfg} & 包含配置信息的结构体 \\
+\hline
+{\em a\+\_\+dev\+Ind} & 对应的主站设备序号 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 成功 ，false -\/ 失败 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_a4ddf96dec3168607df88f09188958b58}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_aa302946de39a0836993dd3550d08bbf8}\label{classECIghMaster_aa302946de39a0836993dd3550d08bbf8}} 
+\index{ECIghMaster@{ECIghMaster}!preLoop@{preLoop}}
+\index{preLoop@{preLoop}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{preLoop()}{preLoop()}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::pre\+Loop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+pre\+Loop前置轮询 
+
+\begin{DoxyReturn}{返回}
+true -\/ 正常工作， false -\/ 报错 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_ae501f31d50dc32c588c1568d11a40b83}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_a33c531b7e1d600a70947ea87d163f9e9}\label{classECIghMaster_a33c531b7e1d600a70947ea87d163f9e9}} 
+\index{ECIghMaster@{ECIghMaster}!printMasterInfo@{printMasterInfo}}
+\index{printMasterInfo@{printMasterInfo}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{printMasterInfo()}{printMasterInfo()}}
+{\footnotesize\ttfamily void E\+C\+Igh\+Master\+::print\+Master\+Info (\begin{DoxyParamCaption}\item[{ec\+\_\+master\+\_\+t $\ast$}]{a\+\_\+p\+Master }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_ab40c38c2d253a5babda4fcc59055c012}\label{classECIghMaster_ab40c38c2d253a5babda4fcc59055c012}} 
+\index{ECIghMaster@{ECIghMaster}!readPdo@{readPdo}}
+\index{readPdo@{readPdo}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{readPdo()}{readPdo()}}
+{\footnotesize\ttfamily Q\+Variant E\+C\+Igh\+Master\+::read\+Pdo (\begin{DoxyParamCaption}\item[{uint64\+\_\+t}]{a\+\_\+\+Pdo\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+read\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex组合的索引获取\+P\+D\+O数据数值， 索引的16进制表示为：\mbox{[}24位留空\mbox{]}\mbox{[}8位主站序号\mbox{]}\mbox{[}8位从站序号\mbox{]}\mbox{[}16位\+Index\mbox{]}\mbox{[}8位\+Subindex\mbox{]}~\newline
+例如：主站0第0个从站的607\+Ah-\/00h对象索引为0x0000 0000 0060 7A00.~\newline
+例如：主站1第4个从站的6040h-\/00h对象索引为0x0000 0001 0460 4000.~\newline
+
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+\+Pdo\+Id} & 索引值 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+Q\+Variant类型表示的数据值 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_a4eed1d017d0982302776d93dd9422cea}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_a245c6b5d2b0a6f033fbd226599f3cfdb}\label{classECIghMaster_a245c6b5d2b0a6f033fbd226599f3cfdb}} 
+\index{ECIghMaster@{ECIghMaster}!readSdo@{readSdo}}
+\index{readSdo@{readSdo}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{readSdo()}{readSdo()}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::read\+Sdo (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{a\+\_\+master\+Id,  }\item[{uint16\+\_\+t}]{a\+\_\+slave\+Ind,  }\item[{uint16\+\_\+t}]{a\+\_\+\+Index,  }\item[{uint16\+\_\+t}]{a\+\_\+\+Sub\+Index,  }\item[{\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}}}]{a\+\_\+type,  }\item[{Q\+Variant $\ast$}]{a\+\_\+dest\+Val }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+write\+Sdo 根据主站序号、从站序号、\+Index和\+Subindex、数据类型写入\+S\+D\+O数据数值， 阻塞函数，建议仅在初始化和\+P\+R\+E\+O\+P阶段调用 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+master\+Id} & 主站序号，0～9 \\
+\hline
+{\em a\+\_\+slave\+Ind} & 从站序号 \\
+\hline
+{\em a\+\_\+\+Index} & Index \\
+\hline
+{\em a\+\_\+\+Sub\+Index} & Subindex \\
+\hline
+{\em a\+\_\+type} & 数据类型 \\
+\hline
+{\em a\+\_\+val} & Q\+Variant类型表示的数据值 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 写入成功 , false -\/ 写入失败 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_a68c232f90e01380ecd4063c967aedb9d}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_ab3584c317cddd9b051397562f386c5da}\label{classECIghMaster_ab3584c317cddd9b051397562f386c5da}} 
+\index{ECIghMaster@{ECIghMaster}!ready@{ready}}
+\index{ready@{ready}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{ready()}{ready()}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::ready (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+ready主站就绪，已可以输入\+P\+D\+O通讯数据 
+
+\begin{DoxyReturn}{返回}
+true -\/ 就绪 ， false -\/ 未就绪 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_a3b1060c4a513333f9c1076dff359b4ed}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_a7cdad4866ed0c40bfa788c5369b8771f}\label{classECIghMaster_a7cdad4866ed0c40bfa788c5369b8771f}} 
+\index{ECIghMaster@{ECIghMaster}!stop@{stop}}
+\index{stop@{stop}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{stop()}{stop()}}
+{\footnotesize\ttfamily void E\+C\+Igh\+Master\+::stop (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+stop停止 
+
+
+
+重载 \mbox{\hyperlink{classECMaster_a3ca750a906d2be9e91222f12c54bd85f}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_a4d0dfb06ebf7a5f4bbcff89f6160130f}\label{classECIghMaster_a4d0dfb06ebf7a5f4bbcff89f6160130f}} 
+\index{ECIghMaster@{ECIghMaster}!writePdo@{writePdo}}
+\index{writePdo@{writePdo}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{writePdo()}{writePdo()}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::write\+Pdo (\begin{DoxyParamCaption}\item[{uint64\+\_\+t}]{a\+\_\+\+Pdo\+Id,  }\item[{const Q\+Variant \&}]{a\+\_\+val }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+write\+Pdo 根据主站序号、从站序号、\+Index和\+Subindex组合的索引写入\+P\+D\+O数据数值， 索引的16进制表示为：\mbox{[}24位留空\mbox{]}\mbox{[}8位主站序号\mbox{]}\mbox{[}8位从站序号\mbox{]}\mbox{[}16位\+Index\mbox{]}\mbox{[}8位\+Subindex\mbox{]}~\newline
+例如：主站0第0个从站的607\+Ah-\/00h对象索引为0x0000 0000 0060 7A00.~\newline
+例如：主站1第4个从站的6040h-\/00h对象索引为0x0000 0001 0460 4000.~\newline
+
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+\+Pdo\+Id} & 索引值 \\
+\hline
+{\em a\+\_\+val} & Q\+Variant类型表示的数据值 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 写入成功 , false -\/ 写入失败 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_aecc295643cc430cded4db64f33db2c80}{E\+C\+Master}} .
+
+\mbox{\Hypertarget{classECIghMaster_a148aab6de3d9bc0ed390dce00d29dd50}\label{classECIghMaster_a148aab6de3d9bc0ed390dce00d29dd50}} 
+\index{ECIghMaster@{ECIghMaster}!writeSdo@{writeSdo}}
+\index{writeSdo@{writeSdo}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{writeSdo()}{writeSdo()}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::write\+Sdo (\begin{DoxyParamCaption}\item[{uint8\+\_\+t}]{a\+\_\+master\+Id,  }\item[{uint16\+\_\+t}]{a\+\_\+slave\+Ind,  }\item[{uint16\+\_\+t}]{a\+\_\+\+Index,  }\item[{uint16\+\_\+t}]{a\+\_\+\+Sub\+Index,  }\item[{\mbox{\hyperlink{classECODObj_a25999ccc7c98d0940955bb7a319ae4cc}{E\+C\+O\+D\+Obj\+::\+Type}}}]{a\+\_\+type,  }\item[{Q\+Variant}]{a\+\_\+val }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+read\+Sdo 根据主站序号、从站序号、\+Index和\+Subindex、数据类型读出\+S\+D\+O数据数值， 阻塞函数，建议仅在初始化和\+P\+R\+E\+O\+P阶段调用 
+
+
+\begin{DoxyParams}{参数}
+{\em a\+\_\+master\+Id} & 主站序号，0～9 \\
+\hline
+{\em a\+\_\+slave\+Ind} & 从站序号 \\
+\hline
+{\em a\+\_\+\+Index} & Index \\
+\hline
+{\em a\+\_\+\+Sub\+Index} & Subindex \\
+\hline
+{\em a\+\_\+type} & 数据类型 \\
+\hline
+{\em a\+\_\+dest\+Val} & 指向读取后数据存储位置的\+Q\+Variant类型指针 \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{返回}
+true -\/ 读出成功 , false -\/ 读出失败 
+\end{DoxyReturn}
+
+
+重载 \mbox{\hyperlink{classECMaster_a13fb53109d785c1144bdc90d5f312da9}{E\+C\+Master}} .
+
+
+
+\doxysubsection{类成员变量说明}
+\mbox{\Hypertarget{classECIghMaster_a24ef2722858e06ce13432574c5ecc88a}\label{classECIghMaster_a24ef2722858e06ce13432574c5ecc88a}} 
+\index{ECIghMaster@{ECIghMaster}!m\_curTime@{m\_curTime}}
+\index{m\_curTime@{m\_curTime}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_curTime}{m\_curTime}}
+{\footnotesize\ttfamily timespec E\+C\+Igh\+Master\+::m\+\_\+cur\+Time\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_aaea916bd860a7efa532ae37e34fb5e0e}\label{classECIghMaster_aaea916bd860a7efa532ae37e34fb5e0e}} 
+\index{ECIghMaster@{ECIghMaster}!m\_domainState@{m\_domainState}}
+\index{m\_domainState@{m\_domainState}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_domainState}{m\_domainState}}
+{\footnotesize\ttfamily ec\+\_\+domain\+\_\+state\+\_\+t E\+C\+Igh\+Master\+::m\+\_\+domain\+State\mbox{[}10\mbox{]} =\{\}\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_a4197276f56a544fd23a5eeedcb73de62}\label{classECIghMaster_a4197276f56a544fd23a5eeedcb73de62}} 
+\index{ECIghMaster@{ECIghMaster}!m\_ecNetCfgs@{m\_ecNetCfgs}}
+\index{m\_ecNetCfgs@{m\_ecNetCfgs}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_ecNetCfgs}{m\_ecNetCfgs}}
+{\footnotesize\ttfamily Q\+Vector$<$\mbox{\hyperlink{classECNetCfg}{E\+C\+Net\+Cfg}}$>$ E\+C\+Igh\+Master\+::m\+\_\+ec\+Net\+Cfgs\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_ab1ad93a4aefd2ce4925b5ab8c09141df}\label{classECIghMaster_ab1ad93a4aefd2ce4925b5ab8c09141df}} 
+\index{ECIghMaster@{ECIghMaster}!m\_lastTime@{m\_lastTime}}
+\index{m\_lastTime@{m\_lastTime}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_lastTime}{m\_lastTime}}
+{\footnotesize\ttfamily timespec E\+C\+Igh\+Master\+::m\+\_\+last\+Time\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_acba9b8ecd920a07ef6b5d5131c237f9c}\label{classECIghMaster_acba9b8ecd920a07ef6b5d5131c237f9c}} 
+\index{ECIghMaster@{ECIghMaster}!m\_masterCnt@{m\_masterCnt}}
+\index{m\_masterCnt@{m\_masterCnt}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_masterCnt}{m\_masterCnt}}
+{\footnotesize\ttfamily uint8\+\_\+t E\+C\+Igh\+Master\+::m\+\_\+master\+Cnt =0\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_a12561cf554fdb29fd70b893700003fec}\label{classECIghMaster_a12561cf554fdb29fd70b893700003fec}} 
+\index{ECIghMaster@{ECIghMaster}!m\_pDomain@{m\_pDomain}}
+\index{m\_pDomain@{m\_pDomain}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_pDomain}{m\_pDomain}}
+{\footnotesize\ttfamily ec\+\_\+domain\+\_\+t$\ast$ E\+C\+Igh\+Master\+::m\+\_\+p\+Domain\mbox{[}10\mbox{]} =\{nullptr\}\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_ac26ec42ff7c5baea664c2d4dc825b3ce}\label{classECIghMaster_ac26ec42ff7c5baea664c2d4dc825b3ce}} 
+\index{ECIghMaster@{ECIghMaster}!m\_pDomainData@{m\_pDomainData}}
+\index{m\_pDomainData@{m\_pDomainData}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_pDomainData}{m\_pDomainData}}
+{\footnotesize\ttfamily uint8\+\_\+t$\ast$ E\+C\+Igh\+Master\+::m\+\_\+p\+Domain\+Data\mbox{[}10\mbox{]}\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_a563ba050fe5ac1c8c2a996af998cd5b9}\label{classECIghMaster_a563ba050fe5ac1c8c2a996af998cd5b9}} 
+\index{ECIghMaster@{ECIghMaster}!m\_pMaster@{m\_pMaster}}
+\index{m\_pMaster@{m\_pMaster}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_pMaster}{m\_pMaster}}
+{\footnotesize\ttfamily ec\+\_\+master\+\_\+t$\ast$ E\+C\+Igh\+Master\+::m\+\_\+p\+Master\mbox{[}10\mbox{]} =\{nullptr\}\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_a29442bdbc52468c3f1165acf13c49c27}\label{classECIghMaster_a29442bdbc52468c3f1165acf13c49c27}} 
+\index{ECIghMaster@{ECIghMaster}!m\_pMasterState@{m\_pMasterState}}
+\index{m\_pMasterState@{m\_pMasterState}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_pMasterState}{m\_pMasterState}}
+{\footnotesize\ttfamily ec\+\_\+master\+\_\+state\+\_\+t E\+C\+Igh\+Master\+::m\+\_\+p\+Master\+State\mbox{[}10\mbox{]}\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_a1836ae8c36505cf6df9a17f5868f69cf}\label{classECIghMaster_a1836ae8c36505cf6df9a17f5868f69cf}} 
+\index{ECIghMaster@{ECIghMaster}!m\_ready@{m\_ready}}
+\index{m\_ready@{m\_ready}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_ready}{m\_ready}}
+{\footnotesize\ttfamily bool E\+C\+Igh\+Master\+::m\+\_\+ready =false\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_ae5f7a4ba9235a991e08e3234249b0dbf}\label{classECIghMaster_ae5f7a4ba9235a991e08e3234249b0dbf}} 
+\index{ECIghMaster@{ECIghMaster}!m\_slaveCfgList@{m\_slaveCfgList}}
+\index{m\_slaveCfgList@{m\_slaveCfgList}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_slaveCfgList}{m\_slaveCfgList}}
+{\footnotesize\ttfamily Q\+List$<$ec\+\_\+slave\+\_\+config\+\_\+t$\ast$$>$ E\+C\+Igh\+Master\+::m\+\_\+slave\+Cfg\+List\mbox{[}10\mbox{]}\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_ac8d6d13124f35db491fe47f06db62db5}\label{classECIghMaster_ac8d6d13124f35db491fe47f06db62db5}} 
+\index{ECIghMaster@{ECIghMaster}!m\_slaveCfgStaList@{m\_slaveCfgStaList}}
+\index{m\_slaveCfgStaList@{m\_slaveCfgStaList}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_slaveCfgStaList}{m\_slaveCfgStaList}}
+{\footnotesize\ttfamily Q\+Vector$<$ec\+\_\+slave\+\_\+config\+\_\+state\+\_\+t$>$ E\+C\+Igh\+Master\+::m\+\_\+slave\+Cfg\+Sta\+List\mbox{[}10\mbox{]}\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_a6959bf80ad52f2ad474fc3d1466b8cdc}\label{classECIghMaster_a6959bf80ad52f2ad474fc3d1466b8cdc}} 
+\index{ECIghMaster@{ECIghMaster}!m\_slaveSdoChList@{m\_slaveSdoChList}}
+\index{m\_slaveSdoChList@{m\_slaveSdoChList}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{m\_slaveSdoChList}{m\_slaveSdoChList}}
+{\footnotesize\ttfamily Q\+Vector$<$ec\+\_\+sdo\+\_\+request\+\_\+t$\ast$$>$ E\+C\+Igh\+Master\+::m\+\_\+slave\+Sdo\+Ch\+List\mbox{[}10\mbox{]}\hspace{0.3cm}{\ttfamily [protected]}}
+
+\mbox{\Hypertarget{classECIghMaster_abac1af442c27d8cbbcb22fd3822e2499}\label{classECIghMaster_abac1af442c27d8cbbcb22fd3822e2499}} 
+\index{ECIghMaster@{ECIghMaster}!ObjMapList@{ObjMapList}}
+\index{ObjMapList@{ObjMapList}!ECIghMaster@{ECIghMaster}}
+\doxysubsubsection{\texorpdfstring{ObjMapList}{ObjMapList}}
+{\footnotesize\ttfamily Q\+Map$<$uint64\+\_\+t,\mbox{\hyperlink{structECIghMaster_1_1ObjMap}{Obj\+Map}}$\ast$$>$ E\+C\+Igh\+Master\+::\+Obj\+Map\+List\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+该类的文档由以下文件生成\+:\begin{DoxyCompactItemize}
+\item 
+devices/\mbox{\hyperlink{ecighmaster_8h}{ecighmaster.\+h}}\item 
+devices/\mbox{\hyperlink{ecighmaster_8cpp}{ecighmaster.\+cpp}}\end{DoxyCompactItemize}
